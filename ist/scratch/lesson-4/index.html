@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Lesson 4 · Catch counter | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/scratch/lesson-4/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 4 · Catch counter | Mr. Yarberry"><meta data-rh="true" name="description" content="Learning target — I can use a condition to decide whether a catch earns a point and test whether the score resets."><meta data-rh="true" property="og:description" content="Learning target — I can use a condition to decide whether a catch earns a point and test whether the score resets."><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/scratch/lesson-4/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-4/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-4/" hreflang="x-default"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171a1e">
+<style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.751b08ed.css">
+<script src="/assets/js/runtime~main.b92da29a.js" defer="defer"></script>
+<script src="/assets/js/main.eae08855.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","dark"),document.documentElement.setAttribute("data-theme-choice","dark"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="course-menu"><div class="rail-top"><a class="course-logo" aria-label="IST course home" href="/ist/">IST</a><button class="menu-control" type="button" aria-expanded="false" aria-controls="course-links"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg> Menu</button></div><div class="menu-body" id="course-links" data-open="false"><div class="course-name">Introduction to<br>Software Technology</div><a class="teacher-name" href="/">Mr. Yarberry</a><nav aria-label="Course"><ul><li><a href="/ist/">Welcome</a></li><li><a href="/ist/syllabus/">Syllabus</a></li><li><a href="/ist/pacing/">Pacing guide</a></li></ul><ul class="course-tools"><li><a href="https://scratch.mit.edu/">Scratch <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li><li><a href="https://www.csroom.org/classes">CS Room <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li></ul><details class="unit-tree" open=""><summary>Unit 0 · Scratch<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/scratch/notes/">Scratch notes</a></li><li><a href="/ist/scratch/lesson-0/">Lesson 0 · Decode a letter</a></li><li><a href="/ist/scratch/lesson-1/">Lesson 1 · Find the number</a></li><li><a href="/ist/scratch/lesson-2/">Lesson 2 · Test your greeting</a></li><li><a href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a></li><li><a aria-current="page" href="/ist/scratch/lesson-4/">Lesson 4 · Catch counter</a></li><li><a href="/ist/scratch/lesson-5/">Lesson 5 · Plan your project</a></li><li><a href="/ist/scratch/lesson-6/">Lesson 6 · Build your project</a></li><li><a href="/ist/scratch/lesson-7/">Lesson 7 · Partner test</a></li><li><a href="/ist/scratch/lesson-8/">Lesson 8 · Revise and submit</a></li><li><a href="/ist/scratch/problem-set-0/">Problem Set 0 · Scratch</a></li></ul></details></nav></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="reader lesson"><nav class="crumbs" aria-label="Breadcrumb"><a href="/ist/">Welcome</a><span aria-hidden="true"> / </span><a href="/ist/#unit-0--scratch">Unit 0 · Scratch</a></nav><article class="markdown"><header><h1>Lesson 4 · Catch counter</h1></header>
+<p><strong>Learning target</strong> — I can use a condition to decide whether a catch earns a point and test whether the score resets.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="codex">CODEX<a href="#codex" class="hash-link" aria-label="Direct link to CODEX" title="Direct link to CODEX" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="warm-up">Warm-up<a href="#warm-up" class="hash-link" aria-label="Direct link to Warm-up" title="Direct link to Warm-up" translate="no">​</a></h3>
+<p>Under <strong>Unit 0 Warm-ups</strong>, write <strong>Lesson 4</strong>. Copy the question and answer it.</p>
+<blockquote>
+<p>You start at 0 points. A catch earns 1 point. A miss earns 0. After three turns, you have 2 points. Could your last turn have been a miss? Write one possible score for each turn to show your thinking.</p>
+</blockquote>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="study-notes">Study notes<a href="#study-notes" class="hash-link" aria-label="Direct link to Study notes" title="Direct link to Study notes" translate="no">​</a></h3>
+<p>In your CODEX notes, write today’s lesson title and copy the notes below.</p>
+<p>A <strong>variable</strong> holds a value that can change, like a phone’s battery percentage. A <strong>condition</strong> is a question with a true or false answer. At 15%, “Is the charge below 20%?” is true, so the phone can show a warning.</p>
+<p>If you still need to finish <a class="" href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a>, you can do that now.</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="assigned-reading">Assigned Reading<a href="#assigned-reading" class="hash-link" aria-label="Direct link to Assigned Reading" title="Direct link to Assigned Reading" translate="no">​</a></h2>
+<ul>
+<li class="">Notes · <a class="" href="/ist/scratch/notes/#conditionals">Conditionals</a> · <a class="" href="/ist/scratch/notes/#oscartime">Oscartime</a></li>
+<li class="">Demo · <a class="" href="/ist/scratch/notes/#oscar-chooses-between-two-costumes">Oscar chooses between two costumes</a></li>
+<li class=""><a href="/ist/scratch/slides/lesson-4.pdf" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-description="Opens in a new tab" class="">Lecture Slides (PDF)</a> · <a href="/ist/scratch/lesson-4/transcript/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-description="Opens in a new tab" class="">Transcript</a></li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="additional-practice">Additional Practice<a href="#additional-practice" class="hash-link" aria-label="Direct link to Additional Practice" title="Direct link to Additional Practice" translate="no">​</a></h2>
+<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary>Run a ticket booth</summary><div><div class="collapsibleContent_i85q">
+<!-- -->
+<p>In a <a href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener noreferrer" class="">new Scratch project</a>, give a booth three seats. Pressing space buys a ticket. Pressing R returns one.</p>
+<p>Show the seats left. A fourth buyer should see “Sold out,” and returning tickets should never leave more than three seats available.</p>
+<p>Buy all three seats, try to buy one more, then return one and sell it again. The last seat should be available exactly once. Restart and try returning a ticket before anyone buys one.</p>
+</div></div></details>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="todays-task">Today’s task<a href="#todays-task" class="hash-link" aria-label="Direct link to Today’s task" title="Direct link to Today’s task" translate="no">​</a></h2>
+<p>Make a one-sprite game named <strong>Catch Counter</strong> in the <a href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener noreferrer" class="">Scratch editor</a>. The player aims with the mouse or trackpad and presses the space bar to try a catch. Those are the inputs.</p>
+<p>Use a condition to decide if the player caught the cat. Show the score on the stage so the player can check it.</p>
+<ul>
+<li class=""><strong>Catch.</strong> If the pointer is on the cat when the player taps space, the cat says “Caught!” and the player earns one point.</li>
+<li class=""><strong>Miss.</strong> If the pointer is off the cat when the player taps space, the cat says “Miss!” and the score stays the same.</li>
+<li class=""><strong>Restart.</strong> Clicking the green flag returns the score to zero and clears the cat’s message.</li>
+</ul>
+<p>Find <code>when space key pressed</code> in <strong>Events</strong>. In <strong>Sensing</strong>, open the menu on <code>touching</code> to find <code>mouse-pointer</code>. To clear a speech bubble, use <strong>Looks → say</strong> and delete all the text inside it.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="test-the-catch-counter">Test the catch counter<a href="#test-the-catch-counter" class="hash-link" aria-label="Direct link to Test the catch counter" title="Direct link to Test the catch counter" translate="no">​</a></h2>
+<p>You can position the pointer, let go of the mouse, then press space. You can also direct a partner to move the pointer or press the key for you.</p>
+<p>Make a catch, then miss. Does the score go up only on the catch? Restart while you have at least one point.</p>
+<p>Does the score return to zero and the cat’s message disappear? If anything goes wrong, fix the game and try again.</p>
+<p><strong>Discuss in class or explain it to yourself.</strong> Suppose the only <code>change Score by 1</code> block is below the whole <code>if/else</code> block. Which test would reveal the mistake? What would you see?</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="submit-in-cs-room">Submit in CS Room<a href="#submit-in-cs-room" class="hash-link" aria-label="Direct link to Submit in CS Room" title="Direct link to Submit in CS Room" translate="no">​</a></h2>
+<ol>
+<li class="">In Scratch, choose <strong>File → Save to your computer</strong>. Name it <code>Catch Counter.sb3</code>.</li>
+<li class="">In <a href="https://www.csroom.org/classes" target="_blank" rel="noopener noreferrer" class="">CS Room</a>, choose your class and open <strong>Unit 0 · Lesson 4</strong>. Upload just <code>Catch Counter.sb3</code>.</li>
+<li class="">Check that you see one project file. Choose <strong>Submit</strong> and look for <strong>Submitted</strong>.</li>
+</ol>
+<hr>
+<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary>Vocabulary</summary><div><div class="collapsibleContent_i85q">
+<!-- -->
+<ul>
+<li class=""><strong>Selection</strong> — Choosing which instructions to run based on a condition.</li>
+<li class=""><strong>Condition</strong> — A test with a true or false result. In the catch game, the test asks whether the player made a catch.</li>
+<li class=""><strong>Branch</strong> — One path a program can take based on the result of a condition. A catch and a miss follow different paths.</li>
+<li class=""><strong>Variable</strong> — A named place to store a value that can change as a program runs. A game can store its score in a variable.</li>
+<li class=""><strong>Initialization</strong> — Giving a variable its starting value, such as setting the score to zero at the start of a game.</li>
+<li class=""><strong>Testing</strong> — Trying a program and comparing what happens with what you expected.</li>
+</ul>
+</div></div></details>
+<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary>Standards</summary><div><div class="collapsibleContent_i85q">
+<!-- -->
+<ul>
+<li class=""><a href="https://case.georgiastandards.org/a1215918-318b-4773-9229-26a266e3ad62/f91ce6ee-647c-4b67-9055-e401b81cf43a" target="_blank" rel="noopener noreferrer" class="">IT-IST-9.3</a> · <strong>Explain how instructions run in order, make choices, and repeat.</strong> Focus on choices. Explain why pressing space adds a point for a catch and leaves the score alone for a miss.</li>
+<li class=""><a href="https://case.georgiastandards.org/a1215918-318b-4773-9229-26a266e3ad62/507b2d34-e42a-416d-b9ab-b6a40ec25bce" target="_blank" rel="noopener noreferrer" class="">IT-IST-10.1</a> · <strong>Test a program and track down the cause when a result is wrong.</strong> Check the score after a catch, a miss, and a restart. If the score is wrong, find the cause and test your fix.</li>
+</ul>
+</div></div></details>
+<p><a class="" href="/ist/scratch/lesson-5/">Next → Lesson 5 · Plan your project</a></p></article><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
+</body>
+</html>

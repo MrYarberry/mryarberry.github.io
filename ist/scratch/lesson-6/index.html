@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Lesson 6 · Build your project | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/scratch/lesson-6/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 6 · Build your project | Mr. Yarberry"><meta data-rh="true" name="description" content="Learning target — I can walk someone through my code and show what happens first, where it makes a choice, and which steps repeat."><meta data-rh="true" property="og:description" content="Learning target — I can walk someone through my code and show what happens first, where it makes a choice, and which steps repeat."><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/scratch/lesson-6/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-6/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-6/" hreflang="x-default"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171a1e">
+<style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.751b08ed.css">
+<script src="/assets/js/runtime~main.b92da29a.js" defer="defer"></script>
+<script src="/assets/js/main.eae08855.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","dark"),document.documentElement.setAttribute("data-theme-choice","dark"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="course-menu"><div class="rail-top"><a class="course-logo" aria-label="IST course home" href="/ist/">IST</a><button class="menu-control" type="button" aria-expanded="false" aria-controls="course-links"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg> Menu</button></div><div class="menu-body" id="course-links" data-open="false"><div class="course-name">Introduction to<br>Software Technology</div><a class="teacher-name" href="/">Mr. Yarberry</a><nav aria-label="Course"><ul><li><a href="/ist/">Welcome</a></li><li><a href="/ist/syllabus/">Syllabus</a></li><li><a href="/ist/pacing/">Pacing guide</a></li></ul><ul class="course-tools"><li><a href="https://scratch.mit.edu/">Scratch <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li><li><a href="https://www.csroom.org/classes">CS Room <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li></ul><details class="unit-tree" open=""><summary>Unit 0 · Scratch<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/scratch/notes/">Scratch notes</a></li><li><a href="/ist/scratch/lesson-0/">Lesson 0 · Decode a letter</a></li><li><a href="/ist/scratch/lesson-1/">Lesson 1 · Find the number</a></li><li><a href="/ist/scratch/lesson-2/">Lesson 2 · Test your greeting</a></li><li><a href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a></li><li><a href="/ist/scratch/lesson-4/">Lesson 4 · Catch counter</a></li><li><a href="/ist/scratch/lesson-5/">Lesson 5 · Plan your project</a></li><li><a aria-current="page" href="/ist/scratch/lesson-6/">Lesson 6 · Build your project</a></li><li><a href="/ist/scratch/lesson-7/">Lesson 7 · Partner test</a></li><li><a href="/ist/scratch/lesson-8/">Lesson 8 · Revise and submit</a></li><li><a href="/ist/scratch/problem-set-0/">Problem Set 0 · Scratch</a></li></ul></details></nav></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="reader lesson"><nav class="crumbs" aria-label="Breadcrumb"><a href="/ist/">Welcome</a><span aria-hidden="true"> / </span><a href="/ist/#unit-0--scratch">Unit 0 · Scratch</a></nav><article class="markdown"><header><h1>Lesson 6 · Build your project</h1></header>
+<p><strong>Learning target</strong> — I can walk someone through my code and show what happens first, where it makes a choice, and which steps repeat.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="codex">CODEX<a href="#codex" class="hash-link" aria-label="Direct link to CODEX" title="Direct link to CODEX" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="warm-up">Warm-up<a href="#warm-up" class="hash-link" aria-label="Direct link to Warm-up" title="Direct link to Warm-up" translate="no">​</a></h3>
+<p>Under <strong>Unit 0 Warm-ups</strong>, write <strong>Lesson 6</strong>. Copy the question and answer it.</p>
+<blockquote>
+<p>Yesterday the class list was in alphabetical order. Today someone shuffled the names. Can you still start in the middle and cross out half the list? Why?</p>
+</blockquote>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="study-notes">Study notes<a href="#study-notes" class="hash-link" aria-label="Direct link to Study notes" title="Direct link to Study notes" translate="no">​</a></h3>
+<p>In your CODEX notes, write today’s lesson title and copy the notes below.</p>
+<p>A music player stores its volume in a <strong>variable</strong>. The volume slider and a keyboard shortcut can both call the same <strong>procedure</strong> to change the volume. A fix to that procedure applies to both controls.</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="assigned-reading">Assigned Reading<a href="#assigned-reading" class="hash-link" aria-label="Direct link to Assigned Reading" title="Direct link to Assigned Reading" translate="no">​</a></h2>
+<ul>
+<li class=""><a class="" href="/ist/scratch/notes/#meow-loops-and-abstraction">Notes · A custom block with an input</a></li>
+<li class=""><a class="" href="/ist/scratch/notes/#catch-a-falling-object">Demo · Falling trash in Oscartime</a></li>
+<li class=""><a href="/ist/scratch/slides/lesson-6.pdf" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-description="Opens in a new tab" class="">Lecture Slides (PDF)</a> · <a href="/ist/scratch/lesson-6/transcript/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-description="Opens in a new tab" class="">Transcript</a></li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="additional-practice">Additional Practice<a href="#additional-practice" class="hash-link" aria-label="Direct link to Additional Practice" title="Direct link to Additional Practice" translate="no">​</a></h2>
+<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary>Change where the trash falls</summary><div><div class="collapsibleContent_i85q">
+<!-- -->
+<p>Open the <a href="https://scratch.mit.edu/projects/726779570/editor/" target="_blank" rel="noopener noreferrer" class="">falling-trash project</a>. Choose <strong>Remix</strong> to make a practice copy. If you’re signed out, use <strong>File → Save to your computer</strong> and load the copy in a new Scratch tab.</p>
+<p>Make the trash start on the left and drop from the right after every catch. Try two catches in a row. Does the trash fall from the right both times? What happens when you restart?</p>
+</div></div></details>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="todays-task">Today’s task<a href="#todays-task" class="hash-link" aria-label="Direct link to Today’s task" title="Direct link to Today’s task" translate="no">​</a></h2>
+<p>Open your Lesson 5 project in <strong>My Stuff</strong> in Scratch. If you saved a file instead, open a new <a href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener noreferrer" class="">Scratch editor</a> tab and choose <strong>File → Load from your computer</strong>.</p>
+<p>Try both outcomes. If one doesn’t work yet, fix that part first. Stick with one interaction until someone can play it from start to finish.</p>
+<p>Check the <a class="" href="/ist/scratch/problem-set-0/#build-it">project requirements</a>. What should your variable remember? What needs to repeat? Choose steps to reuse in a custom block. Call it with two different inputs. Can the player see or hear the difference?</p>
+<p>Try both outcomes again. Click the green flag. Does everything, including the variable, go back to the start?</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="get-ready-for-the-lesson-7-test">Get ready for the Lesson 7 test<a href="#get-ready-for-the-lesson-7-test" class="hash-link" aria-label="Direct link to Get ready for the Lesson 7 test" title="Direct link to Get ready for the Lesson 7 test" translate="no">​</a></h2>
+<p>Walk a partner through one interaction using both questions below.</p>
+<p><strong>Working on your own?</strong> Right-click a block in that interaction, choose <strong>Add Comment</strong> and answer both questions there.</p>
+<ul>
+<li class="">What happens first, what decides the outcome, and what repeats?</li>
+<li class="">Look at both calls to your custom block. Which steps do they share, and what changes when you give the block a different value?</li>
+</ul>
+<p>In your CODEX, jot down how to start and what the tester should try in Lesson 7.</p>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="submit-in-cs-room">Submit in CS Room<a href="#submit-in-cs-room" class="hash-link" aria-label="Direct link to Submit in CS Room" title="Direct link to Submit in CS Room" translate="no">​</a></h2>
+<ol>
+<li class="">In Scratch, choose <strong>File → Save to your computer</strong>. Keep a copy for Lesson 7.</li>
+<li class="">In <a href="https://www.csroom.org/classes" target="_blank" rel="noopener noreferrer" class="">CS Room</a>, choose your class and open <strong>Unit 0 · Lesson 6</strong>. Upload just your latest <code>.sb3</code>.</li>
+<li class="">Check that you see one project file. Choose <strong>Submit</strong> and look for <strong>Submitted</strong>.</li>
+</ol>
+<hr>
+<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary>Vocabulary</summary><div><div class="collapsibleContent_i85q">
+<!-- -->
+<ul>
+<li class=""><strong>Iteration</strong> — One pass through a set of steps that repeats.</li>
+<li class=""><strong>Loop</strong> — A part of a program that repeats a set of instructions.</li>
+<li class=""><strong>Variable</strong> — A named place to store a value that can change as a program runs.</li>
+<li class=""><strong>Procedure</strong> — A named set of instructions that a program can run whenever it needs them.</li>
+<li class=""><strong>Procedural abstraction</strong> — Using a procedure by name without having to repeat or know all the steps inside it.</li>
+<li class=""><strong>Parameter</strong> — A name in a procedure’s definition that stands for a value supplied when it runs.</li>
+<li class=""><strong>Argument</strong> — A value you give a procedure when you call it. Two calls to the same procedure can use different arguments.</li>
+<li class=""><strong>Initial state</strong> — The values a program starts with, such as a score of zero.</li>
+</ul>
+</div></div></details>
+<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary>Standards</summary><div><div class="collapsibleContent_i85q">
+<!-- -->
+<ul>
+<li class=""><a href="https://case.georgiastandards.org/a1215918-318b-4773-9229-26a266e3ad62/f91ce6ee-647c-4b67-9055-e401b81cf43a" target="_blank" rel="noopener noreferrer" class="">IT-IST-9.3</a> · <strong>Explain how instructions run in order, make choices, and repeat.</strong> Talk through what happens when someone interacts with your project. Show what runs first, what decides the outcome, and what repeats.</li>
+<li class=""><a href="https://case.georgiastandards.org/a1215918-318b-4773-9229-26a266e3ad62/50509bf3-d1d7-4bbc-83a5-9a8ed886225e" target="_blank" rel="noopener noreferrer" class="">IT-IST-9.4</a> · <strong>Explain how to write a set of steps once and use it again.</strong> Point to two calls to the same custom block. Explain which steps they share and what changes when the input changes.</li>
+<li class=""><a href="https://case.georgiastandards.org/a1215918-318b-4773-9229-26a266e3ad62/507b2d34-e42a-416d-b9ab-b6a40ec25bce" target="_blank" rel="noopener noreferrer" class="">IT-IST-10.1</a> · <strong>Test a program and track down the cause when a result is wrong.</strong> Try each new feature as you add it, then restart and check that the project goes back to its starting values.</li>
+<li class=""><a href="https://case.georgiastandards.org/a1215918-318b-4773-9229-26a266e3ad62/7f06103e-1545-471d-b2ea-6e7af906ce1b" target="_blank" rel="noopener noreferrer" class="">IT-IST-6.1</a> · <strong>Use computing terms to describe your work.</strong> Use loop, variable, and input as you walk someone through your blocks.</li>
+</ul>
+</div></div></details>
+<p><a class="" href="/ist/scratch/lesson-7/">Next → Lesson 7 · Partner test</a></p></article><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
+</body>
+</html>

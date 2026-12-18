@@ -6,7 +6,7 @@
 <title data-rh="true">Lesson 2 · Test your greeting · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/scratch/lesson-2/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 2 · Test your greeting · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/scratch/lesson-2/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-2/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-2/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#171a1e">
 <style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.751b08ed.css">
-<script src="/assets/js/runtime~main.64291e3e.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.22c12cfd.js" defer="defer"></script>
 <script src="/assets/js/main.eae08855.js" defer="defer"></script>
 </head>
 <body>
@@ -19,32 +19,36 @@
 <section class="lecture-cue" id="slide-1">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Test your greeting. CODEX warm-up. You type your name and the AI greets you. What is the input? What is the output? A string is a piece of text. Joining strings puts their characters end to end, in order. Joining “2” and “5” makes the text “25.” Adding the numbers 2 and 5 gives 7." src="/ist/scratch/slides/lesson-2/1.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Suppose I type Jo and an AI chatbot replies, “Good morning, Jo.” What’s the input? What’s the output? In your CODEX, label this Unit 0, Lesson 2 and copy the warm-up. Draw an arrow from what I supplied to what I got back. Which words did the program supply on its own?</p>
-<p>Copy the study notes. A string is a piece of text. Joining two strings puts their characters end to end, in order. When I put the text “2” beside the text “5,” I can read the result aloud as “25.” If I ask for the sum, I get seven. Today we’ll need the operation that puts text together.</p>
+<p>Suppose I type Jo and an AI chatbot replies, “Good morning, Jo.” What’s the input? What’s the output? In your CODEX, label this Unit 0, Lesson 2 and copy the warm-up. Draw an arrow from what I supplied to what I got back. Jo went in. The whole greeting came back out. Where can you spot your original input inside that output?</p>
+<p>Copy the study notes. A string is a piece of text. Joining two strings puts their characters end to end, in order. When I put the text “2” beside the text “5,” I can read the result aloud as “25.” If I ask for the sum, I get seven.</p>
+<p>That gives us a way to greet somebody by name. The program can supply the greeting, the person can supply the name, and we can join the two. We can do that with ordinary instructions in Scratch.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-2">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="Rows of small zeros and ones fill the screen. They show what machine instructions look like as bits." src="/ist/scratch/slides/lesson-2/2.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Somewhere in this screenful of bits are instructions a machine can follow. Suppose their job is to put a greeting on screen. If I wanted to change just one letter in the greeting, where would you start?</p>
+<p>How do we tell a computer to do even the first part, putting a greeting on screen? Here’s what instructions can look like to the machine. Suppose I wanted to change just one letter in the greeting. Looking at these bits, where would you start?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-3">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="The same dense rows of binary instructions remain on screen, with no words or Scratch blocks to identify the greeting." src="/ist/scratch/slides/lesson-2/3.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>I’m leaving the same bits up for a second look. We’ve decoded a letter from eight bits before. Here we’d also have to figure out which bits are the message and which bits tell the machine what to do with it. Let’s give ourselves a way to see that distinction.</p>
+<p>I’m leaving the same bits up for a second look. We’ve decoded a letter from eight bits before. Here we’d also have to figure out which bits are the message and which bits tell the machine what to do with it.</p>
+<p>Programmers can write their instructions in a form that’s easier for people to read. A program called a compiler can translate those instructions into machine code. Let’s look for the message in a readable example.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-4">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="A C greeting program. #include &lt;stdio.h&gt;. The main function, int main(void), calls printf(&quot;hello, world\n&quot;); inside braces." src="/ist/scratch/slides/lesson-2/4.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>There it is, halfway down the C program. Inside the quotation marks you can actually read <code>hello, world</code>. The word <code>printf</code> gives the instruction to display text. We’ll write C later. For now, notice how much easier it is to point to the part you’d change.</p>
+<p>There it is, halfway down the C program. Inside the quotation marks you can actually read <code>hello, world</code>. The word <code>printf</code> gives the instruction to display text. Those last two marks inside the quotes, a backslash and an n, tell it to start a new line after the greeting.</p>
+<p>We’ll write C later. For now, notice how much easier it is to point to the part you’d change. In Scratch we can keep that same message and give the instruction by fitting shapes together.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-5">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="Two connected Scratch blocks read “when green flag clicked” and “say hello, world.”" src="/ist/scratch/slides/lesson-2/5.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Here’s the idea in two Scratch blocks. Follow them from the top. When does the yellow block start the script? When someone clicks the green flag. What does the purple block tell the cat to do? Say <code>hello, world</code>. If I change the words in that white oval, which part of the program stays the same?</p>
+<p>Here’s the idea in two Scratch blocks. Follow them from the top. When does the yellow block start the script? When someone clicks the green flag. What does the purple block tell the cat to do? Say <code>hello, world</code>.</p>
+<p>If I change the words in that white oval, which part of the program stays the same? The click still starts the script. Only the message changes. Let’s put those two pieces together ourselves.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-6">
@@ -57,7 +61,7 @@
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="Scratch editor. The block palette is on the left, the script area in the center, the stage with the cat at upper right, and sprite and backdrop controls below the stage." src="/ist/scratch/slides/lesson-2/7.webp" decoding="async"></button></h2>
 <div class="cue-text">
 <p>Keep your Scratch editor open alongside these slides. Each picture will highlight one part of the editor. We’ll try things in your own project.</p>
-<p>Take a look at the whole editor before dragging anything. I can see blue blocks on my left and a cat on my right. I want to get an instruction from over here to make something happen over there. Where does the program go in between?</p>
+<p>If the blocks aren’t showing, select the Code tab. Take a look at the whole editor before dragging anything. I can see blue blocks on my left and a cat on my right. I want to get an instruction from over here to make something happen over there. Where does the program go in between?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-8">
@@ -70,7 +74,7 @@
 <section class="lecture-cue" id="slide-9">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="The empty center area is highlighted. This is where you drag and connect blocks to make a script." src="/ist/scratch/slides/lesson-2/9.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>The big empty space lit up in the middle is where we build our script. <em>In Scratch, drag the <code>say</code> block into the middle.</em> Check your palette. There’s still a <code>say</code> block there. Why? We dragged out a copy.</p>
+<p>The big empty space lit up in the middle is where we build our script. <em>In Scratch, drag the <code>say</code> block into the middle.</em> Check your palette. There’s still a <code>say</code> block there. We dragged out a copy. The one in the middle is ours to edit and run. Whose words will we see when it runs?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-10">
@@ -82,38 +86,42 @@
 <section class="lecture-cue" id="slide-11">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="The stage at upper right is highlighted. The cat is visible on the white stage, with the green flag and stop control above it." src="/ist/scratch/slides/lesson-2/11.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Now the picture highlights the stage, up on the right. There’s the cat. What do you think will happen if I click that loose block we just dragged out? <em>In Scratch, click the loose <code>say</code> block.</em> Where did the words appear in your project?</p>
-<p>Clicking a block let us test it. How could someone start our program if all they could see was the stage?</p>
+<p>Now the picture highlights the stage, up on the right. There’s the cat. What do you think will happen if I click that loose block we just dragged out? <em>In Scratch, click the loose <code>say</code> block.</em> There’s the greeting in a bubble next to the cat. The block stayed in the middle while its effect appeared on the stage.</p>
+<p>Clicking a block let us test it. How could someone start our program if all they could see was the stage and the buttons just above it?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-12">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="12" aria-haspopup="dialog" aria-label="Enlarge slide 12" aria-describedby="preview-12" title="Enlarge slide 12"><img id="preview-12" width="1440" height="810" loading="lazy" alt="The cat sits at the center of Scratch’s coordinate grid, at x = 0, y = 0. The horizontal axis ranges from −240 at the left to 240 at the right. The vertical axis runs from −180 at the bottom to 180 at the top." src="/ist/scratch/slides/lesson-2/12.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>First, a quick way to describe <em>where</em> on that stage. The cat is right where the lines meet, at x equals zero, y equals zero. Follow the orange x-axis to the right and x grows to 240. Follow the blue y-axis up and y grows to 180. For this greeting it can stay right in the middle. What we need now is a start signal.</p>
+<p>Before we start it from the stage, look at where our greeting appeared. These lines mark positions on the stage in the picture. You won’t need to draw them in your project.</p>
+<p>The cat is right where the lines meet, at x equals zero, y equals zero. Follow the orange x-axis to the right and x grows to 240. Follow the blue y-axis up and y grows to 180. For this greeting it can stay right in the middle. What we need now is a start signal.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-13">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="13" aria-haspopup="dialog" aria-label="Enlarge slide 13" aria-describedby="preview-13" title="Enlarge slide 13"><img id="preview-13" width="1440" height="810" loading="lazy" alt="Start a sprite with the green flag. Connect the green flag to say “hello, world.” Run the script and watch the stage." src="/ist/scratch/slides/lesson-2/13.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s try the green flag in your editor. <em>Click the red stop button. From Events drag out when green flag clicked. Leave a small gap above the say block. Click the green flag.</em> No greeting. Yet the purple block spoke when I clicked it. What’s missing? <em>Snap say under the flag block, type hello, world in its oval and click the green flag again.</em> There’s the bubble. Closing that little gap told Scratch which instruction belongs to the flag event.</p>
+<p>The little green flag above the stage gives the player a start button. Let’s see what makes a script respond to it.</p>
+<p><em>Click the red stop button. From Events drag out when green flag clicked. Leave a small gap above the say block. Click the green flag.</em> The previous bubble is gone and no new greeting appears. Yet the purple block spoke when I clicked it. What’s missing?</p>
+<p><em>Snap say under the flag block, type hello, world in its oval and click the green flag again.</em> There’s the bubble. Closing that little gap told Scratch which instruction belongs to the flag event.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-14">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="14" aria-haspopup="dialog" aria-label="Enlarge slide 14" aria-describedby="preview-14" title="Enlarge slide 14"><img id="preview-14" width="1440" height="810" loading="lazy" alt="Functions." src="/ist/scratch/slides/lesson-2/14.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Scratch has lots of built-in functions. We just used one of them. Someone has already worked out how to draw a speech bubble, size it to fit the text and put it beside a sprite. We can ask for that whole job by its name, <code>say</code>.</p>
+<p>We connected two blocks with different jobs. One listens for the flag. The other does something when we ask it to. Instructions like <code>say</code> have a name and a job. We call them functions. Someone has already worked out how to draw a speech bubble, size it to fit the text and put it beside a sprite. We can ask for that whole job by its name, <code>say</code>.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-15">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="15" aria-haspopup="dialog" aria-label="Enlarge slide 15" aria-describedby="preview-15" title="Enlarge slide 15"><img id="preview-15" width="1440" height="810" loading="lazy" alt="A single purple Looks block reads “say hello, world.” The greeting is an editable argument inside the block." src="/ist/scratch/slides/lesson-2/15.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Look inside <code>say</code>. The oval reads <code>hello, world</code>. What if I put a question in there? <em>In Scratch, change the text to <code>Ready to play?</code> and click the flag.</em> There’s a different sentence beside the same cat. Did the question mark make a box appear for me to type in? Try it. The cat knows how to display those words. We haven’t asked it to collect a reply.</p>
+<p>Look inside <code>say</code>. The oval reads <code>hello, world</code>. What if I put a question in there? <em>In Scratch, change the text to <code>Ready to play?</code> and click the flag.</em></p>
+<p>There’s a different sentence beside the same cat. Did the question mark make a box appear for me to type in? Look at the stage. There’s a bubble beside the cat, but nowhere to enter an answer. The cat knows how to display those words. We haven’t asked it to collect a reply.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-16">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="16" aria-haspopup="dialog" aria-label="Enlarge slide 16" aria-describedby="preview-16" title="Enlarge slide 16"><img id="preview-16" width="1440" height="810" loading="lazy" alt="Arguments." src="/ist/scratch/slides/lesson-2/16.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Inputs we give to functions are called arguments. Let’s look at the text we gave <code>say</code>. What argument did we just give it? <code>Ready to play?</code> <em>Change the text back to <code>hello, world</code> and click the flag.</em> Same function, different argument. What changed on your stage?</p>
+<p>Inputs we give to functions are called arguments. Let’s look at the text we gave <code>say</code>. What argument did we just give it? <code>Ready to play?</code> <em>Change the text back to <code>hello, world</code> and click the flag.</em> Same function, different argument. The bubble now shows the original greeting again. That’s how we can tell the function ran with our new text.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-17">
@@ -125,7 +133,7 @@
 <section class="lecture-cue" id="slide-18">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="18" aria-haspopup="dialog" aria-label="Enlarge slide 18" aria-describedby="preview-18" title="Enlarge slide 18"><img id="preview-18" width="1440" height="810" loading="lazy" alt="Input flows into a box labeled algorithm. An arrow leads from that box to output." src="/ist/scratch/slides/lesson-2/18.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Follow the arrows from left to right. We start with input. The box labeled “algorithm” stands for the steps Scratch follows. What those steps produce is the output. Can we fit our one purple block into that picture?</p>
+<p>Think about what happened when you clicked the flag. Let’s draw what happened inside the one instruction that made the bubble. Follow the arrows from left to right. We start with input. The box labeled “algorithm” stands for the steps Scratch follows. What those steps produce is the output. Can we fit our one purple block into that picture?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-19">
@@ -143,16 +151,21 @@
 <section class="lecture-cue" id="slide-21">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="21" aria-haspopup="dialog" aria-label="Enlarge slide 21" aria-describedby="preview-21" title="Enlarge slide 21"><img id="preview-21" width="1440" height="810" loading="lazy" alt="The text “hello, world” goes into the say block. The cat displays “hello, world” in a speech bubble." src="/ist/scratch/slides/lesson-2/21.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>There’s the cat with “hello, world” in its bubble. It’ll say exactly that on the next flag click too. Let’s make a version where the <em>person at the keyboard</em> decides part of what the cat says.</p>
+<p>There’s the cat with “hello, world” in its bubble. It’ll say exactly that on the next flag click too. That works for a fixed message. Our warm-up had a person supply part of the message. Let’s practice that with a favorite color, so you can make your own greeting afterward.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-22">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="22" aria-haspopup="dialog" aria-label="Enlarge slide 22" aria-describedby="preview-22" title="Enlarge slide 22"><img id="preview-22" width="1440" height="810" loading="lazy" alt="Ask for a color and use the answer. Ask for a favorite color. Try two say blocks for “You chose” and the color. What happened to the first message? Show both parts in one bubble." src="/ist/scratch/slides/lesson-2/22.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s go back to Scratch and practice with a color. <em>Detach the greeting from the flag. Snap the ask and wait block from Sensing under the flag. Enter “What’s your favorite color?” Attach a <code>say</code> block containing <code>You chose</code>. Add a second <code>say</code> containing the blue <code>answer</code> oval. Click the flag and enter teal.</em></p>
-<p>I can see “teal.” Where did “You chose” go? Maybe the first block never ran. How could we tell? <em>Slip a one-second wait between the two say blocks. Restart and enter teal again.</em> There are the words, and now the color has replaced them. Both instructions worked. Each one gets the same bubble.</p>
-<p>I’d like both pieces to stay in it together. <em>Remove the wait and second say. From Operators, drag a green <code>join</code> block into the remaining <code>say</code>. Enter <code>You chose</code> in the first slot and drag <code>answer</code> into the second. Restart and enter teal.</em></p>
-<p>Read the result exactly as Scratch wrote it. <code>You choseteal</code>. Where would you put a space so it works for any color? <em>Add one space after <code>chose</code>. Restart and enter teal.</em> <code>You chose teal</code>. <em>Restart and enter rust.</em> <code>You chose rust</code>. I changed my reply, left the blocks alone and got a sentence about the new color. Let’s follow what traveled between those blocks.</p>
+<p>Go back to your Scratch editor. Keep the flag. Pull the purple greeting block off it and set it to one side. <em>From Sensing, snap the light-blue <code>ask … and wait</code> block under the flag. Type “What’s your favorite color?” into its white slot.</em></p>
+<p>Run it. There’s the question beside the cat and a box at the bottom of the stage. Type teal and press Enter. The box closes. We gave Scratch a color. How do we get the cat to use it?</p>
+<p><em>Snap the loose purple <code>say</code> under the question. Change its words to <code>You chose</code>. Snap a second untimed <code>say</code> below it. From Sensing, drag the oval labeled <code>answer</code> into the white slot of that second block.</em> See how the oval still says <code>answer</code>? It will supply whatever the person last typed.</p>
+<p><em>Click the flag, type teal and press Enter.</em> I see “teal.” Where did “You chose” go?</p>
+<p>Maybe the first block never ran. Let’s slow the stack down and watch. <em>From Control, slide <code>wait 1 seconds</code> between the two purple blocks until it snaps in. Restart and enter teal again.</em></p>
+<p>There’s “You chose,” then “teal” takes its place. Both instructions worked. Each one writes to the same bubble, and the second replaces the first. Keeping the first one up longer gave us two separate messages. I want one message with both pieces.</p>
+<p><em>Pull the wait and everything below it away from the first <code>say</code>. From Operators, drag the green <code>join</code> oval into the first <code>say</code> block’s white slot. Type <code>You chose</code> in the first slot of <code>join</code>. From Sensing, drag <code>answer</code> into its second slot. Restart and enter teal.</em></p>
+<p>Read the result exactly as Scratch wrote it. <code>You choseteal</code>. Both pieces made it into the same bubble. Where would you put a space so it works for any color?</p>
+<p><em>Add one space after <code>chose</code>. Restart and enter teal.</em> <code>You chose teal</code>. <em>Restart and enter rust.</em> <code>You chose rust</code>. I changed my reply, left the blocks alone and got a sentence about the new color. Leave that version in your editor. We’ll trace the same idea with a name in the pictures.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-23">
@@ -164,25 +177,27 @@
 <section class="lecture-cue" id="slide-24">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="Return values." src="/ist/scratch/slides/lesson-2/24.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Functions can give us information back. We call those results return values. If I ask you for your name, I’d like to use what you give me in my very next sentence. How do I get your reply into that sentence in Scratch?</p>
+<p>Functions can give us information back. We call those results return values. If I ask you for your name, I’d like to use what you give me in my very next sentence. But how does Scratch make that value available to a different block?</p>
+<p>Think back to the shape of Scratch’s question block on the previous slide. It snaps into a stack. It won’t fit inside the white slot of <code>say</code>. So where did we get that little blue oval we used for the color?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-25">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="Variables." src="/ist/scratch/slides/lesson-2/25.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Variables give us a place to keep a value. When <code>ask and wait</code> finishes, Scratch stores the reply in a built-in variable called <code>answer</code>. It’s the separate blue <code>answer</code> oval that fits inside another block. Think back to our colors. After the first run it held <code>teal</code>. After our last reply it held <code>rust</code>. The oval has one name in our script, and its contents can change.</p>
+<p>We found it in Sensing. Variables give us a place to keep a value. When <code>ask and wait</code> finishes, Scratch stores the reply in a built-in variable called <code>answer</code>. It’s the separate blue <code>answer</code> oval that fits inside another block.</p>
+<p>Think back to our colors. After the first run it held <code>teal</code>. After our last reply it held <code>rust</code>. The oval has one name in our script, and its contents can change.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-26">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="An arrow connects input to a box labeled algorithm; a second arrow connects the box to output." src="/ist/scratch/slides/lesson-2/26.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s trace a second algorithm. We’re back to input on the left and output on the right. This time we want a value we can use in the next step. What do we have before the player has typed a thing?</p>
+<p>Let’s trace a second algorithm. We’re back to input on the left and output on the right. This time we want a value we can use in the next step. There are two people’s words to keep straight here. We wrote the question when we built the program. The player types a reply when they run it. Which words are already there before we click the flag?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-27">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="27" aria-haspopup="dialog" aria-label="Enlarge slide 27" aria-describedby="preview-27" title="Enlarge slide 27"><img id="preview-27" width="1440" height="810" loading="lazy" alt="The question “What’s your name?” is the input to the algorithm box. An arrow leads from the box to output." src="/ist/scratch/slides/lesson-2/27.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>We have the wording of the question. It’s already there, on the left. “What’s your name?” is the input to the algorithm even though we don’t yet know the name.</p>
+<p>We have the wording of the question. It’s already there, on the left. “What’s your name?” is the input to the algorithm even though we don’t yet know the name. That’s why those words appear on the way <em>into</em> the question block. The program couldn’t show the question without them.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-28">
@@ -201,18 +216,19 @@
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="30" aria-haspopup="dialog" aria-label="Enlarge slide 30" aria-describedby="preview-30" title="Enlarge slide 30"><img id="preview-30" width="1440" height="810" loading="lazy" alt="A purple say block contains a green join block. Join takes the greeting “hello, ” and the blue answer reporter as its two inputs." src="/ist/scratch/slides/lesson-2/30.webp" decoding="async"></button></h2>
 <div class="cue-text">
 <p>Look at the shapes inside this purple block. The blue <code>answer</code> oval fits inside the green <code>join</code>, and the whole green oval fits inside <code>say</code>. If Scratch has to display a finished message, which piece of work needs to finish first?</p>
+<p>Start with the blue oval in the middle. It supplies the name. Then the green oval makes the whole message, and only then can the purple block display it. Let’s take that apart slowly.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-31">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="31" aria-haspopup="dialog" aria-label="Enlarge slide 31" aria-describedby="preview-31" title="Enlarge slide 31"><img id="preview-31" width="1440" height="810" loading="lazy" alt="The diagram starts again with input, an arrow to the algorithm box, and an arrow from the box to output." src="/ist/scratch/slides/lesson-2/31.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>We’re back to our input, algorithm and output diagram. This time let’s trace just the green part of the block we saw a moment ago. How many inputs will we need on the left?</p>
+<p>We’re back to our input, algorithm and output diagram. This time let’s trace just the green part of the block we saw a moment ago. Cover the purple part in your mind. The green block alone has two slots. What goes into each one?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-32">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="32" aria-haspopup="dialog" aria-label="Enlarge slide 32" aria-describedby="preview-32" title="Enlarge slide 32"><img id="preview-32" width="1440" height="810" loading="lazy" alt="The text “hello, ” and the answer reporter appear together on the input side of the algorithm box." src="/ist/scratch/slides/lesson-2/32.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Our algorithm gets two pieces of text, in order. The first is the fixed greeting, “hello,” with a space after the comma. The second comes from <code>answer</code>. Which piece would change if a different person ran the program?</p>
+<p>Our algorithm gets two pieces of text, in order. The first is the fixed greeting, “hello,” with a space after the comma. The second comes from <code>answer</code>. If someone else typed Jo, only the value in <code>answer</code> would change. How do we turn those two pieces into one message?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-33">
@@ -224,13 +240,13 @@
 <section class="lecture-cue" id="slide-34">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="34" aria-haspopup="dialog" aria-label="Enlarge slide 34" aria-describedby="preview-34" title="Enlarge slide 34"><img id="preview-34" width="1440" height="810" loading="lazy" alt="The greeting “hello, ” and answer go into join. An arrow comes out with the single text value “hello, David.”" src="/ist/scratch/slides/lesson-2/34.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>We gave <code>join</code> two strings and got one string back, <code>hello, David</code>. Where on this drawing is the cat? It hasn’t appeared yet. Making the text and displaying it are two jobs we can follow separately.</p>
+<p>We gave <code>join</code> two strings and got one string back, <code>hello, David</code>. Where on this drawing is the cat? There’s no cat in this picture. The characters on the right are the result we can hand to another block. Making the text and displaying it are two jobs we can follow separately.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-35">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="35" aria-haspopup="dialog" aria-label="Enlarge slide 35" aria-describedby="preview-35" title="Enlarge slide 35"><img id="preview-35" width="1440" height="810" loading="lazy" alt="At the right of the screen an arrow points to the joined text “hello, David.” The preceding calculation has faded out." src="/ist/scratch/slides/lesson-2/35.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Keep your eye on <code>hello, David</code>. That’s the value coming <em>out</em> of <code>join</code> on the right.</p>
+<p>Keep your eye on <code>hello, David</code>. That’s the value coming <em>out</em> of <code>join</code> on the right. We’re about to follow just that piece of text into the purple block. Watch where that same arrow and its text move next.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-36">
@@ -249,12 +265,14 @@
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="38" aria-haspopup="dialog" aria-label="Enlarge slide 38" aria-describedby="preview-38" title="Enlarge slide 38"><img id="preview-38" width="1440" height="810" loading="lazy" alt="The joined text “hello, David” goes into say. The final arrow points to the cat showing “hello, David” in one speech bubble." src="/ist/scratch/slides/lesson-2/38.webp" decoding="async"></button></h2>
 <div class="cue-text">
 <p>There’s our bubble. It says <code>hello, David</code>. To trace a surprise, work backward from what you see. If I enter Jo and still see David, I’d check where the name came from. If I see the right name pressed against the greeting, I’d look at the two pieces of text I joined. Those are different clues.</p>
+<p>Think back to Jo and the chatbot. We can now point to what the person supplied, what the program added, and the instruction that let the person see the result.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-39">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="39" aria-haspopup="dialog" aria-label="Enlarge slide 39" aria-describedby="preview-39" title="Enlarge slide 39"><img id="preview-39" width="1440" height="810" loading="lazy" alt="Test your greeting. Try two names and check that each appears in a single greeting bubble. In Scratch, choose File → Save to your computer. Upload the newest Greeting.sb3 and submit it in CS Room, Lesson 2." src="/ist/scratch/slides/lesson-2/39.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Now build your own greeting in Scratch. Choose what your cat says. Start with the green flag and try two names, one on each run. Do you get one bubble that greets the person who actually typed? Follow the blocks in order and explain why that order matters.</p>
+<p>Go back to your Scratch project. Your color example already reacts to the person at the keyboard. Your task now is to make the cat ask the player’s name and greet that player. Choose your own words.</p>
+<p>Start with the green flag and try two names, one on each run. After each reply, do you get one bubble that greets the person who actually typed? The second run is the one that can catch a name you accidentally left fixed in the code. Follow the blocks in order and explain why that order matters.</p>
 <p><em>Choose File → Save to your computer after the last test.</em> If there are several downloads, find the newest one and make sure it’s named <code>Greeting.sb3</code>. Open Unit 0 · Lesson 2 in CS Room, upload that file, check its name in the assignment, then submit.</p>
 </div>
 </section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>

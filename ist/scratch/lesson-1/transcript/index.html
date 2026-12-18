@@ -6,7 +6,7 @@
 <title data-rh="true">Lesson 1 · Find the number · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/scratch/lesson-1/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 1 · Find the number · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/scratch/lesson-1/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-1/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-1/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#171a1e">
 <style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.751b08ed.css">
-<script src="/assets/js/runtime~main.64291e3e.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.22c12cfd.js" defer="defer"></script>
 <script src="/assets/js/main.eae08855.js" defer="defer"></script>
 </head>
 <body>
@@ -19,59 +19,64 @@
 <section class="lecture-cue" id="slide-1">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Find the number. CODEX warm-up. A list of names runs from A to Z. Patel is in the middle. Would you look before or after Patel for Kim? Why? Study notes. An algorithm is a set of steps for solving a problem. Pseudocode describes those steps in everyday words. A linear search checks one item at a time. If you turn over six face-down cards looking for the ace, you might find it on the first check or the sixth." src="/ist/scratch/slides/lesson-1/1.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Suppose you have a list of names in order from A to Z. You look right in the middle and see Patel. You’re looking for Kim. Would you look before Patel or after? Why?</p>
-<p>In your CODEX, label this Unit 0, Lesson 1. Copy the question, write your answer and copy the study notes. We’ll put your decision to the test when we search a whole phone book.</p>
+<p>Suppose I want Kim’s number. I open an alphabetical list right in the middle and see Patel. I haven’t seen Kim anywhere yet. Do I already know something about where Kim could be? Would you look before Patel or after? What lets you decide?</p>
+<p>In your CODEX, label this Unit 0, Lesson 1. Copy the question, explain your choice and copy the study notes. We’ll come back to Kim and Patel when we search a phone book. First, how did a phone manage to store all those names?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-2">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="A keyboard diagram shows letters, digits and punctuation on individual keys." src="/ist/scratch/slides/lesson-1/2.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>We managed to spell <code>BOW</code> with our chart. Now I’d like to send a friend the word <code>café</code>, with that little mark over the e. <em>Point to E on the keyboard.</em> Where’s the key for that?</p>
+<p>Last time we sent a B by looking up its code, 66, on our ASCII chart. The person at the other end could look up 66 and get the same B.</p>
+<p>Now I want to send the word <code>café</code>. <em>Point to E on the keyboard.</em> I can see an E key, but I want the little mark over it too. How could I choose a character that doesn’t have a key of its own?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-3">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="A pop-up over the letter a offers eight accented letters or related forms, each with a numbered shortcut." src="/ist/scratch/slides/lesson-1/3.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>On some keyboards I can hold down the e to get a menu. Let’s try another key. Here I’ve held down the a. How many choices do I get for that one letter? But even if I can type a letter, we’ve got another problem. What number am I going to send if the letter’s missing from our ASCII chart?</p>
+<p>Some keyboards give you more choices when you hold down a key. This picture shows what happened when someone held down A. <em>Trace the choices above the numbered shortcuts.</em> Eight choices from one key. A similar menu for E lets me pick é.</p>
+<p>That solves the typing problem. Here’s a different problem. My friend’s phone has to know which choice I made. If I send the ASCII code for an ordinary e, what will my friend see? Just e. We need a code for the character I actually chose.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-4">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="An emoji picker displays a grid of faces with different expressions." src="/ist/scratch/slides/lesson-1/4.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>And here’s a whole keyboard of emoji. Which of these faces have you used today?</p>
-<p>Suppose we gave ourselves every possible pattern of eight bits. How many choices would we have? We could count from 0 through 255. That’s 256 choices. Could we fit letters from every language you know into those slots and still have room for all these faces?</p>
+<p>An emoji picker works like a much bigger version of that menu. Look at two of these faces that you’d use to mean different things. We need a way to tell them apart, too.</p>
+<p>Would one byte per character do it? A bit has two choices. Two bits give us four patterns. Each extra bit doubles the count, so eight bits give us 256 patterns in all, from 0 through 255. That’s already too few for all the writing systems we’d want to include. Let’s see how a phone handles one of those faces.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-5">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="Unicode." src="/ist/scratch/slides/lesson-1/5.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>So let’s do what we did with ASCII, on a much bigger scale. Unicode gives characters numbers. We get to keep 65 for capital A, and now we’ve got room for é and for characters from thousands of years ago. Even a face on that keyboard can be a character. Let me send you one.</p>
+<p>Unicode is our shared list of characters. Each entry has an identifying number. Characters you already know still work. Capital A has the number 65. An accented letter has its own entry, and so does the laughing face we’re about to send.</p>
+<p>Now we have two jobs. First, agree on which character we mean. Then write its number in bytes that can travel from one phone to another. The rule we’ll use for that second job is called UTF-8.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-6">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="Four UTF-8 bytes, shown together: 11110000 10011111 10011000 10000010." src="/ist/scratch/slides/lesson-1/6.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>How many bytes did I just send you? <em>Point along the row in groups of eight.</em> Thirty-two bits. That’s four bytes, all for one character. I used a set of rules called UTF-8 to turn the character into those bytes.</p>
-<p>Out of curiosity, what if we did exactly what we did with the lights and treated the whole row as one giant binary number?</p>
+<p><em>Trace the first eight digits, then the next eight.</em> I can group what you see into four bytes, <code>11110000</code>, <code>10011111</code>, <code>10011000</code> and <code>10000010</code>. UTF-8 can use different numbers of bytes for different characters. Capital A takes one. This face takes four.</p>
+<p>Suppose I handed you the same digits without telling you they were text. You could line them up as one long binary number, just as we did with the place-value cards. Let’s see what that would give you.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-7">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="The same four bytes read as one number: 4,036,991,106." src="/ist/scratch/slides/lesson-1/7.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>We’d get 4,036,991,106. Any idea what I sent you? Even if you did all that math, you’d still need to know how to read those bytes. Let’s have the phone read them as UTF-8.</p>
+<p>Four billion, thirty-six million, nine hundred ninety-one thousand, one hundred six. That’s the value of those 32 bits read as one big number. Where’s the face? We haven’t used the rule that tells us these bytes belong together as text.</p>
+<p>The phone still has exactly the four bytes we sent. The change is that it decodes them using UTF-8.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-8">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="8" aria-haspopup="dialog" aria-label="Enlarge slide 8" aria-describedby="preview-8" title="Enlarge slide 8"><img id="preview-8" width="1440" height="810" loading="lazy" alt="A laughing face with tears is labeled with its Unicode code point, U plus 1 F 6 0 2." src="/ist/scratch/slides/lesson-1/8.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>There it is. Face with Tears of Joy. The label <code>U+1F602</code> is its number in Unicode, called a code point. The phone got that number by decoding the four bytes.</p>
-<p>Now, did I send you a picture of every tooth in that smile? Let’s open the very same message on a different phone.</p>
+<p>In UTF-8, the first few bits tell the phone how much to read. Our first byte started with <code>11110</code>. That’s the signal to read four bytes together. The phone sets aside the bits that mark the group and uses the remaining bits to get the character’s number, 128,514.</p>
+<p>Look up that number in Unicode and you get Face with Tears of Joy. See <code>U+1F602</code> beside the face? That’s the Unicode label for this character. The part after the plus sign is the same number written in base sixteen, also called hexadecimal. You don’t need to memorize it. The useful part is that both phones can look up the same entry.</p>
+<p><em>Point to the smile.</em> Did those four bytes specify where to draw each tooth? Let’s compare what a second device draws from the very same message.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-9">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="Another rendering of the same laughing face uses a flat yellow face, blue tears and an open mouth with a pink tongue." src="/ist/scratch/slides/lesson-1/9.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Point to the mouth.</em> Now I see a pink tongue. What changed about the tears?</p>
+<p><em>Point to the mouth and then to the tears.</em> This version has a pink tongue. The shape of the tears changed too. Could you tell which phone drew which face from the character number alone? No. Both have the same number. Let’s look at one more.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-10">
@@ -84,7 +89,7 @@
 <section class="lecture-cue" id="slide-11">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="RGB." src="/ist/scratch/slides/lesson-1/11.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s give ourselves three lights. A red one, a green one and a blue one. That’s where the letters RGB come from. Now all we need to agree on is how bright to make each one.</p>
+<p>Think of the three knobs on three lights. One knob controls red, one green and one blue. We’ll keep the amounts in that order, which is why the name is RGB. If I want only red, I turn up the first knob and leave the other two at zero. How might I get a color that none of those three lights makes by itself?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-12">
@@ -96,20 +101,21 @@
 <section class="lecture-cue" id="slide-13">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="13" aria-haspopup="dialog" aria-label="Enlarge slide 13" aria-describedby="preview-13" title="Enlarge slide 13"><img id="preview-13" width="1440" height="810" loading="lazy" alt="Three adjacent squares show the RGB channels, red, green and blue from left to right." src="/ist/scratch/slides/lesson-1/13.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Here are three separate spots. Now they’re in RGB order from left to right, red, green and blue. Now imagine turning the lenses until all three patches of light land in exactly the same spot. Before we do that, I’m going to choose the brightness of each light. See if you recognize the numbers.</p>
+<p>Here are three separate spots in RGB order from left to right, red, green and blue. Imagine turning the lenses until all three patches of light land in exactly the same spot. Before we do that, I’m going to choose the brightness of each light. See if you recognize the numbers.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-14">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="14" aria-haspopup="dialog" aria-label="Enlarge slide 14" aria-describedby="preview-14" title="Enlarge slide 14"><img id="preview-14" width="1440" height="810" loading="lazy" alt="72, 73 and 33, from left to right." src="/ist/scratch/slides/lesson-1/14.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Read across.</em> 72, 73, 33. If I open those three bytes in a text editor using ASCII, what am I saying to you? <code>HI!</code></p>
-<p>I’ll leave every bit alone. This time I’m going to tell a drawing program to use those same three bytes for the color of one dot.</p>
+<p>Let’s read the three numbers one way we already know. On the ASCII chart 72 is H, 73 is I, and 33 is an exclamation mark. Read those characters in order and you’ve got <code>HI!</code>. We used each number as a separate lookup.</p>
+<p>Now imagine handing the same three bytes to a drawing program. This time they belong to one dot, and their positions have different jobs. Watch which color each number lands on.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-15">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="15" aria-haspopup="dialog" aria-label="Enlarge slide 15" aria-describedby="preview-15" title="Enlarge slide 15"><img id="preview-15" width="1440" height="810" loading="lazy" alt="The three channel values appear on their squares: red 72, green 73 and blue 33." src="/ist/scratch/slides/lesson-1/15.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Each light gets a byte. Zero means off. At 255 it’s as bright as it goes. I’ve got 72 for red, 73 for green and 33 for blue. So I’ve got almost equal amounts of which two? And quite a bit less of which one?</p>
+<p><em>Point to 72, then 73, then 33.</em> For red we’ve got 72 out of a possible 255. Green is almost exactly as bright at 73. Blue is 33, less than half the red setting. Notice that 72 here tells me how much light to use. I’m no longer looking up the letter H.</p>
+<p>The colored boxes show which knob each value controls. In a moment we’ll let the three lights overlap and see just one result.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-16">
@@ -128,60 +134,61 @@
 <section class="lecture-cue" id="slide-18">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="18" aria-haspopup="dialog" aria-label="Enlarge slide 18" aria-describedby="preview-18" title="Enlarge slide 18"><img id="preview-18" width="1440" height="810" loading="lazy" alt="A small laughing-face emoji appears in the center of an image viewer surrounded by gray space." src="/ist/scratch/slides/lesson-1/18.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>There’s our laughing face again, right in the middle of all that gray. Can you make out any individual dots at this size? Let’s zoom in.</p>
+<p>There’s our face again, small enough that the edge of the eye looks like a continuous curve. Imagine laying a grid over the drawing. Each tiny square in the grid would need its own RGB setting. Can you pick out even one square at this size? Let’s enlarge the same drawing.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-19">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="19" aria-haspopup="dialog" aria-label="Enlarge slide 19" aria-describedby="preview-19" title="Enlarge slide 19"><img id="preview-19" width="1440" height="810" loading="lazy" alt="The same emoji is enlarged until the whole face almost fills the image viewer." src="/ist/scratch/slides/lesson-1/19.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Now the face almost fills the window. Look at the curved edge of one eye. It still looks smooth. What do you think we’ll see if we zoom in again?</p>
+<p><em>Follow the dark curve above the smile.</em> We’ve made the face bigger, but we haven’t asked anyone to redraw it. I’m going to zoom in on that boundary between dark brown and yellow. If it really is a grid, what might give the grid away?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-20">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="20" aria-haspopup="dialog" aria-label="Enlarge slide 20" aria-describedby="preview-20" title="Enlarge slide 20"><img id="preview-20" width="1440" height="810" loading="lazy" alt="A closer zoom reveals square pixels along the curved edges of the eyes." src="/ist/scratch/slides/lesson-1/20.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Trace the little steps along the curve.</em> There they are. Each square is a pixel. Point to one that’s somewhere between brown and yellow. That square gets its own three numbers, too.</p>
-<p>If I store three bytes per pixel, what does a million-pixel picture cost me? Three million bytes just for the colors, before I do anything to shrink the file. What if I want the face to move?</p>
+<p><em>Trace the steps along the curve.</em> There’s the grid. Each little square is a pixel. One pixel is brown, its neighbor is a lighter brown, and a few squares farther over we’re in yellow. Those in-between shades help the curve look smooth when we zoom back out.</p>
+<p>One pixel takes three bytes in our example. Two adjacent pixels take six. A million pixels would take three million bytes just for the colors before shrinking the file. So far all that gives us one still picture. What could we change to make something in it move?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-21">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="21" aria-haspopup="dialog" aria-label="Enlarge slide 21" aria-describedby="preview-21" title="Enlarge slide 21"><img id="preview-21" width="1440" height="810" loading="lazy" alt="A hand holds a flipbook open to a drawing of a child beneath a cloud. Flipping successive drawings can show motion." src="/ist/scratch/slides/lesson-1/21.webp" decoding="async"></button></h2>
 <div class="cue-text">
 <p>Take a look at the cloud in this flipbook. Suppose on the next page I draw one raindrop just below it. On the page after that, I put the drop a little lower. <em>Sketch the three pictures side by side. Point to each in quick succession.</em> What will you see if I flip through fast enough?</p>
-<p>The drop looks like it’s falling. Each picture is still. Play a sequence of pictures, or frames, fast enough and we have video. There’s one thing missing from my rainstorm. What would you hear?</p>
+<p>The drop looks like it’s falling. Each picture is still. Play a sequence of pictures, or frames, fast enough and we have video. There’s one thing missing from my rainstorm. What would you hear? The sound of the rain. So far we’ve only described what we’d see.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-22">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="22" aria-haspopup="dialog" aria-label="Enlarge slide 22" aria-describedby="preview-22" title="Enlarge slide 22"><img id="preview-22" width="1440" height="810" loading="lazy" alt="Notes arranged across a musical staff represent a sequence of pitches and durations." src="/ist/scratch/slides/lesson-1/22.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Look at the notes on this sheet of music. What would I have to tell a computer to get it to play just one of them? <em>Hum one short note, then hold the same note longer.</em> If I told the computer which piano key to play, could it tell those two apart? I’d have to give it the duration, too. <em>Hum the note again, more softly.</em> What did I change that time?</p>
+<p>We can start with a simpler sound than rain. Look at the notes on this sheet of music. What would I have to tell a computer to get it to play just one of them? <em>Hum one short note, then hold the same note longer.</em> If I told the computer which piano key to play, could it tell those two apart? I’d have to give it the duration, too.</p>
+<p><em>Hum the note again, more softly.</em> What did I change that time? Same note, same length. I changed how loud it was.</p>
 <p>We could agree to use three numbers for a note. One for pitch, one for duration, one for loudness. A moment ago three numbers gave us a color. Before that, they said hello. How does a computer know which of those things to do?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-23">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="23" aria-haspopup="dialog" aria-label="Enlarge slide 23" aria-describedby="preview-23" title="Enlarge slide 23"><img id="preview-23" width="1440" height="810" loading="lazy" alt="An arrow leads from input into an unlabeled box, and another leads from the box to output." src="/ist/scratch/slides/lesson-1/23.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Point to the empty box.</em> I’ll give you 72, 73, 33 as the input. What’s the output?</p>
-<p>You could say <code>HI!</code> and be right. You could point to that yellowish square and be right. I left out the most important part of the question. What instructions are in the box?</p>
+<p><em>Point to the input arrow.</em> Here come the bytes 72, 73, 33 again. Imagine the rule in the box says “look up each character in ASCII.” Follow the output arrow. Out comes <code>HI!</code>. Now suppose the rule says “use these as red, green and blue.” What comes out this time? One olive-colored pixel.</p>
+<p>Same input both times. Once we knew what the box did, we could predict the output. Let’s give a name to the steps inside and try writing some ourselves.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-24">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="A box labeled algorithm." src="/ist/scratch/slides/lesson-1/24.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>The steps we follow to solve a problem are an algorithm. Let’s pick a problem you’ve probably solved hundreds of times without thinking much about the steps.</p>
+<p>A sequence of steps for solving a problem is an algorithm. To describe one, it helps to know where we start and what would count as finished. For the next problem I’ll give you the name of a person, and I want you to find their number. What collection of information would you need before you could even begin?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-25">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="A contacts app icon resembles an address book with a portrait and colored index tabs." src="/ist/scratch/slides/lesson-1/25.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>I want to call someone. I know their name, but I couldn’t tell you their number. Do you recognize this icon? What do I open?</p>
+<p>Do you recognize this icon? It opens my contacts, a list that pairs each name with a number. Let’s see what order those names are in.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-26">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="A phone contacts list groups names alphabetically, with a search field above and a letter index along the right edge." src="/ist/scratch/slides/lesson-1/26.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Here are my contacts. I want Mario. Before I even start typing, watch where your eyes go. Did you read Bowser, then Bowser Jr., then every single name in order?</p>
-<p>A few letters in the search box and the phone can narrow this down for me. What work did I just ask it to do?</p>
+<p>Our contacts supply the missing information. I can see Bowser and Bowser Jr. near the top, then Daisy. I want Mario. My eye jumps down the list because I know M comes after B and D. If the names were in the order I met these people, that shortcut could send me right past him.</p>
+<p>I could tap Mario, or type a few letters in the search box. Either way, getting the right contact requires matching the name I want with an entry in this list.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-27">
@@ -197,40 +204,44 @@
 <p>It works. It’s a linear search. If this book had a thousand pages and I wanted the very last name, though, we’d be here a while.</p>
 <p>I can do better. Watch how fast I go this time. <em>Point to every other name.</em> Ali, Chen, Ellis, Grant. Done. Ford must be missing.</p>
 <p>Would you let me get away with that? Point to the page I skipped that could still have Ford on it. Why that one? Ellis comes before Ford. Grant comes after. <em>Go back one page.</em> There’s Ford. So I can keep my shortcut if I remember to check the page I jumped over when I went too far.</p>
-<p>How would you actually open a thick phone book? <em>Point to Diaz.</em> Suppose I land right in the middle. I want to get rid of a whole handful of pages. Which ones will you let me set aside?</p>
+<p>Can I rule out more than one page at a time, without risking that I’ll jump over Ford? How would you actually open a thick phone book? <em>Point to Diaz.</em> Suppose I land right in the middle. I want to get rid of a whole handful of pages. Which ones will you let me set aside?</p>
 <p><em>Cross out Ali through Diaz.</em> Ford comes after Diaz. I didn’t even have to look at Ali, Bell or Chen. This is binary search. How many names are left? Just Ellis, Ford and Grant. Let’s do the very same thing again. <em>Point to the middle of those three.</em> There’s Ford. Two checks.</p>
-<p>Remember Kim and Patel? You did the hard part in the warm-up. You had a reason to throw out half the list. <em>Restore the row. Swap Bell and Grant.</em> Now I’m looking for Bell. Diaz still sends me left. Where did Bell end up?</p>
+<p>What did you decide about Kim and Patel? K comes before P, so Kim has to come before Patel on an alphabetical list. What would break if I moved just two names? <em>Restore the row. Swap Bell and Grant.</em> Now I’m looking for Bell. Diaz still sends me left. Where did Bell end up?</p>
 <p>All the way on the right. That’s the price of the shortcut. The names have to be in order. <em>Put Bell and Grant back.</em> In a thousand-page book, one check can leave me about 500 pages. Do it again and I’m down to about 250. One more and I’m down to 125. Let’s put those savings on a graph.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-29">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="29" aria-haspopup="dialog" aria-label="Enlarge slide 29" aria-describedby="preview-29" title="Enlarge slide 29"><img id="preview-29" width="1440" height="810" loading="lazy" alt="An empty graph has problem size on the horizontal axis and time to solve on the vertical axis." src="/ist/scratch/slides/lesson-1/29.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Trace the bottom axis from left to right.</em> The size of the problem is the number of pages in the phone book. <em>Trace the vertical axis upward.</em> The time to solve it goes up this way. Let’s measure that time by counting the pages we check. For each book, imagine the hardest name to find.</p>
+<p>We’ve tried all three searches on seven names. Now let’s compare them on books of different sizes. <em>Trace the horizontal axis.</em> A point farther right means a bigger book. <em>Trace upward.</em> A point higher up means more pages checked. That’s how we’ll measure the time to solve this problem.</p>
+<p>We’ll look at the hard case for each method. A lucky first guess tells us very little about how long somebody else might have to wait. Suppose the name we want is on the very last page.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-30">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="30" aria-haspopup="dialog" aria-label="Enlarge slide 30" aria-describedby="preview-30" title="Enlarge slide 30"><img id="preview-30" width="1440" height="810" loading="lazy" alt="A straight line labeled n rises steeply as problem size increases. Twice the problem size takes twice the time." src="/ist/scratch/slides/lesson-1/30.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>If the book has a thousand pages, our first approach could take a thousand checks. With two thousand pages, it could take two thousand. That’s why the red line for linear search climbs so quickly. The letter <code>n</code> just stands for the number of pages.</p>
+<p><em>Trace the red line.</em> Start with ten pages. If I check one at a time and the name is on the last page, I make ten checks. Now give me twenty pages with the same situation. I make twenty checks. Twice as many pages, twice as much work.</p>
+<p>That’s what the label <code>n</code> means here. Pick a number of pages for <code>n</code> and you’ve also picked the number of checks in our worst case. Let’s keep the book and change how far I turn each time.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-31">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="31" aria-haspopup="dialog" aria-label="Enlarge slide 31" aria-describedby="preview-31" title="Enlarge slide 31"><img id="preview-31" width="1440" height="810" loading="lazy" alt="Two straight lines rise from the origin. The line labeled n is steeper than the line labeled n divided by two." src="/ist/scratch/slides/lesson-1/31.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>If I go two pages at a time, I’ve got about half as many checks, plus maybe one step back. Even if I run out of pages, I need to check any last page I skipped. That’s the yellow line, <code>n/2</code>. How can we compare them fairly?</p>
+<p>This yellow line describes checking alternate pages. To see why it’s labeled <code>n/2</code>, picture a twenty-page book. I check pages 1, 3, 5 and so on through 19. Ten checks cover those pages. I might still need page 20, just as I needed to go back for Ford.</p>
+<p>The line shows how the work grows, so we draw it at roughly half the red height. The extra check matters when we actually search. Doubling the size of the book still roughly doubles the work. Let’s compare the two heights at one size.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-32">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="32" aria-haspopup="dialog" aria-label="Enlarge slide 32" aria-describedby="preview-32" title="Enlarge slide 32"><img id="preview-32" width="1440" height="810" loading="lazy" alt="Dotted guides mark a problem size and the time the steeper n line takes at that size." src="/ist/scratch/slides/lesson-1/32.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Follow the dotted line up from the bottom, then across to the left.</em> Pick one size of phone book. Where the dotted line meets the red line, we can read off the work it takes to check every single page.</p>
+<p><em>Follow the dotted guide upward until it meets the red line, then left to the vertical axis.</em> The point at the bottom picks the book size. The point on the left tells us the work. Those dotted lines just help us read the two values for one point. Keep your finger at the same book size for the next picture.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-33">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="33" aria-haspopup="dialog" aria-label="Enlarge slide 33" aria-describedby="preview-33" title="Enlarge slide 33"><img id="preview-33" width="1440" height="810" loading="lazy" alt="At the same problem size, dotted guides now mark the shorter time on the n-divided-by-two line." src="/ist/scratch/slides/lesson-1/33.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Keep a finger at the same spot on the bottom axis.</em> Same book. This time the dotted line stops at the yellow line. That’s the work if we skip pages and double back when we need to. Now, where would you draw the line for opening to the middle?</p>
+<p>Now the dotted guide stops at the yellow line. <em>Trace left to the lower height.</em> Same book, fewer checks. If we’d picked a smaller book to begin with, we couldn’t tell whether the saving came from the different method or just from having fewer pages.</p>
+<p>Where should the search that opens to the middle appear? With the seven names we checked Diaz and Ford. We never had to inspect all the names we crossed out.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-34">
@@ -244,19 +255,19 @@
 <section class="lecture-cue" id="slide-35">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="35" aria-haspopup="dialog" aria-label="Enlarge slide 35" aria-describedby="preview-35" title="Enlarge slide 35"><img id="preview-35" width="1440" height="810" loading="lazy" alt="A box labeled algorithm." src="/ist/scratch/slides/lesson-1/35.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s take that last algorithm and put it back in the box. I’ve been deciding which pages to keep. How could I get a computer to do that for me?</p>
+<p>Let’s put our binary search algorithm back inside the box. Its input is a name and an ordered directory, and its output is the matching contact or a report that the name is missing. So far I’ve been making decisions like “take the left half” for us. If a computer had to make that decision, what would it have to compare?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-36">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="36" aria-haspopup="dialog" aria-label="Enlarge slide 36" aria-describedby="preview-36" title="Enlarge slide 36"><img id="preview-36" width="1440" height="810" loading="lazy" alt="The box now says code." src="/ist/scratch/slides/lesson-1/36.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Eventually I’ll write code in a language the computer can run. But I want to catch any mistakes in my thinking while we can still point to the names.</p>
+<p>The computer needs to compare the name I want with the one on this page. Eventually we’ll write that comparison in code it can run. If I just say “open to the middle,” which middle do I mean? The middle of all seven names is Diaz. The middle of the three we kept is Ford. If I leave that out, the machine can faithfully carry out a search I never intended.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-37">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="37" aria-haspopup="dialog" aria-label="Enlarge slide 37" aria-describedby="preview-37" title="Enlarge slide 37"><img id="preview-37" width="1440" height="810" loading="lazy" alt="The box now says pseudocode." src="/ist/scratch/slides/lesson-1/37.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s write the instructions in everyday words. That’s pseudocode. You’re going to be the computer. If I leave out a step, do exactly what I wrote and see where you end up.</p>
+<p>We can catch that kind of mistake before we learn any new programming symbols. We’ll write pseudocode, directions in everyday words that name each action and decision. Let’s take the names we just searched and see if the words are precise enough to find Ford and also to stop when somebody is missing.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-38">
@@ -273,20 +284,23 @@
 <section class="lecture-cue" id="slide-39">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="39" aria-haspopup="dialog" aria-label="Enlarge slide 39" aria-describedby="preview-39" title="Enlarge slide 39"><img id="preview-39" width="1440" height="810" loading="lazy" alt="A 13-line phone-book search starts in the middle. Call if you find the person. For an earlier name, check the middle of the remaining pages on the left. For a later name, do the same on the right. Quit if there are no pages left on the needed side." src="/ist/scratch/slides/lesson-1/39.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Point to lines 6 and 9.</em> Look at the word “and.” Does the name come earlier, and are there still pages to check on the left? We need two yeses to turn left. The same rule applies on the right.</p>
-<p>Try Frost again. Diaz, Ford, Grant. Frost comes before Grant, but we’ve ruled out Ford and everyone before Ford. Are there any unchecked pages between Ford and Grant? No. That makes the test on line 6 false. Frost doesn’t come after Grant either. We reach <code>Else</code> on line 12 and <code>Quit</code> on line 13.</p>
+<p><em>Point to lines 6 and 9.</em> Look at the word “and.” Does the name come earlier, and are there still pages to check on the left? We need a yes to both questions to turn left. The same rule applies on the right.</p>
+<p>Try Frost again. At Diaz we keep Ellis, Ford and Grant. At Ford, compare the spelling, F-o in Ford and F-r in Frost. Frost comes later, so Grant is the only unchecked page left.</p>
+<p>At Grant we want to turn left. But we’ve already ruled out Ford and everyone before Ford. Are there any unchecked pages between Ford and Grant? No. That makes the test on line 6 false. Frost doesn’t come after Grant either. We reach <code>Else</code> on line 12 and <code>Quit</code> on line 13.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-40">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="40" aria-haspopup="dialog" aria-label="Enlarge slide 40" aria-describedby="preview-40" title="Enlarge slide 40"><img id="preview-40" width="1440" height="810" loading="lazy" alt="The phone-book steps highlight action words, including “Pick up,” “Open to,” “Look at,” “Call” and “Quit.”" src="/ist/scratch/slides/lesson-1/40.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Point to the highlighted verbs.</em> Pick up. Open to. Look at. Call. Even “Quit” is an instruction. We can give a small action like each of these a name. In programming, we’ll call an operation like that a function.</p>
+<p><em>Point to the highlighted verbs.</em> Pick up what? The book. Open to where? The middle. Each highlighted action tells the searcher to do one thing. We can package an action behind a name and use that name as an instruction. In programming we call a named operation like that a function.</p>
+<p>Calling someone changes what happens in the world. Looking at a page gives us information for a decision. Which words on the page decide whether we call?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-41">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="41" aria-haspopup="dialog" aria-label="Enlarge slide 41" aria-describedby="preview-41" title="Enlarge slide 41"><img id="preview-41" width="1440" height="810" loading="lazy" alt="The phone-book steps highlight “If,” the two “Else if” branches, and “Else.”" src="/ist/scratch/slides/lesson-1/41.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Now follow the highlighted words. If I’ve found Ford, should I also turn to another page? No. The <code>if</code> and <code>else</code> choices let me take just the path that fits. We call that a conditional.</p>
+<p>Trace the Ford search just at the moment you land on Ford. Line 4 asks whether the person is on the page. This time the answer is yes, so we call. The remaining choices belong to the same decision. We don’t also go looking in the left or right half after we’ve found the person.</p>
+<p>That’s what a conditional lets us express. The highlighted <code>if</code>, <code>else if</code> and <code>else</code> mark the choices. Next let’s separate those choice words from the questions they ask.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-42">
@@ -299,16 +313,17 @@
 <section class="lecture-cue" id="slide-43">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="43" aria-haspopup="dialog" aria-label="Enlarge slide 43" aria-describedby="preview-43" title="Enlarge slide 43"><img id="preview-43" width="1440" height="810" loading="lazy" alt="Both “Go back to” instructions are highlighted. Lines 8 and 11 send the search back to line 3." src="/ist/scratch/slides/lesson-1/43.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Trace “Go back to” on lines 8 and 11 up to line 3.</em> That’s a loop. I’ve just told you to repeat yourself. Why won’t you be here all afternoon?</p>
-<p>Each time you look again, you have fewer pages left. If you kept opening the original book to Diaz, you could do that forever. What has to get smaller in your search?</p>
+<p><em>Trace “Go back to” on lines 8 and 11 up to line 3.</em> Notice where the arrow would land. Line 3 says to look at the page we just opened. If we went back to line 1 and started with the whole book, we could keep meeting Diaz forever.</p>
+<p>Repeating a set of steps is a loop. Ours can finish because every time we go around it we have set aside the page we checked and everything on one side. Eventually we find the name or there are no candidates left. That idea about what changes from one turn to the next is yours to use in a different search.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-44">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="44" aria-haspopup="dialog" aria-label="Enlarge slide 44" aria-describedby="preview-44" title="Enlarge slide 44"><img id="preview-44" width="1440" height="810" loading="lazy" alt="Find the number. Include your final directions and your last test’s guesses. Submit find-the-number.txt in Unit 0 · Lesson 1 in CS Room." src="/ist/scratch/slides/lesson-1/44.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>This time the only answers you’ll get are “too high,” “too low” or “correct.” Can someone follow your directions and find any whole number from 1 to 31 in five guesses or fewer?</p>
-<p>Try the game with a partner, then trade directions. Working alone? Use the solo tests in the lesson. If a tester has to ask what you meant, you’ve found a step worth fixing. Test again.</p>
-<p>Save your final directions and the guesses from your last test, in order, in <code>find-the-number.txt</code>. Submit your own file in Unit 0 · Lesson 1 in CS Room.</p>
+<p>This time somebody is keeping a whole number from 1 to 31 secret. You get three possible replies to a guess, “too high,” “too low” or “correct.” Can you write directions somebody else could follow to find <em>any</em> of the numbers in five guesses or fewer? Count the correct guess as one of the five.</p>
+<p>Suppose I guess 9 and you say, “Too low.” Would I learn anything new by guessing 8 next? No. Every number from 1 through 9 is out. Your directions need to tell the next player what to do with information like that.</p>
+<p>With a partner, play a round and switch roles. Write your directions, trade them, and try a new secret number. Let the tester choose each guess from what you wrote. If they have to ask what you meant, you’ve found a step worth revising.</p>
+<p>Working solo? Use 23 as the secret to answer your guesses and let your written directions decide each guess. Then try 1 or 31 to check the edge of the range. If you revise, retest with a new number. Save your final directions and the guesses from your last test in order in <code>find-the-number.txt</code>. Submit your own file in Unit 0 · Lesson 1 in CS Room.</p>
 </div>
 </section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
 </body>

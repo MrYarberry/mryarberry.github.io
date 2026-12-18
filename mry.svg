@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
   <title>MrY</title>
-  <rect width="16" height="16" rx="3" fill="#9dccff"/>
+  <rect width="16" height="16" rx="3" fill="#ffc20e"/>
   <g fill="#171a1e">
     <path d="M1 12V4h1.5L4 7.6 5.5 4H7v8H5.5V7.4L4.4 10h-.8L2.5 7.4V12Z"/>
     <path d="M8 6.4h1.35v.9c.3-.7.8-1 1.5-1v1.6c-.9 0-1.45.6-1.45 1.6V12H8Z"/>

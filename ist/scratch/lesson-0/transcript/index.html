@@ -6,7 +6,7 @@
 <title data-rh="true">Lesson 0 · Decode a letter · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/scratch/lesson-0/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 0 · Decode a letter · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/scratch/lesson-0/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-0/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-0/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#171a1e">
 <style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.751b08ed.css">
-<script src="/assets/js/runtime~main.289d5482.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.64291e3e.js" defer="defer"></script>
 <script src="/assets/js/main.eae08855.js" defer="defer"></script>
 </head>
 <body>
@@ -17,10 +17,11 @@
 <p><a class="" href="/ist/scratch/lesson-0/">← Back to the lesson</a></p>
 <p>Select a slide to enlarge it.</p>
 <section class="lecture-cue" id="slide-1">
-<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Decode a letter. CODEX warm-up: How many patterns can two on-or-off lights show? Study notes cover bits, bytes, binary place values and ASCII." src="/ist/scratch/slides/lesson-0/1.webp" decoding="async"></button></h2>
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Decode a letter. CODEX warm-up. Two lights sit side by side. Each can be on or off. How many different patterns can they show? Study notes. A bit is a binary digit, either 0 or 1. Eight bits make a byte. In binary, each place is worth twice the place to its right. ASCII assigns numbers to characters. For example, 33 represents an exclamation point." src="/ist/scratch/slides/lesson-0/1.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Suppose these two lights are the only way you and I can send each other a signal. I can turn either one on or off. How many different signals can you receive? Open your CODEX, write Unit 0 Warm-ups and Lesson 0, and copy the question. Sketch each different pattern and write the total.</p>
-<p>Be careful about left and right. Can I tell the difference between your first light being on and your second light being on? Keep your sketches and copy the study notes. By the end of class we’re going to read a letter using this same idea.</p>
+<p>Imagine two lights, side by side. Each one can be on or off. If those lights were the only way I could send you a signal, how many different patterns could you see?</p>
+<p>Open your CODEX. Write Unit 0 Warm-ups and Lesson 0, then copy the question. Sketch each pattern and write the total. Can you tell the difference between the left light being on by itself and the right light being on by itself?</p>
+<p>Keep those sketches. Write today’s title, “Decode a letter,” and copy the study notes below the warm-up. By the end of class we’ll use this same idea to read a letter.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-2">
@@ -32,7 +33,7 @@
 <section class="lecture-cue" id="slide-3">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="Compare the replies. Read the three chatbot examples in the Scratch notes. What changes when you type your own question or give the chatbot a role?" src="/ist/scratch/slides/lesson-0/3.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Open “A Python chatbot” in the Scratch notes on our website. We’ll read three versions. In the first, find the words “In one sentence, what is an algorithm?” They’re already inside the program. Imagine I run it twice. What question does it send the second time? The same words are still there. In the sample reply, an algorithm is a set of steps for solving a problem. If I wanted to ask about loops instead, I’d have to edit the program.</p>
+<p>Choose “Read the chatbot examples” to open “A Python chatbot” in the Scratch notes. Let’s compare the replies in three versions of the program. In the first, find the words “In one sentence, what is an algorithm?” They’re already inside the program. Imagine I run it twice. What question does it send the second time? The same words are still there. In the sample reply, an algorithm is a set of steps for solving a problem. If I wanted to ask about loops instead, I’d have to edit the program.</p>
 <p>Now find <code>input(&quot;Prompt: &quot;)</code> in the second version. That line gives the person running the program a turn. The reading tries “What is a loop?” and gets an explanation about repeating steps. Let’s keep that question exactly the same for the third version. <em>Point to the user’s question and then to the separate instruction.</em> This time the program also asks for one sentence in the voice of a cat. Look at the example about batting a toy again and again.</p>
 <p>The idea of repeating is still there. Which part could I change from the keyboard? I could ask about a different idea. Which part would I edit in the program if I wanted the same explanation in the voice of a pirate? The instruction about how to reply.</p>
 </div>
@@ -52,37 +53,39 @@
 <section class="lecture-cue" id="slide-6">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="Problem solving." src="/ist/scratch/slides/lesson-0/6.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Here’s the problem we’ll solve first. I have a number in mind. You can see my lights, and you want to recover the number. What can I change that you’ll actually be able to see?</p>
+<p>Let’s do some problem solving with your sketches. I have a number in mind. I send you one of those light patterns. How could you work backward from the lights to the number I chose?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-7">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="An arrow carries input into an unlabeled box. A second arrow carries output out of the box." src="/ist/scratch/slides/lesson-0/7.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Trace the arrow into the box, then the arrow out.</em> For our chatbot, the question went in and a reply came out. For my signal, I put a number in and get a light pattern out. Now imagine yourself on the receiving end. The light pattern is your input. What rule inside your box would give you back the same number?</p>
+<p><em>Trace the arrow into the box, then the arrow out.</em> With our chatbot, the question was the input and the reply was the output. Now put yourself on the receiving end of my signal. The light pattern is your input. The number I meant is the output you want. What rule could go inside the box?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-8">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="8" aria-haspopup="dialog" aria-label="Enlarge slide 8" aria-describedby="preview-8" title="Enlarge slide 8"><img id="preview-8" width="1440" height="810" loading="lazy" alt="Unary." src="/ist/scratch/slides/lesson-0/8.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s take attendance on one hand. <em>Raise one finger, then another, then a third.</em> Each person gets one finger. If I’m holding up three fingers, you know I counted three people. Does it matter which three I hold up? With this rule, you’d get the same count either way.</p>
+<p>Let’s take attendance on one hand. <em>Raise one finger for each person you count.</em> One, two, three. That’s called unary counting. We use one finger for each person we count.</p>
+<p>Does it matter which three fingers I hold up? <em>Lower your hand, then hold up a different set of three fingers.</em> How many people did I count this time?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-9">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="Base-1." src="/ist/scratch/slides/lesson-0/9.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>One mark per thing is called unary counting, or base one. It works beautifully right up until I want to count a sixth person on this hand. Look at the information we’ve been ignoring. You can see which fingers are raised as well as how many are raised.</p>
+<p>Still three. You’ll also hear unary called base-1. We use just one kind of mark, one tally for each thing we count. What happens when I get to the sixth person on this hand?</p>
+<p>There’s something we’ve been ignoring. You can see which fingers are up as well as how many are up.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-10">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="10" aria-haspopup="dialog" aria-label="Enlarge slide 10" aria-describedby="preview-10" title="Enlarge slide 10"><img id="preview-10" width="1440" height="810" loading="lazy" alt="Base-2." src="/ist/scratch/slides/lesson-0/10.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Draw two boxes side by side and mark only the right one, then only the left.</em> Both drawings show one mark. But you can tell the drawings apart. What if they meant different numbers? In base two each position has two possible states, and the position you choose matters. That’s why we cared about left and right in the warm-up.</p>
+<p><em>Draw two boxes side by side and mark the right one. Draw a second pair below them and mark the left one.</em> Both drawings show one mark. But you can tell the drawings apart. What if they meant different numbers? In base-2, each position has two possible states. Which position you mark matters. That’s why we cared about left and right in the warm-up.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-11">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="Binary." src="/ist/scratch/slides/lesson-0/11.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Another word for base two is binary. Keep the two boxes in mind. Each one can hold either of two digits.</p>
+<p>Binary is another name for base-2. Keep the two boxes in mind. Each one can hold either of two digits.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-12">
@@ -130,15 +133,15 @@
 <section class="lecture-cue" id="slide-19">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="19" aria-haspopup="dialog" aria-label="Enlarge slide 19" aria-describedby="preview-19" title="Enlarge slide 19"><img id="preview-19" width="1440" height="810" loading="lazy" alt="Count with three switches. Turn the 4, 2 and 1 places on and off. How would you show eight? Which two place values come after 1, 2, 4 and 8?" src="/ist/scratch/slides/lesson-0/19.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Lay out three cards from left to right labeled 4, 2 and 1. Cover their values. Uncover just the right-hand card.</em> Here’s one. If I simply count the uncovered cards, I’ll never get past three. Let’s use their positions. <em>Cover 1 and uncover 2.</em> Just one card is showing again, yet it tells you two because of where it is.</p>
-<p>How could I get three without finding another card? <em>Uncover 1 alongside 2.</em> Two and one. Now try showing five. <em>Uncover 4 and 1 and cover 2.</em> One change will make this seven. Which card has to turn on?</p>
-<p><em>Uncover 2.</em> Every place is on. If I want eight, what’s left to change? Hold on to that problem. There’s a trick you already use whenever you write a price or a score, and it explains exactly what should happen next.</p>
+<p>Let’s try three switches. I’ll use cards. If you’re following along on paper, write 4, 2, 1 from left to right. Point to the values that are on and add just those values. <em>Lay out three cards from left to right labeled 4, 2 and 1. Cover their values. Uncover just the right-hand card.</em> Here’s one. If I simply count the uncovered cards, I’ll never get past three. Let’s use their positions. <em>Cover 1 and uncover 2.</em> Just one card is showing again, yet it tells you two because of where it is.</p>
+<p>How could I get three without finding another card? <em>Uncover 1 alongside 2.</em> Two and one. Now try showing five. <em>Leave 1 showing. Cover 2 and uncover 4.</em> One change will make this seven. Which card has to turn on?</p>
+<p><em>Uncover 2.</em> Every place is on. If I want eight, what’s left to change? Keep that question in mind. If our places go one, two, four, eight, what would the next two be? There’s a trick you already use whenever you write a price or a score, and it explains exactly what should happen next.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-20">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="20" aria-haspopup="dialog" aria-label="Enlarge slide 20" aria-describedby="preview-20" title="Enlarge slide 20"><img id="preview-20" width="1440" height="810" loading="lazy" alt="Base-10." src="/ist/scratch/slides/lesson-0/20.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>You’ve spent years using a system with ten digits, zero through nine. When you run out of digits in one place, you don’t have to invent a new digit.</p>
+<p>You already count in base-10. How many different digits do you get? Ten, from zero through nine. When you run out of digits in one place, you don’t have to invent a new digit.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-21">
@@ -156,37 +159,37 @@
 <section class="lecture-cue" id="slide-23">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="23" aria-haspopup="dialog" aria-label="Enlarge slide 23" aria-describedby="preview-23" title="Enlarge slide 23"><img id="preview-23" width="1440" height="810" loading="lazy" alt="123, with the ones place labeled above the 3." src="/ist/scratch/slides/lesson-0/23.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Point to the rightmost digit.</em> Start here. The three tells us we have three ones. That part really does contribute three.</p>
+<p><em>Point to the rightmost digit.</em> See the little 1 above the 3? That’s the ones place. How many ones do we have? Three.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-24">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="123, with the tens and ones places labeled above the 2 and 3." src="/ist/scratch/slides/lesson-0/24.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Move left. The two is sitting in the tens place. Two of those are worth twenty, even though the mark on the screen is just a two.</p>
+<p>Move left. The 10 is over the 2. That’s the tens place. Two of those are worth twenty, even though the mark on the screen is just a two.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-25">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="123, with place values 100, 10 and 1 above the digits." src="/ist/scratch/slides/lesson-0/25.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Move left again. If I erase the one from this number, have I taken away one? I’d have twenty-three left. I’d have taken away one whole hundred.</p>
+<p>Move left again to the 100 over the 1. If I erase the one from this number, have I taken away one? I’d have twenty-three left. I’d have taken away one whole hundred.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-26">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="Beneath 123, the hundreds place is written as 100 times 1." src="/ist/scratch/slides/lesson-0/26.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s rebuild the number from those pieces. At the left I have one copy of a hundred. That’s the first contribution.</p>
+<p>Let’s rebuild the number from those pieces. Under the number, we’ve written a hundred times one. That’s the first contribution.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-27">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="27" aria-haspopup="dialog" aria-label="Enlarge slide 27" aria-describedby="preview-27" title="Enlarge slide 27"><img id="preview-27" width="1440" height="810" loading="lazy" alt="Beneath 123, the first two terms are 100 times 1 plus 10 times 2." src="/ist/scratch/slides/lesson-0/27.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>At the next position I have two copies of ten. One hundred plus twenty gets us to one hundred twenty.</p>
+<p>The next term is ten times two. One hundred plus twenty gets us to one hundred twenty.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-28">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="28" aria-haspopup="dialog" aria-label="Enlarge slide 28" aria-describedby="preview-28" title="Enlarge slide 28"><img id="preview-28" width="1440" height="810" loading="lazy" alt="Beneath 123, all three terms are shown: 100 times 1 plus 10 times 2 plus 1 times 3." src="/ist/scratch/slides/lesson-0/28.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>At the last position I have three copies of one. Each digit answers the same question. How many of this place do I have?</p>
+<p>At the right we’ve added one times three. Each digit answers the same question. How many of this place do I have?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-29">
@@ -216,7 +219,7 @@
 <section class="lecture-cue" id="slide-33">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="33" aria-haspopup="dialog" aria-label="Enlarge slide 33" aria-describedby="preview-33" title="Enlarge slide 33"><img id="preview-33" width="1440" height="810" loading="lazy" alt="Three binary digit positions are labeled, from left to right, two squared, two to the first power and two to the zero power." src="/ist/scratch/slides/lesson-0/33.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Now we’re using powers of two. Start with one again and multiply by two each time you move left. What should the labels be over these three spaces?</p>
+<p>Now the 10s have changed to 2s. From right to left we have two to the zero, two to the first and two to the second. Start with one and double each time you move left. What values do those three powers of two give us?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-34">
@@ -258,19 +261,19 @@
 <section class="lecture-cue" id="slide-40">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="40" aria-haspopup="dialog" aria-label="Enlarge slide 40" aria-describedby="preview-40" title="Enlarge slide 40"><img id="preview-40" width="1440" height="810" loading="lazy" alt="Place values 4, 2 and 1 appear above the bits 1, 0 and 1." src="/ist/scratch/slides/lesson-0/40.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Keep the four and switch on the one. That gives us five. If I want just one more than five, can I leave the ones place alone?</p>
+<p>One zero one. Keep the four and switch on the one. That gives us five. If I want just one more than five, can I leave the ones place alone?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-41">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="41" aria-haspopup="dialog" aria-label="Enlarge slide 41" aria-describedby="preview-41" title="Enlarge slide 41"><img id="preview-41" width="1440" height="810" loading="lazy" alt="Place values 4, 2 and 1 appear above the bits 1, 1 and 0." src="/ist/scratch/slides/lesson-0/41.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>The ones place goes off and the twos place turns on. Four plus two makes six. There’s only one place left to add.</p>
+<p>One one zero. The ones place goes off and the twos place turns on. Four plus two makes six. There’s only one place left to add.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-42">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="42" aria-haspopup="dialog" aria-label="Enlarge slide 42" aria-describedby="preview-42" title="Enlarge slide 42"><img id="preview-42" width="1440" height="810" loading="lazy" alt="Place values 4, 2 and 1 appear above the bits 1, 1 and 1." src="/ist/scratch/slides/lesson-0/42.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>All three are on. Four plus two plus one makes seven. Starting at zero, we’ve now seen eight different patterns. And that brings us back to the eight we tried to show with cards.</p>
+<p>One one one. All three are on. Four plus two plus one makes seven. Starting at zero, we’ve now seen eight different patterns. And that brings us back to the eight we tried to show with cards.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-43">
@@ -282,13 +285,13 @@
 <section class="lecture-cue" id="slide-44">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="44" aria-haspopup="dialog" aria-label="Enlarge slide 44" aria-describedby="preview-44" title="Enlarge slide 44"><img id="preview-44" width="1440" height="810" loading="lazy" alt="Four place values, 8, 4, 2 and 1, sit above the bits 1, 0, 0 and 0." src="/ist/scratch/slides/lesson-0/44.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Point to the new digit at the left.</em> There it is. One eight and nothing in the other three places. What labels would you put on the next two cards to the left? How did you decide? Doubling eight gives sixteen, and doubling sixteen gives thirty-two. We can keep going even though zero and one are still our only digits.</p>
+<p><em>Point to the new digit at the left.</em> One zero zero zero. That new place is worth eight. The other three places are all off. What labels would you put on the next two cards to the left? How did you decide? Doubling eight gives sixteen, and doubling sixteen gives thirty-two. We can keep going even though zero and one are still our only digits.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-45">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="45" aria-haspopup="dialog" aria-label="Enlarge slide 45" aria-describedby="preview-45" title="Enlarge slide 45"><img id="preview-45" width="1440" height="810" loading="lazy" alt="Byte." src="/ist/scratch/slides/lesson-0/45.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s give ourselves eight places. Eight bits taken together are called a byte. You may have seen the word byte when you checked a file’s size. Here we can see exactly how much fits in one.</p>
+<p>Let’s give ourselves eight places. Eight bits taken together are called a byte. You may have seen the word byte when you checked a file’s size. Let’s see how high we can count with all eight places.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-46">
@@ -330,7 +333,7 @@
 <section class="lecture-cue" id="slide-52">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="52" aria-haspopup="dialog" aria-label="Enlarge slide 52" aria-describedby="preview-52" title="Enlarge slide 52"><img id="preview-52" width="1440" height="810" loading="lazy" alt="An ASCII lookup chart pairs each decimal code from 0 through 127 with a character or control name. The website notes include the chart as text." src="/ist/scratch/slides/lesson-0/52.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Here’s the agreed list. If the projected print is small, open “ASCII chart as text” or use the ASCII section of the website notes. Read the number first, then its character. The number 48 is paired with the digit character zero. That’s what lets me send you a written zero as part of a message.</p>
+<p>Here’s the agreed list. If the projected print is small, choose “Open the ASCII chart as text” below the chart. Read the number first, then its character. The number 48 is paired with the digit character zero. That’s what lets me send you a written zero as part of a message.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-53">
@@ -402,15 +405,15 @@
 <section class="lecture-cue" id="slide-64">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="64" aria-haspopup="dialog" aria-label="Enlarge slide 64" aria-describedby="preview-64" title="Enlarge slide 64"><img id="preview-64" width="1440" height="810" loading="lazy" alt="Spell BOW with eight bits. Use the place-value cards and the ASCII chart to read one letter at a time." src="/ist/scratch/slides/lesson-0/64.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Line up eight place-value cards from 128 down to 1. Show only 64 and 2.</em> First character. Read the cards that are showing. Sixty-four plus two gives 66. Find the character beside 66 and keep that B. <em>Show 64, 8, 4, 2 and 1.</em> Now the low four places are all on. They contribute fifteen altogether, so this byte adds up to 79. That gives us O. What would have to change to add eight to this number? There’s already an eight showing.</p>
+<p>Let’s spell BOW with eight bits. Keep the ASCII chart from the previous slide handy. If you’re working on paper, write 128, 64, 32, 16, 8, 4, 2 and 1 across the top. For each letter, put a 1 under each card I show and a 0 under each card I cover. <em>Line up the eight cards. Show only 64 and 2.</em> First character. Which two cards are showing? Sixty-four plus two gives 66. Find the character beside 66 and keep that B. <em>Show 64, 8, 4, 2 and 1.</em> Now the low four places are all on. They contribute fifteen altogether, so this byte adds up to 79. That gives us O. What would have to change to add eight to this number? There’s already an eight showing.</p>
 <p><em>Cover 8 and uncover 16.</em> Compare the last two displays. Losing eight and gaining sixteen takes us up eight overall. Sixty-four plus sixteen plus four plus two plus one makes 87. Find W in the chart.</p>
-<p>Three different signals on the same eight cards spelled BOW. If you’re reading on your own, you can follow each round by writing a one under each value I showed and a zero under each value I covered. You’ve just gone from a physical signal to a word somebody else can read.</p>
+<p>Three different signals on the same eight cards spelled BOW. You’ve just gone from a physical signal to a word somebody else can read.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-65">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="65" aria-haspopup="dialog" aria-label="Enlarge slide 65" aria-describedby="preview-65" title="Enlarge slide 65"><img id="preview-65" width="1440" height="810" loading="lazy" alt="Decode a letter. Which ASCII letter does 01000100 represent? Show how you used place values. Submit decode-a-letter.txt in Unit 0 · Lesson 0 in CS Room." src="/ist/scratch/slides/lesson-0/65.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Your turn to read a byte that I haven’t decoded for you. Open <code>decode-a-letter.txt</code> in Unit 0 · Lesson 0 in CS Room. Which places are on in the assigned byte? Use those values to find the decimal code, then find its letter in the ASCII chart.</p>
+<p>Your turn. Which letter does <code>01000100</code> represent in ASCII? Open <code>decode-a-letter.txt</code> in Unit 0 · Lesson 0 in CS Room. Which places are on in the assigned byte? Use those values to find the decimal code, then find its letter in the ASCII chart.</p>
 <p>Fill in Letter and My work so another person could follow how you got there. Save the file, reopen it to check that your words are there, then submit in CS Room and look for Submitted beside the assignment.</p>
 </div>
 </section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>

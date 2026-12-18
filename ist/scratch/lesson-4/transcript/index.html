@@ -6,7 +6,7 @@
 <title data-rh="true">Lesson 4 · Catch counter · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/scratch/lesson-4/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 4 · Catch counter · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/scratch/lesson-4/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-4/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/scratch/lesson-4/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#171a1e">
 <style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.751b08ed.css">
-<script src="/assets/js/runtime~main.289d5482.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.64291e3e.js" defer="defer"></script>
 <script src="/assets/js/main.eae08855.js" defer="defer"></script>
 </head>
 <body>
@@ -19,41 +19,43 @@
 <section class="lecture-cue" id="slide-1">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Catch counter. CODEX warm-up: A catch earns one point. A miss earns none. Starting at zero, you finish three turns with two points. Could the last turn be a miss? List possible scores for each turn. A variable stores a changing value. A condition is true or false. At 15% battery, “Is the charge below 20%?” is true." src="/ist/scratch/slides/lesson-4/1.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Our scoreboard says 2. Three turns ago it said 0, and a catch is worth one point. Could the last turn have been a miss? In your CODEX, write a possible number of points earned on each of the three turns. Add them to check.</p>
-<p>A phone holds a changing number, too. If the battery reads 15 percent, how would the phone decide whether to show a low-battery warning? Our notes ask whether the charge is below 20 percent. With 15 on the screen, the answer is yes.</p>
+<p>Imagine the scoreboard says 2. Three turns ago it said 0, and a catch is worth one point. A miss earns zero. Could the last turn have been a miss? In your CODEX, write a possible number of points earned on each of the three turns. Add them to check.</p>
+<p>Copy the study notes. A variable holds a value that can change, like that score or the battery percentage on your phone. A condition is a question with a true or false answer. If your battery is at 15 percent, is the charge below 20 percent? That’s true, so the phone can show a warning.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-2">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="Conditionals." src="/ist/scratch/slides/lesson-4/2.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Let’s give the cat a choice. I want it to meow when I pet it with the pointer. If I just attach the sound to the green flag, it meows while my hand is still on the flag. What question should Scratch ask before it plays the sound?</p>
+<p>Conditionals let a program decide which steps to run. Let’s give the cat a choice. I want it to meow when I pet it with the pointer. If I just attach the sound to the green flag, it meows while my hand is still on the flag. What question should Scratch ask before it plays the sound?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-3">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="Boolean expressions." src="/ist/scratch/slides/lesson-4/3.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Fit touching mouse-pointer into the hexagonal opening in an if block.</em> This piece can report two answers, true or false. That makes it a Boolean expression. The <code>if</code> uses its answer. With the pointer on the cat, the sound inside can run. Move the pointer away and the answer changes. When will Scratch ask again?</p>
+<p>Is the cat touching the mouse pointer? That’s a yes or no question. In code, we call tests like this Boolean expressions. Each one gives us either true or false.</p>
+<p><em>In a new Scratch practice project, fit <code>touching mouse-pointer?</code> into the hexagonal opening of an <code>if</code> block. Put <code>play sound Meow until done</code> inside the <code>if</code>.</em> Which part asks the question? Which part runs if the answer is true?</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-4">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="Test whether the pointer touches the cat. Compare checking once with checking inside forever. Move the pointer on and off the sprite." src="/ist/scratch/slides/lesson-4/4.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Under the green flag, put the if block and its sound inside forever. Run it. Move the pointer onto the cat, then off.</em> I can pet the cat well after the project starts. Now let’s lift out the loop.</p>
-<p><em>Run the single check from the flag, then move onto the cat.</em> Silence. By the time my pointer gets there, Scratch has already asked its one question. <em>Restore the loop, restart and leave the pointer on the cat.</em> It meows again because the next check is true, too.</p>
+<p><em>Under the green flag, put the <code>if</code> block and its sound inside <code>forever</code>. Run it. Move the pointer onto the cat, then off.</em> I can pet the cat well after the project starts. What if we do the check just once?</p>
+<p><em>Pull the <code>if</code> and its sound out of <code>forever</code>. Detach the empty loop. Snap the <code>if</code> directly under the flag. Click the flag, then move onto the cat.</em> Silence. By the time my pointer gets there, Scratch has already asked its one question. <em>Restore the loop, restart and leave the pointer on the cat.</em> It meows again because the next check is true, too.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-5">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="Build up Oscartime. Switch Oscar’s costume, detect a catch, add one point and reset the score with the green flag." src="/ist/scratch/slides/lesson-4/5.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p><em>Show Oscartime. Drag a falling scrap to Oscar.</em> That’s a lot happening at once. Can we get just the can to work first? <em>Move the pointer onto the can and away again.</em> Same sprite, two costumes. Is Oscar catching anything yet? I can make him appear with my pointer even when the trash is nowhere near him.</p>
-<p><em>Show one falling scrap. Let it miss, then drag it to Oscar.</em> This time the question is about the scrap. Is it touching Oscar? When it does, it goes back to the top. What evidence is left that we caught it?</p>
-<p><em>Show the Score variable. Add one point just before the scrap returns to the top. Try a catch, then a miss.</em> The costume tells us where the pointer is. The score remembers the catch. If our next player clicks the flag, how many points should they start with? <em>Set Score to zero under the green flag. Restart and check.</em></p>
+<p><em>Open Oscartime and drag a falling scrap to Oscar.</em> That’s a lot happening at once. Can we get just the can to work first? <em>Move the pointer onto the can and away again.</em> Same sprite, two costumes. Does Oscar appearing mean I caught anything? Look where the trash is.</p>
+<p>Let’s try an earlier version, before it keeps score. <em>In the Oscartime notes, open the example just below <code>define go to top</code>. Choose See inside. Click the flag. Let one scrap miss, then drag it to Oscar.</em></p>
+<p>What sent the trash back up? <em>Select the trash sprite. Point to the <code>if</code> that checks for contact with Oscar.</em> The instant we catch the trash, it goes back to the top. What evidence is left that we caught it?</p>
+<p><em>In Variables, make a variable named <code>Score</code> for all sprites. Show it on the stage. Put <code>change Score by 1</code> just before <code>go to top</code> inside the <code>if</code>. Try a catch, then a miss.</em> The costume tells us where the pointer is. The score remembers the catch. How many points should the next player start with? <em>Add <code>set Score to 0</code> under the green flag, before the loop. Restart and check.</em></p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-6">
 <h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="Build a catch counter. Tap space to try a catch. A catch earns one point, a miss leaves the score alone, and the green flag starts a round at zero. How will you test each case?" src="/ist/scratch/slides/lesson-4/6.webp" decoding="async"></button></h2>
 <div class="cue-text">
-<p>Your Catch Counter has one cat. Aiming positions the pointer. Tapping space means “try now.” If I hover without tapping, should a point appear? Decide where your project will ask whether the pointer touches the cat. Show the score. A catch should say “Caught!” and earn one point. A miss should say “Miss!” and leave the score alone. You can position the pointer first or direct a partner to handle one control.</p>
+<p>Start a new Scratch project called <code>Catch Counter</code>. Keep just the cat. Aiming positions the pointer. Tapping space means “try now.” If I hover without tapping, should a point appear? Decide where your project will ask whether the pointer touches the cat. Show the score. A catch should say “Caught!” and earn one point. A miss should say “Miss!” and leave the score alone. The green flag starts a new round at zero. How could you test all three cases? You can position the pointer first or direct a partner to handle one control.</p>
 </div>
 </section>
 <section class="lecture-cue" id="slide-7">

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Lesson 3 · Loops · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/c/lesson-3/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 3 · Loops · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/c/lesson-3/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/c/lesson-3/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/c/lesson-3/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171a1e">
+<style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.ab8b7ce7.css">
+<script src="/assets/js/runtime~main.455be9d4.js" defer="defer"></script>
+<script src="/assets/js/main.5052a2b0.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","dark"),document.documentElement.setAttribute("data-theme-choice","dark"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="course-menu"><div class="rail-top"><a class="course-logo" aria-label="IST course home" href="/ist/">IST</a><button class="menu-control" type="button" aria-expanded="false" aria-controls="course-links"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg> Menu</button></div><div class="menu-body" id="course-links" data-open="false"><div class="course-name">Introduction to<br>Software Technology</div><a class="teacher-name" href="/">Mr. Yarberry</a><nav aria-label="Course"><ul><li><a href="/ist/">Welcome</a></li><li><a href="/ist/syllabus/">Syllabus</a></li><li><a href="/ist/pacing/">Pacing guide</a></li></ul><ul class="course-tools"><li><a href="https://scratch.mit.edu/">Scratch <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li><li><a href="https://www.csroom.org/classes">CS Room <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li></ul><details class="unit-tree"><summary>Unit 0 · Scratch<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/scratch/notes/">Scratch notes</a></li><li><a href="/ist/scratch/lesson-0/">Lesson 0 · Decode a letter</a></li><li><a href="/ist/scratch/lesson-1/">Lesson 1 · Find the number</a></li><li><a href="/ist/scratch/lesson-2/">Lesson 2 · Test your greeting</a></li><li><a href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a></li><li><a href="/ist/scratch/lesson-4/">Lesson 4 · Catch counter</a></li><li><a href="/ist/scratch/lesson-5/">Lesson 5 · Plan your project</a></li><li><a href="/ist/scratch/lesson-6/">Lesson 6 · Build your project</a></li><li><a href="/ist/scratch/lesson-7/">Lesson 7 · Partner test</a></li><li><a href="/ist/scratch/lesson-8/">Lesson 8 · Revise and submit</a></li><li><a href="/ist/scratch/problem-set-0/">Problem Set 0 · Scratch</a></li></ul></details><details class="unit-tree" open=""><summary>Unit 1 · C Programming<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/c/notes/">C notes</a></li><li><a href="/ist/c/lesson-0/">Lesson 0 · Hello, World</a></li><li><a href="/ist/c/lesson-1/">Lesson 1 · Hello, It’s Me</a></li><li><a href="/ist/c/lesson-2/">Lesson 2 · Decisions</a></li><li><a aria-current="page" href="/ist/c/lesson-3/">Lesson 3 · Loops</a></li><li><a href="/ist/c/lesson-4/">Lesson 4 · Rows of hashes</a></li><li><a href="/ist/c/lesson-5/">Lesson 5 · Mario</a></li><li><a href="/ist/c/lesson-6/">Lesson 6 · Cash or Credit</a></li><li><a href="/ist/c/lesson-7/">Lesson 7 · Testing and debugging</a></li><li><a href="/ist/c/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/c/problem-set-1/">Problem Set 1 · Guide</a></li><li><a href="/ist/c/programs/">Program directions</a></li><li><a href="/ist/c/practice/">Practice programs</a></li></ul></details><details class="unit-tree"><summary>Unit 2 · Arrays and Algorithms<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/arrays/notes/">Arrays notes</a></li><li><a href="/ist/arrays/notes/algorithms/">Algorithms notes</a></li><li><a href="/ist/arrays/lesson-0/">Lesson 0 · Find the extra row</a></li><li><a href="/ist/arrays/lesson-1/">Lesson 1 · Scores in an array</a></li><li><a href="/ist/arrays/lesson-2/">Lesson 2 · Letters inside a string</a></li><li><a href="/ist/arrays/lesson-3/">Lesson 3 · Scrabble</a></li><li><a href="/ist/arrays/lesson-4/">Lesson 4 · Readability</a></li><li><a href="/ist/arrays/lesson-5/">Lesson 5 · Check the key</a></li><li><a href="/ist/arrays/lesson-6/">Lesson 6 · Encipher a message</a></li><li><a href="/ist/arrays/lesson-7/">Lesson 7 · Find a number</a></li><li><a href="/ist/arrays/lesson-8/">Lesson 8 · Plurality</a></li><li><a href="/ist/arrays/lesson-9/">Lesson 9 · Selection and bubble sort</a></li><li><a href="/ist/arrays/lesson-10/">Lesson 10 · Sort</a></li><li><a href="/ist/arrays/lesson-11/">Lesson 11 · Rank the candidates</a></li><li><a href="/ist/arrays/lesson-12/">Lesson 12 · Count ranked ballots</a></li><li><a href="/ist/arrays/lesson-13/">Lesson 13 · Finish the election</a></li><li><a href="/ist/arrays/lesson-14/">Lesson 14 · Finish and submit</a></li><li><a href="/ist/arrays/problem-set-2/">Problem Set 2 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 3 · Memory and Data Structures<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/memory/notes/">Memory notes</a></li><li><a href="/ist/memory/notes/data/">Data Structures notes</a></li><li><a href="/ist/memory/lesson-0/">Lesson 0 · Follow a pointer</a></li><li><a href="/ist/memory/lesson-1/">Lesson 1 · Copy a string</a></li><li><a href="/ist/memory/lesson-2/">Lesson 2 · Volume</a></li><li><a href="/ist/memory/lesson-5/">Lesson 5 · Search a linked list</a></li><li><a href="/ist/memory/lesson-7/">Lesson 7 · Build a dictionary</a></li><li><a href="/ist/memory/lesson-8/">Lesson 8 · Problem Set 3</a></li><li><a href="/ist/memory/problem-set-3/">Problem Set 3 · Guide</a></li></ul><span class="lab-title">Additional Practice</span><ul><li><a href="/ist/memory/lesson-3/">Lesson 3 · Filter</a></li><li><a href="/ist/memory/lesson-4/">Lesson 4 · Recover</a></li><li><a href="/ist/memory/lesson-6/">Lesson 6 · Inheritance</a></li></ul></details><details class="unit-tree"><summary>Unit 4 · Python<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/python/notes/">Python notes</a></li><li><a href="/ist/python/lesson-0/">Lesson 0 · Hello in Python</a></li><li><a href="/ist/python/lesson-1/">Lesson 1 · Compare two scores</a></li><li><a href="/ist/python/lesson-2/">Lesson 2 · Mario</a></li><li><a href="/ist/python/lesson-3/">Lesson 3 · Cash or Credit</a></li><li><a href="/ist/python/lesson-4/">Lesson 4 · Count the words</a></li><li><a href="/ist/python/lesson-5/">Lesson 5 · Readability</a></li><li><a href="/ist/python/lesson-6/">Lesson 6 · Read two files</a></li><li><a href="/ist/python/lesson-7/">Lesson 7 · Find the longest run</a></li><li><a href="/ist/python/lesson-8/">Lesson 8 · Match a player</a></li><li><a href="/ist/python/lesson-9/">Lesson 9 · Problem Set 4</a></li><li><a href="/ist/python/problem-set-4/">Problem Set 4 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 5 · Databases and SQL<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/sql/notes/">SQL notes</a></li><li><a href="/ist/sql/notes/ai/">Artificial intelligence</a></li><li><a href="/ist/sql/lesson-0/">Lesson 0 · Counting survey responses</a></li><li><a href="/ist/sql/lesson-1/">Lesson 1 · Asking questions with SQL</a></li><li><a href="/ist/sql/lesson-2/">Lesson 2 · Fixing survey records</a></li><li><a href="/ist/sql/lesson-3/">Lesson 3 · Connecting tables</a></li><li><a href="/ist/sql/lesson-4/">Lesson 4 · SQL in Python</a></li><li><a href="/ist/sql/lesson-5/">Lesson 5 · Songs</a></li><li><a href="/ist/sql/lesson-6/">Lesson 6 · Movies and ratings</a></li><li><a href="/ist/sql/lesson-7/">Lesson 7 · Cast and crew</a></li><li><a href="/ist/sql/lesson-8/">Lesson 8 · Fiftyville</a></li><li><a href="/ist/sql/lesson-9/">Lesson 9 · Problem Set 5</a></li><li><a href="/ist/sql/problem-set-5/">Problem Set 5 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 6 · Web Development<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/web/notes/">HTML, CSS and JavaScript notes</a></li><li><a href="/ist/web/lesson-0/">Lesson 0 · A missing page</a></li><li><a href="/ist/web/lesson-1/">Lesson 1 · An activity guide</a></li><li><a href="/ist/web/lesson-2/">Lesson 2 · A registration form</a></li><li><a href="/ist/web/lesson-3/">Lesson 3 · Styles that work together</a></li><li><a href="/ist/web/lesson-4/">Lesson 4 · A greeting that changes</a></li><li><a href="/ist/web/lesson-5/">Lesson 5 · Trivia · Multiple choice</a></li><li><a href="/ist/web/lesson-6/">Lesson 6 · Trivia · Free response</a></li><li><a href="/ist/web/lesson-7/">Lesson 7 · Homepage · Four connected pages</a></li><li><a href="/ist/web/lesson-8/">Lesson 8 · Homepage · Styles and interaction</a></li><li><a href="/ist/web/lesson-9/">Lesson 9 · Problem Set 6</a></li><li><a href="/ist/web/problem-set-6/">Problem Set 6 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 7 · Web Apps with Flask<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/flask/notes/">Flask notes</a></li><li><a href="/ist/flask/lesson-0/">Lesson 0 · Personal greetings</a></li><li><a href="/ist/flask/lesson-1/">Lesson 1 · Sports registration</a></li><li><a href="/ist/flask/lesson-2/">Lesson 2 · Save the roster</a></li><li><a href="/ist/flask/lesson-3/">Lesson 3 · Stock quotes and the birthday list</a></li><li><a href="/ist/flask/lesson-4/">Lesson 4 · Problem Set 7</a></li><li><a href="/ist/flask/problem-set-7/">Problem Set 7 · Guide</a></li><li><a href="/ist/flask/run/">Run a Flask app</a></li></ul></details><details class="unit-tree"><summary>Unit 8 · Final Project<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/project/notes/">Course reflection</a></li><li><a href="/ist/project/lesson-0/">Lesson 0 · Pick a problem</a></li><li><a href="/ist/project/lesson-1/">Lesson 1 · Plan one complete run</a></li><li><a href="/ist/project/lesson-2/">Lesson 2 · Build the first working version</a></li><li><a href="/ist/project/lesson-3/">Lesson 3 · Handle a tricky case</a></li><li><a href="/ist/project/lesson-4/">Lesson 4 · Connect the second feature</a></li><li><a href="/ist/project/lesson-5/">Lesson 5 · Make the code easier to change</a></li><li><a href="/ist/project/lesson-6/">Lesson 6 · Test a fresh start</a></li><li><a href="/ist/project/lesson-7/">Lesson 7 · Write a demo someone can follow</a></li><li><a href="/ist/project/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/project/final-project/">Final Project · Guide</a></li><li><a href="/ist/project/guide/">Setup and testing guide</a></li></ul></details></nav></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="reader transcript"><nav class="crumbs" aria-label="Breadcrumb"><a href="/ist/">Welcome</a><span aria-hidden="true"> / </span><a href="/ist/#unit-1--c-programming">Unit 1 · C Programming</a></nav><article class="markdown"><header><h1>Lesson 3 · Loops · Transcript</h1></header>
+<p><a class="" href="/ist/c/lesson-3/">← Back to the lesson</a></p>
+<p>Select a slide to enlarge it.</p>
+<section class="lecture-cue" id="slide-1">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Lesson 3 · CODEX Loops Warm-up A robot starts on square 1 and moves forward one square every time a light flashes. How many flashes will get it to square 5? How do you know? Study notes A parameter is the name a function gives an input. The caller supplies its value. A loop can use a counter to keep track of how many times a step has run." src="/ist/c/slides/lesson-3/1.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Open your CODEX and sketch the robot’s path for Lesson 3. Put your finger on square 1 before the first flash. Move one square per flash. Are you counting the squares you can see, or the moves you actually made? Record your answer, then write “Loops” and the study notes.</p>
+<p>We’re about to give the computer a starting number too. Watch for the first thing it actually does with that number.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-2">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="loops" src="/ist/c/slides/lesson-3/2.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Loops let us repeat instructions. An <code>if</code> asks a question and can run a block once. What if we went right back to the same question each time we finished the block? What would have to change for us to stop?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-3">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="Live model · CS Room Make the cat meow three times Open the loop demo in meow.c. Follow the counter from its starting value until the loop stops. Change the bound and try again. sh build.sh meow.c ./meow" src="/ist/c/slides/lesson-3/3.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Open <code>meow.c</code> in Problem Set 1. Run <code>sh build.sh meow.c</code> and then <code>./meow</code>.</em></p>
+<p>Tap once for every line. Three taps. Now find the number 3 in the code. Does the program ever print while the counter equals 3?</p>
+<p><em>Point to <code>i</code> and trace through the loop.</em></p>
+<p>It starts at zero. Zero is less than three, so we print once. The next line adds one. Now we’re at one. Back to the test. One is less than three, so we print again. Two gets us a third line. At three the test fails.</p>
+<p>Let’s change just the stopping point, sometimes called the bound.</p>
+<p><em>Change the 3 to 4, save, rebuild and run.</em></p>
+<p>Now there’s a fourth line. Which value of <code>i</code> gave us that extra line? Three. It finally passed the test because three is less than four.</p>
+<p><em>Restore 3, save and rebuild.</em></p>
+<p>Let’s compare that with the blocks you know.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-4">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="Scratch repeats say “meow” three times." src="/ist/c/slides/lesson-3/4.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The Scratch block says <code>repeat 3</code>. On each trip through, the cat says “meow.” We’ll call one trip an iteration. Scratch keeps track of how many trips are left for us. Could we keep that count ourselves?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-5">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="Scratch repeats say “meow” three times. C shows int i = 3; while (i &gt; 0) { printf(&quot;meow\n&quot;); i--; }" src="/ist/c/slides/lesson-3/5.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here we’re counting down. Start <code>i</code> at three.</p>
+<p><em>Follow the condition, then the update.</em></p>
+<p>While i is greater than zero, take one away each time. Three becomes two, then one, then zero. What would we hear from the cat in this version? Nothing. All we’ve done is count.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-6">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="Scratch repeats say “meow” three times. C shows int i = 3; while (i &gt; 0) { printf(&quot;meow\n&quot;); i--; }" src="/ist/c/slides/lesson-3/6.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now we print before subtracting. Three, two and one each get a meow. Suppose I left out <code>i--</code>. We’d print once and come back to the question. What’s i now? Still three. On the next trip? Still three. The test would never become false.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-7">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="Scratch repeats say “meow” three times. C shows int i = 0; while (i &lt; 3) { printf(&quot;meow\n&quot;); i++; }" src="/ist/c/slides/lesson-3/7.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s our starter again. Which parts changed? We’re starting at zero, asking whether i is less than three and adding one. Put up a finger for zero, one for one, one for two. Three fingers. The counter measures how many trips we’ve finished.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-8">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="8" aria-haspopup="dialog" aria-label="Enlarge slide 8" aria-describedby="preview-8" title="Enlarge slide 8"><img id="preview-8" width="1440" height="810" loading="lazy" alt="Flowchart. Set i to 0. If i is below 3, print meow, increment i and return to the test. Otherwise stop." src="/ist/c/slides/lesson-3/8.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Start at the top.</em></p>
+<p>Set i to zero. The diamond sends us left to print, down to add one and back up to the diamond. Do we ever go back through the box that sets i to zero? No. If we did, the counter would lose our progress every time.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-9">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="Scratch repeats say “meow” three times. C shows for (int i = 0; i &lt; 3; i++) { printf(&quot;meow\n&quot;); }" src="/ist/c/slides/lesson-3/9.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>A <code>for</code> loop puts three pieces together on one line. Read up to the first semicolon. Start i at zero. Read up to the next one. Is i less than three? If so, come down into the braces and print. Only then do we go back up to <code>i++</code>.</p>
+<p>That update appears above the print statement on the page, but it runs after the print statement. Let’s follow it once more in the picture.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-10">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="10" aria-haspopup="dialog" aria-label="Enlarge slide 10" aria-describedby="preview-10" title="Enlarge slide 10"><img id="preview-10" width="1440" height="810" loading="lazy" alt="Flowchart. Set i to 0. If i is below 3, print meow, increment i and return to the test. Otherwise stop." src="/ist/c/slides/lesson-3/10.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace the loop back to the diamond.</em></p>
+<p>Suppose we’ve just printed for i equal to two. The arrow takes us to the update. Now i is three. The next test sends us to stop. It’s the same path we took with <code>while</code>. What if we wanted to keep going until someone stopped us?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-11">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="Scratch says “meow” inside a forever loop." src="/ist/c/slides/lesson-3/11.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>In Scratch we can put <code>say</code> inside <code>forever</code>. When you wanted a project like this to stop, what did you click? The red stop button. We’ll need something like that for our terminal.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-12">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="12" aria-haspopup="dialog" aria-label="Enlarge slide 12" aria-describedby="preview-12" title="Enlarge slide 12"><img id="preview-12" width="1440" height="810" loading="lazy" alt="Scratch says “meow” forever. In C, the while condition and braces are empty." src="/ist/c/slides/lesson-3/12.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s a <code>while</code> with an empty space for the condition. If we want the loop to run forever, what answer do we want every time it asks whether to go around again?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-13">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="13" aria-haspopup="dialog" aria-label="Enlarge slide 13" aria-describedby="preview-13" title="Enlarge slide 13"><img id="preview-13" width="1440" height="810" loading="lazy" alt="Scratch says “meow” forever. C shows while (true) { }" src="/ist/c/slides/lesson-3/13.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>True. We can write <code>while (true)</code>. In our version of C we’d include the header <code>stdbool.h</code> to use the word <code>true</code>. The braces are empty so far. Let’s predict the effect of putting our print statement inside.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-14">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="14" aria-haspopup="dialog" aria-label="Enlarge slide 14" aria-describedby="preview-14" title="Enlarge slide 14"><img id="preview-14" width="1440" height="810" loading="lazy" alt="Scratch says “meow” forever. C shows while (true) { printf(&quot;meow\n&quot;); }" src="/ist/c/slides/lesson-3/14.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>It would print “meow” again and again, as fast as the program and terminal could manage. There’s no wait and no counter to shut it off. Keep your working loop as it is. We can reason about this one without running it.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-15">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="15" aria-haspopup="dialog" aria-label="Enlarge slide 15" aria-describedby="preview-15" title="Enlarge slide 15"><img id="preview-15" width="1440" height="810" loading="lazy" alt="Three blueberries appear against a black background." src="/ist/c/slides/lesson-3/15.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the blueberries.</em></p>
+<p>Imagine we’re taking a snack break. If I walk away from the computer, will my cat take a break too? The condition is still true. Even when I come back I won’t get a chance to type another command until I stop the program.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-16">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="16" aria-haspopup="dialog" aria-label="Enlarge slide 16" aria-describedby="preview-16" title="Enlarge slide 16"><img id="preview-16" width="1440" height="810" loading="lazy" alt="control-c" src="/ist/c/slides/lesson-3/16.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Control-C is our stop button here. Click in the terminal, hold Control and press C. That interrupts the running program. When the prompt comes back you can type a new command. The source is still there, so fix the loop and rebuild before trying it again.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-17">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="17" aria-haspopup="dialog" aria-label="Enlarge slide 17" aria-describedby="preview-17" title="Enlarge slide 17"><img id="preview-17" width="1440" height="810" loading="lazy" alt="scope" src="/ist/c/slides/lesson-3/17.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s another detail about that counter. The part of a program where we can use a name is called its scope. When I create <code>i</code> in the first part of a <code>for</code> loop, I can use it in that loop. Once I’ve stepped past the loop, I can’t ask for that same i by name.</p>
+<p>Keep that idea handy. First there’s one more choice about loops that can make quite a difference on the very first trip.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-18">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="18" aria-haspopup="dialog" aria-label="Enlarge slide 18" aria-describedby="preview-18" title="Enlarge slide 18"><img id="preview-18" width="1440" height="810" loading="lazy" alt="At a cliff the bird checks for an edge before running. The coyote runs first and checks after leaving the cliff." src="/ist/c/slides/lesson-3/18.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace the two speech bubbles in the cartoon.</em></p>
+<p>Suppose both runners are already at the edge. On the left, check for the edge before you run. You’re there, so you stop. On the right, run first and check afterward. By the time you check, where are your feet?</p>
+<p>That’s the difference between a <code>while</code> loop and a <code>do ... while</code> loop. The second one always runs its body at least once. If I ask my cat for zero meows, do I want a guaranteed first meow? No. I need a test before I print.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-19">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="19" aria-haspopup="dialog" aria-label="Enlarge slide 19" aria-describedby="preview-19" title="Enlarge slide 19"><img id="preview-19" width="1440" height="810" loading="lazy" alt="Scratch defines meow to play the Meow sound until done." src="/ist/c/slides/lesson-3/19.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Remember defining a custom block in Scratch? Here we gave playing a sound the name <code>meow</code>. If I changed the sound inside the definition, every place that called the block would use the new sound.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-20">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="20" aria-haspopup="dialog" aria-label="Enlarge slide 20" aria-describedby="preview-20" title="Enlarge slide 20"><img id="preview-20" width="1440" height="810" loading="lazy" alt="The Scratch definition plays a sound. C prints text. void meow(void) { printf(&quot;meow\n&quot;); }" src="/ist/c/slides/lesson-3/20.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace <code>void meow(void)</code>.</em></p>
+<p>We can give an action a name in C too. The first <code>void</code> means this function hands no value back to the caller. The second one means it takes no arguments. It still does something. When we call it, we see a line of text.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-21">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="21" aria-haspopup="dialog" aria-label="Enlarge slide 21" aria-describedby="preview-21" title="Enlarge slide 21"><img id="preview-21" width="1440" height="810" loading="lazy" alt="A green flag starts a repeat loop with three calls to meow." src="/ist/c/slides/lesson-3/21.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s the call in Scratch.</p>
+<p><em>Point to the pink block inside the loop.</em></p>
+<p>The green flag starts a script that asks for a single meow three times. Has the definition itself changed? No. The loop is outside the block.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-22">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="22" aria-haspopup="dialog" aria-label="Enlarge slide 22" aria-describedby="preview-22" title="Enlarge slide 22"><img id="preview-22" width="1440" height="810" loading="lazy" alt="A green flag starts three calls to meow in Scratch. C shows int main(void) { for (int i = 0; i &lt; 3; i++) { meow(); } }" src="/ist/c/slides/lesson-3/22.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>In C we start in <code>main</code>. Each trip through this loop reaches <code>meow();</code>. That call takes us to the function we just saw. It prints once and returns. Three trips, three lines. If I want a second group later, do I really want to write another loop?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-23">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="23" aria-haspopup="dialog" aria-label="Enlarge slide 23" aria-describedby="preview-23" title="Enlarge slide 23"><img id="preview-23" width="1440" height="810" loading="lazy" alt="Scratch defines meow with input n and repeats the sound n times." src="/ist/c/slides/lesson-3/23.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Look where the Scratch loop has moved. It’s inside the definition. The caller supplies a number, and the custom block knows how to repeat the action. Let’s give our C function that same responsibility.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-24">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="Live model · CS Room Give the function a count Define meow above main as on slide 148. Replace the loop in main with meow(3), as on slide 150. Build and run. Change 3, rebuild, and run again. What makes the loop stop? sh build.sh meow.c ./meow Full-deck slides 148 and 150 are slides 25 and 27 in this lesson." src="/ist/c/slides/lesson-3/24.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Open <code>meow.c</code>. The numbers on this slide refer to the full unit deck. If you’re using the Lesson 3 PDF, the function is on slide 25 and the call is on slide 27. We’ll use those two pictures together.</p>
+<p><em>Keep the include line. Place the counted function from the next slide above <code>main</code>. Replace the old counter and loop inside <code>main</code> with <code>meow(3);</code>. Save, run <code>sh build.sh meow.c</code> and then <code>./meow</code>.</em></p>
+<p>Three lines, as before. How do I get just one now?</p>
+<p><em>Change the call to <code>meow(1);</code>. Save, rebuild and run.</em></p>
+<p>One line. Check the definition. I didn’t edit it at all. Let’s find out how that one reached the test.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-25">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="Scratch repeats the sound n times. C shows void meow(int n) { for (int i = 0; i &lt; n; i++) { printf(&quot;meow\n&quot;); } }" src="/ist/c/slides/lesson-3/25.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace from <code>int n</code> down to the loop’s condition.</em></p>
+<p>The name <code>n</code> is a parameter. It’s the name this function uses for the number someone passes in. Just now n was one. Zero is less than one, so we print. The update takes i to one. Is one less than one? No. We’re done.</p>
+<p>If the caller gave us zero instead, even the first test would fail. We’d go straight back to the caller without printing a line.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-26">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="When the flag is clicked, call the Scratch meow block with the value 3." src="/ist/c/slides/lesson-3/26.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Look how short our green flag script can be now. It asks for three meows in a single block. You can read what the cat should do without reading the details of the loop.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-27">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="27" aria-haspopup="dialog" aria-label="Enlarge slide 27" aria-describedby="preview-27" title="Enlarge slide 27"><img id="preview-27" width="1440" height="810" loading="lazy" alt="A green flag calls meow with 3 in Scratch. C shows int main(void) { meow(3); }" src="/ist/c/slides/lesson-3/27.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Restore <code>meow(3);</code> in <code>main</code>, save, build and run.</em></p>
+<p>There are three lines again. The 3 in the call is an argument. The name n inside the function is the parameter. The next call can supply a completely different number.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-28">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="28" aria-haspopup="dialog" aria-label="Enlarge slide 28" aria-describedby="preview-28" title="Enlarge slide 28"><img id="preview-28" width="1440" height="810" loading="lazy" alt="comments" src="/ist/c/slides/lesson-3/28.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Comments are for the person reading the code. Would a comment that says “meow” above a call named <code>meow</code> help you? I’d rather know why we check the count before printing. Someone reading this later might need to know that zero is a valid request.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-29">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="29" aria-haspopup="dialog" aria-label="Enlarge slide 29" aria-describedby="preview-29" title="Enlarge slide 29"><img id="preview-29" width="1440" height="810" loading="lazy" alt="scope" src="/ist/c/slides/lesson-3/29.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Back to scope. Could <code>main</code> change the counter inside <code>meow</code> by typing <code>i++</code> after the call? No. That i belongs to the loop inside the function. When we call the function again, it starts a fresh counter at zero. That’s what makes two separate requests work.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-30">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="30" aria-haspopup="dialog" aria-label="Enlarge slide 30" aria-describedby="preview-30" title="Enlarge slide 30"><img id="preview-30" width="1440" height="810" loading="lazy" alt="correctness, design, style" src="/ist/c/slides/lesson-3/30.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>There are three ways I’d like you to look at your code. Correctness asks whether it does the job. Design asks how you chose to do it. Style asks how easy it is for someone to read.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-31">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="31" aria-haspopup="dialog" aria-label="Enlarge slide 31" aria-describedby="preview-31" title="Enlarge slide 31"><img id="preview-31" width="1440" height="810" loading="lazy" alt="Review code in CS Room Check a program Does the output match the example? Is there a simpler way to get it? Can you tell what the names and layout mean?" src="/ist/c/slides/lesson-3/31.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Compare the loop with three separate print statements.</em></p>
+<p>Both could produce exactly three lines. That’s our warm-up from the beginning of the unit. Seeing a repeated message alone couldn’t tell us how it was made.</p>
+<p>Now somebody asks for thirty lines. Would you rather write twenty-seven more statements or change one argument? That’s a design choice. Indent the lines inside the loop so I can see what repeats. That’s style.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-32">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="32" aria-haspopup="dialog" aria-label="Enlarge slide 32" aria-describedby="preview-32" title="Enlarge slide 32"><img id="preview-32" width="1440" height="810" loading="lazy" alt="Arguments go into a function. Side effects come out." src="/ist/c/slides/lesson-3/32.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Follow the arrows one last time. Our argument is the count. Our function is <code>meow</code>. Its side effect is a group of lines in the terminal. After that group finishes, what runs next? The next instruction in <code>main</code>. That’s where we can put a message between two groups.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-33">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="33" aria-haspopup="dialog" aria-label="Enlarge slide 33" aria-describedby="preview-33" title="Enlarge slide 33"><img id="preview-33" width="1440" height="810" loading="lazy" alt="End of Lesson 3 Loops Use a loop inside meow and call it twice. Print two meows, Again!, and four more meows, each on its own line. Test with 0 as the first count, then restore 2 and run it again. Submit meow.c in Unit 1 · Lesson 3." src="/ist/c/slides/lesson-3/33.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Your turn. In <code>meow.c</code>, use the same function twice. You need two meows, then <code>Again!</code> on its own line, then four meows. Save, build and run. Point to the one loop that serves both calls.</p>
+<p>Try zero for the first count and predict which line will appear first. Rebuild and check. Restore the first count to two, rebuild and run again. Copy the finished <code>meow.c</code> into Unit 1 · Lesson 3 and submit it.</p>
+</div>
+</section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
+</body>
+</html>

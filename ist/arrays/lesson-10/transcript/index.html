@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Lesson 10 · Sort · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/arrays/lesson-10/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 10 · Sort · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/arrays/lesson-10/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/arrays/lesson-10/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/arrays/lesson-10/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171a1e">
+<style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.ab8b7ce7.css">
+<script src="/assets/js/runtime~main.455be9d4.js" defer="defer"></script>
+<script src="/assets/js/main.5052a2b0.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","dark"),document.documentElement.setAttribute("data-theme-choice","dark"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="course-menu"><div class="rail-top"><a class="course-logo" aria-label="IST course home" href="/ist/">IST</a><button class="menu-control" type="button" aria-expanded="false" aria-controls="course-links"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg> Menu</button></div><div class="menu-body" id="course-links" data-open="false"><div class="course-name">Introduction to<br>Software Technology</div><a class="teacher-name" href="/">Mr. Yarberry</a><nav aria-label="Course"><ul><li><a href="/ist/">Welcome</a></li><li><a href="/ist/syllabus/">Syllabus</a></li><li><a href="/ist/pacing/">Pacing guide</a></li></ul><ul class="course-tools"><li><a href="https://scratch.mit.edu/">Scratch <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li><li><a href="https://www.csroom.org/classes">CS Room <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li></ul><details class="unit-tree"><summary>Unit 0 · Scratch<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/scratch/notes/">Scratch notes</a></li><li><a href="/ist/scratch/lesson-0/">Lesson 0 · Decode a letter</a></li><li><a href="/ist/scratch/lesson-1/">Lesson 1 · Find the number</a></li><li><a href="/ist/scratch/lesson-2/">Lesson 2 · Test your greeting</a></li><li><a href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a></li><li><a href="/ist/scratch/lesson-4/">Lesson 4 · Catch counter</a></li><li><a href="/ist/scratch/lesson-5/">Lesson 5 · Plan your project</a></li><li><a href="/ist/scratch/lesson-6/">Lesson 6 · Build your project</a></li><li><a href="/ist/scratch/lesson-7/">Lesson 7 · Partner test</a></li><li><a href="/ist/scratch/lesson-8/">Lesson 8 · Revise and submit</a></li><li><a href="/ist/scratch/problem-set-0/">Problem Set 0 · Scratch</a></li></ul></details><details class="unit-tree"><summary>Unit 1 · C Programming<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/c/notes/">C notes</a></li><li><a href="/ist/c/lesson-0/">Lesson 0 · Hello, World</a></li><li><a href="/ist/c/lesson-1/">Lesson 1 · Hello, It’s Me</a></li><li><a href="/ist/c/lesson-2/">Lesson 2 · Decisions</a></li><li><a href="/ist/c/lesson-3/">Lesson 3 · Loops</a></li><li><a href="/ist/c/lesson-4/">Lesson 4 · Rows of hashes</a></li><li><a href="/ist/c/lesson-5/">Lesson 5 · Mario</a></li><li><a href="/ist/c/lesson-6/">Lesson 6 · Cash or Credit</a></li><li><a href="/ist/c/lesson-7/">Lesson 7 · Testing and debugging</a></li><li><a href="/ist/c/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/c/problem-set-1/">Problem Set 1 · Guide</a></li><li><a href="/ist/c/programs/">Program directions</a></li><li><a href="/ist/c/practice/">Practice programs</a></li></ul></details><details class="unit-tree" open=""><summary>Unit 2 · Arrays and Algorithms<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/arrays/notes/">Arrays notes</a></li><li><a href="/ist/arrays/notes/algorithms/">Algorithms notes</a></li><li><a href="/ist/arrays/lesson-0/">Lesson 0 · Find the extra row</a></li><li><a href="/ist/arrays/lesson-1/">Lesson 1 · Scores in an array</a></li><li><a href="/ist/arrays/lesson-2/">Lesson 2 · Letters inside a string</a></li><li><a href="/ist/arrays/lesson-3/">Lesson 3 · Scrabble</a></li><li><a href="/ist/arrays/lesson-4/">Lesson 4 · Readability</a></li><li><a href="/ist/arrays/lesson-5/">Lesson 5 · Check the key</a></li><li><a href="/ist/arrays/lesson-6/">Lesson 6 · Encipher a message</a></li><li><a href="/ist/arrays/lesson-7/">Lesson 7 · Find a number</a></li><li><a href="/ist/arrays/lesson-8/">Lesson 8 · Plurality</a></li><li><a href="/ist/arrays/lesson-9/">Lesson 9 · Selection and bubble sort</a></li><li><a aria-current="page" href="/ist/arrays/lesson-10/">Lesson 10 · Sort</a></li><li><a href="/ist/arrays/lesson-11/">Lesson 11 · Rank the candidates</a></li><li><a href="/ist/arrays/lesson-12/">Lesson 12 · Count ranked ballots</a></li><li><a href="/ist/arrays/lesson-13/">Lesson 13 · Finish the election</a></li><li><a href="/ist/arrays/lesson-14/">Lesson 14 · Finish and submit</a></li><li><a href="/ist/arrays/problem-set-2/">Problem Set 2 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 3 · Memory and Data Structures<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/memory/notes/">Memory notes</a></li><li><a href="/ist/memory/notes/data/">Data Structures notes</a></li><li><a href="/ist/memory/lesson-0/">Lesson 0 · Follow a pointer</a></li><li><a href="/ist/memory/lesson-1/">Lesson 1 · Copy a string</a></li><li><a href="/ist/memory/lesson-2/">Lesson 2 · Volume</a></li><li><a href="/ist/memory/lesson-5/">Lesson 5 · Search a linked list</a></li><li><a href="/ist/memory/lesson-7/">Lesson 7 · Build a dictionary</a></li><li><a href="/ist/memory/lesson-8/">Lesson 8 · Problem Set 3</a></li><li><a href="/ist/memory/problem-set-3/">Problem Set 3 · Guide</a></li></ul><span class="lab-title">Additional Practice</span><ul><li><a href="/ist/memory/lesson-3/">Lesson 3 · Filter</a></li><li><a href="/ist/memory/lesson-4/">Lesson 4 · Recover</a></li><li><a href="/ist/memory/lesson-6/">Lesson 6 · Inheritance</a></li></ul></details><details class="unit-tree"><summary>Unit 4 · Python<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/python/notes/">Python notes</a></li><li><a href="/ist/python/lesson-0/">Lesson 0 · Hello in Python</a></li><li><a href="/ist/python/lesson-1/">Lesson 1 · Compare two scores</a></li><li><a href="/ist/python/lesson-2/">Lesson 2 · Mario</a></li><li><a href="/ist/python/lesson-3/">Lesson 3 · Cash or Credit</a></li><li><a href="/ist/python/lesson-4/">Lesson 4 · Count the words</a></li><li><a href="/ist/python/lesson-5/">Lesson 5 · Readability</a></li><li><a href="/ist/python/lesson-6/">Lesson 6 · Read two files</a></li><li><a href="/ist/python/lesson-7/">Lesson 7 · Find the longest run</a></li><li><a href="/ist/python/lesson-8/">Lesson 8 · Match a player</a></li><li><a href="/ist/python/lesson-9/">Lesson 9 · Problem Set 4</a></li><li><a href="/ist/python/problem-set-4/">Problem Set 4 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 5 · Databases and SQL<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/sql/notes/">SQL notes</a></li><li><a href="/ist/sql/notes/ai/">Artificial intelligence</a></li><li><a href="/ist/sql/lesson-0/">Lesson 0 · Counting survey responses</a></li><li><a href="/ist/sql/lesson-1/">Lesson 1 · Asking questions with SQL</a></li><li><a href="/ist/sql/lesson-2/">Lesson 2 · Fixing survey records</a></li><li><a href="/ist/sql/lesson-3/">Lesson 3 · Connecting tables</a></li><li><a href="/ist/sql/lesson-4/">Lesson 4 · SQL in Python</a></li><li><a href="/ist/sql/lesson-5/">Lesson 5 · Songs</a></li><li><a href="/ist/sql/lesson-6/">Lesson 6 · Movies and ratings</a></li><li><a href="/ist/sql/lesson-7/">Lesson 7 · Cast and crew</a></li><li><a href="/ist/sql/lesson-8/">Lesson 8 · Fiftyville</a></li><li><a href="/ist/sql/lesson-9/">Lesson 9 · Problem Set 5</a></li><li><a href="/ist/sql/problem-set-5/">Problem Set 5 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 6 · Web Development<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/web/notes/">HTML, CSS and JavaScript notes</a></li><li><a href="/ist/web/lesson-0/">Lesson 0 · A missing page</a></li><li><a href="/ist/web/lesson-1/">Lesson 1 · An activity guide</a></li><li><a href="/ist/web/lesson-2/">Lesson 2 · A registration form</a></li><li><a href="/ist/web/lesson-3/">Lesson 3 · Styles that work together</a></li><li><a href="/ist/web/lesson-4/">Lesson 4 · A greeting that changes</a></li><li><a href="/ist/web/lesson-5/">Lesson 5 · Trivia · Multiple choice</a></li><li><a href="/ist/web/lesson-6/">Lesson 6 · Trivia · Free response</a></li><li><a href="/ist/web/lesson-7/">Lesson 7 · Homepage · Four connected pages</a></li><li><a href="/ist/web/lesson-8/">Lesson 8 · Homepage · Styles and interaction</a></li><li><a href="/ist/web/lesson-9/">Lesson 9 · Problem Set 6</a></li><li><a href="/ist/web/problem-set-6/">Problem Set 6 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 7 · Web Apps with Flask<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/flask/notes/">Flask notes</a></li><li><a href="/ist/flask/lesson-0/">Lesson 0 · Personal greetings</a></li><li><a href="/ist/flask/lesson-1/">Lesson 1 · Sports registration</a></li><li><a href="/ist/flask/lesson-2/">Lesson 2 · Save the roster</a></li><li><a href="/ist/flask/lesson-3/">Lesson 3 · Stock quotes and the birthday list</a></li><li><a href="/ist/flask/lesson-4/">Lesson 4 · Problem Set 7</a></li><li><a href="/ist/flask/problem-set-7/">Problem Set 7 · Guide</a></li><li><a href="/ist/flask/run/">Run a Flask app</a></li></ul></details><details class="unit-tree"><summary>Unit 8 · Final Project<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/project/notes/">Course reflection</a></li><li><a href="/ist/project/lesson-0/">Lesson 0 · Pick a problem</a></li><li><a href="/ist/project/lesson-1/">Lesson 1 · Plan one complete run</a></li><li><a href="/ist/project/lesson-2/">Lesson 2 · Build the first working version</a></li><li><a href="/ist/project/lesson-3/">Lesson 3 · Handle a tricky case</a></li><li><a href="/ist/project/lesson-4/">Lesson 4 · Connect the second feature</a></li><li><a href="/ist/project/lesson-5/">Lesson 5 · Make the code easier to change</a></li><li><a href="/ist/project/lesson-6/">Lesson 6 · Test a fresh start</a></li><li><a href="/ist/project/lesson-7/">Lesson 7 · Write a demo someone can follow</a></li><li><a href="/ist/project/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/project/final-project/">Final Project · Guide</a></li><li><a href="/ist/project/guide/">Setup and testing guide</a></li></ul></details></nav></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="reader transcript"><nav class="crumbs" aria-label="Breadcrumb"><a href="/ist/">Welcome</a><span aria-hidden="true"> / </span><a href="/ist/#unit-2--arrays-and-algorithms">Unit 2 · Arrays and Algorithms</a></nav><article class="markdown"><header><h1>Lesson 10 · Sort · Transcript</h1></header>
+<p><a class="" href="/ist/arrays/lesson-10/">← Back to the lesson</a></p>
+<p>Select a slide to enlarge it.</p>
+<section class="lecture-cue" id="slide-1">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Lesson 10 · CODEX Sort Warm-up Under Unit 2 Warm-ups, write Lesson 10. Copy the question and answer it. You have two sorted stacks of cards. How can you start one sorted stack without looking through all the cards? Study notes Copy today’s title and these notes into your CODEX. Recursion solves a smaller version of a problem until it reaches a base case. Merge sort splits a list, sorts the halves and merges them. The work grows about as fast as n log₂ n." src="/ist/arrays/slides/lesson-10/1.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>In your CODEX draw two short stacks of cards. Each stack is sorted with its smallest card on top. Which cards do you need to see to pick the smallest of all? Keep that sketch nearby. By the end of today I want you to be able to sort a whole row using just that trick.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-2">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="recursion" src="/ist/arrays/slides/lesson-10/2.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We know how to work with two sorted piles. What if neither pile is sorted yet? That sounds like the problem we started with, just smaller. When a function calls itself on a smaller version of a problem, we call that recursion. Have we already used an idea like that?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-3">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="If no doors left Return false If number behind middle door Return true Else if number &lt; middle door Search left half Else if number &gt; middle door Search right half" src="/ist/arrays/slides/lesson-10/3.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Remember the doors in binary search?</p>
+<p><em>Find the middle-door test.</em></p>
+<p>If the door contains a smaller number than the one I want, I search the right half. What do I actually do to search that half? Pick its middle door and ask the same questions again.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-4">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="Search the left half and Search the right half are highlighted in the binary search instructions." src="/ist/arrays/slides/lesson-10/4.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the two highlighted searches.</em></p>
+<p>Whichever branch I take, I get the same kind of problem with fewer doors. What keeps me from calling the search again forever? A match or an empty row gives me an answer right away. We call a stopping case like that a base case.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-5">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="Live model Watch the calls return Build examples/recursion.c. Run ./examples/recursion with height 3. Write one card per call. Remove each card when that call returns. When does printing begin?" src="/ist/arrays/slides/lesson-10/5.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Open <code>examples/recursion.c</code> in Unit 2 · Lesson 10. Look inside <code>draw</code>. The function calls itself before it gets to the loop that prints the row. So which row appears first?</p>
+<p><em>Write <code>draw(3)</code> on a card.</em></p>
+<p>Three is positive, so we reach <code>draw(n - 1)</code>. What’s three minus one? Two.</p>
+<p><em>Put a card for <code>draw(2)</code> on top of the first.</em></p>
+<p>Keep the three. It still has a row to print.</p>
+<p><em>Add cards for <code>draw(1)</code> and <code>draw(0)</code>.</em></p>
+<p>We’re at zero. The first test tells us to return right away. No row. Take that card off. Which call is ready to finish now?</p>
+<p><em>Remove the remaining cards one at a time.</em></p>
+<p>One resumes right after its call, prints one hash and returns. Two resumes, prints two and returns. Three prints three. So our rows appear on the way back.</p>
+<p><em>Run <code>sh build.sh examples/recursion.c</code>, then <code>./examples/recursion</code>. Enter <code>3</code>.</em></p>
+<p>One, two, three. Try zero by itself. We hit the base case immediately. We don’t even get a blank row from <code>draw</code>.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-6">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="merge sort" src="/ist/arrays/slides/lesson-10/6.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now let’s use recursion for merge sort. With the pyramid we waited for one smaller drawing. We’re going to need two smaller sorted piles before we can put the whole row in order.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-7">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="Sort left half of numbers Sort right half of numbers Merge sorted halves" src="/ist/arrays/slides/lesson-10/7.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Sort the left half. Sort the right half. Merge the two sorted halves. Which of those three steps did you try in your warm-up? The last one. But look at our instructions. If I have only one card, how do I split it into two piles?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-8">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="8" aria-haspopup="dialog" aria-label="Enlarge slide 8" aria-describedby="preview-8" title="Enlarge slide 8"><img id="preview-8" width="1440" height="810" loading="lazy" alt="If only one number Quit Else Sort left half of numbers Sort right half of numbers Merge sorted halves" src="/ist/arrays/slides/lesson-10/8.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the new first line.</em></p>
+<p>I don’t have to. A single number is already sorted. That’s our base case. Once we get down to single cards we can start putting things back together.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-9">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="The last instruction, Merge sorted halves, is highlighted." src="/ist/arrays/slides/lesson-10/9.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the highlighted merge.</em></p>
+<p>This is where the values actually come together in order. We’ll compare the two front cards, move the smaller one to the next open spot and repeat. Why only the front cards? Each pile is already sorted. Its smallest remaining card is right there.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-10">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="10" aria-haspopup="dialog" aria-label="Enlarge slide 10" aria-describedby="preview-10" title="Enlarge slide 10"><img id="preview-10" width="1440" height="810" loading="lazy" alt="6 3 4 1 5 2 7 0" src="/ist/arrays/slides/lesson-10/10.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Read the row.</em></p>
+<p>Six, three, four, one, five, two, seven, zero. Eight numbers. We’ll check at the end that we still have all eight.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-11">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="6 3 4 1 5 2 7 0" src="/ist/arrays/slides/lesson-10/11.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Each number gets a slot. Keep an eye on the space a number leaves when we move it. The empty boxes will show us where the results of smaller calls belong.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-12">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="12" aria-haspopup="dialog" aria-label="Enlarge slide 12" aria-describedby="preview-12" title="Enlarge slide 12"><img id="preview-12" width="1440" height="810" loading="lazy" alt="Eight cells hold 6, 3, 4, 1, 5, 2, 7, 0." src="/ist/arrays/slides/lesson-10/12.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Split after the first four. We have six, three, four, one on the left. Leave five, two, seven and zero waiting at the top while we work on the left.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-13">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="13" aria-haspopup="dialog" aria-label="Enlarge slide 13" aria-describedby="preview-13" title="Enlarge slide 13"><img id="preview-13" width="1440" height="810" loading="lazy" alt="Move the left half, 6, 3, 4, 1, down one level." src="/ist/arrays/slides/lesson-10/13.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Split that group of four again. Six and three come down first. Four and one will wait for their turn.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-14">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="14" aria-haspopup="dialog" aria-label="Enlarge slide 14" aria-describedby="preview-14" title="Enlarge slide 14"><img id="preview-14" width="1440" height="810" loading="lazy" alt="Separate the first pair, 6 and 3." src="/ist/arrays/slides/lesson-10/14.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Let’s split six and three. Six comes down on its own. How much smaller does the problem need to get?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-15">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="15" aria-haspopup="dialog" aria-label="Enlarge slide 15" aria-describedby="preview-15" title="Enlarge slide 15"><img id="preview-15" width="1440" height="810" loading="lazy" alt="Move 6 into its own cell." src="/ist/arrays/slides/lesson-10/15.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Six alone is already sorted. We’ve hit the base case. No comparison needed. Now take the three.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-16">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="16" aria-haspopup="dialog" aria-label="Enlarge slide 16" aria-describedby="preview-16" title="Enlarge slide 16"><img id="preview-16" width="1440" height="810" loading="lazy" alt="The 6 and 3 now occupy separate cells." src="/ist/arrays/slides/lesson-10/16.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Three alone is already sorted too. We have two answers ready to merge.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-17">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="17" aria-haspopup="dialog" aria-label="Enlarge slide 17" aria-describedby="preview-17" title="Enlarge slide 17"><img id="preview-17" width="1440" height="810" loading="lazy" alt="Move 3 back into the pair first." src="/ist/arrays/slides/lesson-10/17.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Choose between six and three for the first empty slot. Three wins. The pile that had three is empty. Where must six go now?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-18">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="18" aria-haspopup="dialog" aria-label="Enlarge slide 18" aria-describedby="preview-18" title="Enlarge slide 18"><img id="preview-18" width="1440" height="810" loading="lazy" alt="The first sorted pair is 3, 6." src="/ist/arrays/slides/lesson-10/18.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>There’s only one card to copy. The first pair comes back as three, six. Put a finger there so we can find it again later.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-19">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="19" aria-haspopup="dialog" aria-label="Enlarge slide 19" aria-describedby="preview-19" title="Enlarge slide 19"><img id="preview-19" width="1440" height="810" loading="lazy" alt="The adjacent pair 4, 1 moves down." src="/ist/arrays/slides/lesson-10/19.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Return to the waiting pair four, one. It has exactly the same kind of problem.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-20">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="20" aria-haspopup="dialog" aria-label="Enlarge slide 20" aria-describedby="preview-20" title="Enlarge slide 20"><img id="preview-20" width="1440" height="810" loading="lazy" alt="Move 4 into a separate cell." src="/ist/arrays/slides/lesson-10/20.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Four comes down to a spot by itself. What does a call with just four have to do? It can return immediately. Now the one gets its turn.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-21">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="21" aria-haspopup="dialog" aria-label="Enlarge slide 21" aria-describedby="preview-21" title="Enlarge slide 21"><img id="preview-21" width="1440" height="810" loading="lazy" alt="The 4 and 1 now occupy separate cells." src="/ist/arrays/slides/lesson-10/21.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Both single-number calls have returned. Compare the front cards, four and one. Which should go first?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-22">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="22" aria-haspopup="dialog" aria-label="Enlarge slide 22" aria-describedby="preview-22" title="Enlarge slide 22"><img id="preview-22" width="1440" height="810" loading="lazy" alt="Move 1 back first." src="/ist/arrays/slides/lesson-10/22.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>One goes first. Which pile still has a value? The one holding four.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-23">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="23" aria-haspopup="dialog" aria-label="Enlarge slide 23" aria-describedby="preview-23" title="Enlarge slide 23"><img id="preview-23" width="1440" height="810" loading="lazy" alt="The sorted pairs are 3, 6 and 1, 4." src="/ist/arrays/slides/lesson-10/23.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Add four to finish the second pair. We now have three, six in one pile and one, four in the other. Hold your fingers on the fronts of the two piles.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-24">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="The merged row starts with 1. The pairs have 3, 6 and 4 left." src="/ist/arrays/slides/lesson-10/24.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Compare three with one. One goes first. Move just the finger that was on one. Which two numbers are at the fronts now?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-25">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="Which numbers are at the fronts of the two sorted pairs? Which goes next?" src="/ist/arrays/slides/lesson-10/25.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Three and four. Could six be next while three is still waiting in front of it? No. I can leave six alone until three moves.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-26">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="The new row holds 1, 3. The pairs have 6 and 4 left." src="/ist/arrays/slides/lesson-10/26.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Three is smaller than four. Move three up next. Now six is at the front of the left pile and four is still on the right.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-27">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="27" aria-haspopup="dialog" aria-label="Enlarge slide 27" aria-describedby="preview-27" title="Enlarge slide 27"><img id="preview-27" width="1440" height="810" loading="lazy" alt="The row holds 1, 3, 4 with 6 left." src="/ist/arrays/slides/lesson-10/27.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Compare six with four. Add four. The right pile is empty. Do we need another comparison?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-28">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="28" aria-haspopup="dialog" aria-label="Enlarge slide 28" aria-describedby="preview-28" title="Enlarge slide 28"><img id="preview-28" width="1440" height="810" loading="lazy" alt="The left half is sorted into 1, 3, 4, 6." src="/ist/arrays/slides/lesson-10/28.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>No. Bring up the remaining six. Read the finished left half. One, three, four, six. All four values are still here.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-29">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="29" aria-haspopup="dialog" aria-label="Enlarge slide 29" aria-describedby="preview-29" title="Enlarge slide 29"><img id="preview-29" width="1440" height="810" loading="lazy" alt="Move the right half 5, 2, 7, 0 down beside it." src="/ist/arrays/slides/lesson-10/29.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now take up the right half, five, two, seven, zero. Our finished left half can wait undisturbed.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-30">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="30" aria-haspopup="dialog" aria-label="Enlarge slide 30" aria-describedby="preview-30" title="Enlarge slide 30"><img id="preview-30" width="1440" height="810" loading="lazy" alt="Separate the pair 5, 2." src="/ist/arrays/slides/lesson-10/30.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Divide those four into two pairs. We take the left pair first, five and two. Seven and zero wait.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-31">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="31" aria-haspopup="dialog" aria-label="Enlarge slide 31" aria-describedby="preview-31" title="Enlarge slide 31"><img id="preview-31" width="1440" height="810" loading="lazy" alt="Move 5 down by itself." src="/ist/arrays/slides/lesson-10/31.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Split five and two. We’ll compare them once both calls have returned.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-32">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="32" aria-haspopup="dialog" aria-label="Enlarge slide 32" aria-describedby="preview-32" title="Enlarge slide 32"><img id="preview-32" width="1440" height="810" loading="lazy" alt="The 5 and 2 occupy separate cells." src="/ist/arrays/slides/lesson-10/32.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Five is ready. Two is ready. Which gets the lower position?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-33">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="33" aria-haspopup="dialog" aria-label="Enlarge slide 33" aria-describedby="preview-33" title="Enlarge slide 33"><img id="preview-33" width="1440" height="810" loading="lazy" alt="Move 2 back first." src="/ist/arrays/slides/lesson-10/33.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Two goes first.</p>
+<p><em>Point to the waiting five.</em></p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-34">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="34" aria-haspopup="dialog" aria-label="Enlarge slide 34" aria-describedby="preview-34" title="Enlarge slide 34"><img id="preview-34" width="1440" height="810" loading="lazy" alt="The sorted pair reads 2, 5." src="/ist/arrays/slides/lesson-10/34.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Finish that pair with five. Remember it as a sorted input for the next merge.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-35">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="35" aria-haspopup="dialog" aria-label="Enlarge slide 35" aria-describedby="preview-35" title="Enlarge slide 35"><img id="preview-35" width="1440" height="810" loading="lazy" alt="Move the pair 7, 0 down." src="/ist/arrays/slides/lesson-10/35.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Our remaining pair is seven, zero. There’s a smaller value hiding all the way on the right.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-36">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="36" aria-haspopup="dialog" aria-label="Enlarge slide 36" aria-describedby="preview-36" title="Enlarge slide 36"><img id="preview-36" width="1440" height="810" loading="lazy" alt="Move 7 down by itself." src="/ist/arrays/slides/lesson-10/36.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Take seven down to a single card. No more splitting. We’ve reached the base case again.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-37">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="37" aria-haspopup="dialog" aria-label="Enlarge slide 37" aria-describedby="preview-37" title="Enlarge slide 37"><img id="preview-37" width="1440" height="810" loading="lazy" alt="The 7 and 0 occupy separate cells." src="/ist/arrays/slides/lesson-10/37.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Zero is a single card too. Both pieces can return to the waiting pair.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-38">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="38" aria-haspopup="dialog" aria-label="Enlarge slide 38" aria-describedby="preview-38" title="Enlarge slide 38"><img id="preview-38" width="1440" height="810" loading="lazy" alt="Move 0 back first." src="/ist/arrays/slides/lesson-10/38.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Zero beats seven for the first position.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-39">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="39" aria-haspopup="dialog" aria-label="Enlarge slide 39" aria-describedby="preview-39" title="Enlarge slide 39"><img id="preview-39" width="1440" height="810" loading="lazy" alt="The two sorted pairs are 2, 5 and 0, 7." src="/ist/arrays/slides/lesson-10/39.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Seven follows. The two sorted pairs on the right are two, five and zero, seven. Which front card will fill the first spot in the group of four?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-40">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="40" aria-haspopup="dialog" aria-label="Enlarge slide 40" aria-describedby="preview-40" title="Enlarge slide 40"><img id="preview-40" width="1440" height="810" loading="lazy" alt="The right half starts with 0." src="/ist/arrays/slides/lesson-10/40.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Zero is smaller than two. Move it up. We only advance the pile we just took from. What two values do you see now?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-41">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="41" aria-haspopup="dialog" aria-label="Enlarge slide 41" aria-describedby="preview-41" title="Enlarge slide 41"><img id="preview-41" width="1440" height="810" loading="lazy" alt="The right half now holds 0, 2." src="/ist/arrays/slides/lesson-10/41.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Two is smaller than seven. Bring up two. The left pair now shows five.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-42">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="42" aria-haspopup="dialog" aria-label="Enlarge slide 42" aria-describedby="preview-42" title="Enlarge slide 42"><img id="preview-42" width="1440" height="810" loading="lazy" alt="The right half holds 0, 2, 5 with 7 left." src="/ist/arrays/slides/lesson-10/42.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Five goes in. Only seven remains on this side of the diagram.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-43">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="43" aria-haspopup="dialog" aria-label="Enlarge slide 43" aria-describedby="preview-43" title="Enlarge slide 43"><img id="preview-43" width="1440" height="810" loading="lazy" alt="The halves are 1, 3, 4, 6 and 0, 2, 5, 7." src="/ist/arrays/slides/lesson-10/43.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Finish with seven.</p>
+<p><em>Trace each group of four.</em></p>
+<p>One, three, four, six. Zero, two, five, seven. Both are sorted. Could I just join them end to end? I’d have a six followed by a zero. We still owe the original call a merge.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-44">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="44" aria-haspopup="dialog" aria-label="Enlarge slide 44" aria-describedby="preview-44" title="Enlarge slide 44"><img id="preview-44" width="1440" height="810" loading="lazy" alt="Which two values compete for the first position in the last merge?" src="/ist/arrays/slides/lesson-10/44.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Which two values compete for the first position?</p>
+<p><em>Point to the fronts of both groups.</em></p>
+<p>One on the left and zero on the right. Every other card is at least as large as the one at the front of its group.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-45">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="45" aria-haspopup="dialog" aria-label="Enlarge slide 45" aria-describedby="preview-45" title="Enlarge slide 45"><img id="preview-45" width="1440" height="810" loading="lazy" alt="The top row now holds 0." src="/ist/arrays/slides/lesson-10/45.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Zero wins the first position. Leave one where it is. On the right, the new front is two.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-46">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="46" aria-haspopup="dialog" aria-label="Enlarge slide 46" aria-describedby="preview-46" title="Enlarge slide 46"><img id="preview-46" width="1440" height="810" loading="lazy" alt="The top row now holds 0, 1." src="/ist/arrays/slides/lesson-10/46.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>One beats two. Which list just exposed a new front? The left. Three is showing now.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-47">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="47" aria-haspopup="dialog" aria-label="Enlarge slide 47" aria-describedby="preview-47" title="Enlarge slide 47"><img id="preview-47" width="1440" height="810" loading="lazy" alt="The top row now holds 0, 1, 2." src="/ist/arrays/slides/lesson-10/47.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now two wins against three. Notice that a different list moved this time.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-48">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="48" aria-haspopup="dialog" aria-label="Enlarge slide 48" aria-describedby="preview-48" title="Enlarge slide 48"><img id="preview-48" width="1440" height="810" loading="lazy" alt="The top row now holds 0, 1, 2, 3." src="/ist/arrays/slides/lesson-10/48.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Three wins against five. Now the left side offers four. Which side do you think we’ll take from next?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-49">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="49" aria-haspopup="dialog" aria-label="Enlarge slide 49" aria-describedby="preview-49" title="Enlarge slide 49"><img id="preview-49" width="1440" height="810" loading="lazy" alt="The top row now holds 0, 1, 2, 3, 4." src="/ist/arrays/slides/lesson-10/49.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Four also wins against five. We’re allowed to take two in a row from the same side.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-50">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="50" aria-haspopup="dialog" aria-label="Enlarge slide 50" aria-describedby="preview-50" title="Enlarge slide 50"><img id="preview-50" width="1440" height="810" loading="lazy" alt="The top row now holds 0, 1, 2, 3, 4, 5." src="/ist/arrays/slides/lesson-10/50.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Five beats six. Only two cards are waiting, six on the left and seven on the right.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-51">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="51" aria-haspopup="dialog" aria-label="Enlarge slide 51" aria-describedby="preview-51" title="Enlarge slide 51"><img id="preview-51" width="1440" height="810" loading="lazy" alt="The top row now holds 0, 1, 2, 3, 4, 5, 6." src="/ist/arrays/slides/lesson-10/51.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Six beats seven. Do we need another comparison to decide the last position?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-52">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="52" aria-haspopup="dialog" aria-label="Enlarge slide 52" aria-describedby="preview-52" title="Enlarge slide 52"><img id="preview-52" width="1440" height="810" loading="lazy" alt="The top row now holds 0, 1, 2, 3, 4, 5, 6, 7." src="/ist/arrays/slides/lesson-10/52.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Copy seven into the final slot. That last move took no comparison. Nothing remains in either input group.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-53">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="53" aria-haspopup="dialog" aria-label="Enlarge slide 53" aria-describedby="preview-53" title="Enlarge slide 53"><img id="preview-53" width="1440" height="810" loading="lazy" alt="0 1 2 3 4 5 6 7" src="/ist/arrays/slides/lesson-10/53.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Zero, one, two, three, four, five, six, seven. All eight values are here and each neighbor is in order. We did a lot of little merges. How much work was that altogether?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-54">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="54" aria-haspopup="dialog" aria-label="Enlarge slide 54" aria-describedby="preview-54" title="Enlarge slide 54"><img id="preview-54" width="1440" height="810" loading="lazy" alt="The sorting tree splits eight values into two groups of four, four pairs and eight single values." src="/ist/arrays/slides/lesson-10/54.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s the original row again with all the splits visible at once. Count the numbers across the row of pairs. Four groups of two make eight. Count the row of halves. Two groups of four also make eight.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-55">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="55" aria-haspopup="dialog" aria-label="Enlarge slide 55" aria-describedby="preview-55" title="Enlarge slide 55"><img id="preview-55" width="1440" height="810" loading="lazy" alt="Three levels of smaller groups are highlighted below the original row of eight values." src="/ist/arrays/slides/lesson-10/55.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Follow one path through the highlighted groups.</em></p>
+<p>Eight splits to four, four to two, two to one. When we work back up, we write the pairs, then the halves, then the final row. Each of those three rounds handles all eight numbers.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-56">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="56" aria-haspopup="dialog" aria-label="Enlarge slide 56" aria-describedby="preview-56" title="Enlarge slide 56"><img id="preview-56" width="1440" height="810" loading="lazy" alt="Log base 2 of n." src="/ist/arrays/slides/lesson-10/56.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We can put a name on that count of rounds. Read this as “log base two of n.” When the size is a power of two, it tells me how many times I can halve the size before I reach one.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-57">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="57" aria-haspopup="dialog" aria-label="Enlarge slide 57" aria-describedby="preview-57" title="Enlarge slide 57"><img id="preview-57" width="1440" height="810" loading="lazy" alt="Log base 2 of 8." src="/ist/arrays/slides/lesson-10/57.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We started with eight numbers. So we want log base two of eight. Let’s check it in the other direction. Starting with one, how many times do I have to double to get to eight?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-58">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="58" aria-haspopup="dialog" aria-label="Enlarge slide 58" aria-describedby="preview-58" title="Enlarge slide 58"><img id="preview-58" width="1440" height="810" loading="lazy" alt="Log base 2 of 2 cubed." src="/ist/arrays/slides/lesson-10/58.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the exponent.</em></p>
+<p>Eight is two cubed. Start at one. Double to two, double to four, double to eight. How many doublings did that take?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-59">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="59" aria-haspopup="dialog" aria-label="Enlarge slide 59" aria-describedby="preview-59" title="Enlarge slide 59"><img id="preview-59" width="1440" height="810" loading="lazy" alt="3" src="/ist/arrays/slides/lesson-10/59.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Three. If we started with sixteen instead, we’d need just one more doubling. That means one more level of merging.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-60">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="60" aria-haspopup="dialog" aria-label="Enlarge slide 60" aria-describedby="preview-60" title="Enlarge slide 60"><img id="preview-60" width="1440" height="810" loading="lazy" alt="Three levels of smaller groups are highlighted below the original row of eight values." src="/ist/arrays/slides/lesson-10/60.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Look across the highlighted levels. Each of the eight values takes part in three rounds of merging. Eight times three gives us twenty-four placements. That’s different from counting comparisons. Remember how the very last card went into place without one?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-61">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="61" aria-haspopup="dialog" aria-label="Enlarge slide 61" aria-describedby="preview-61" title="Enlarge slide 61"><img id="preview-61" width="1440" height="810" loading="lazy" alt="n times log base 2 of n." src="/ist/arrays/slides/lesson-10/61.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now replace eight with <code>n</code>. Multiply the work per level by the number of levels. That gives us <code>n</code> times log base two of <code>n</code>.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-62">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="62" aria-haspopup="dialog" aria-label="Enlarge slide 62" aria-describedby="preview-62" title="Enlarge slide 62"><img id="preview-62" width="1440" height="810" loading="lazy" alt="n log n" src="/ist/arrays/slides/lesson-10/62.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>In big O we usually leave the little two off. Switching from one fixed logarithm base to another changes the result by a constant factor. We’re interested in how quickly that work grows.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-63">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="63" aria-haspopup="dialog" aria-label="Enlarge slide 63" aria-describedby="preview-63" title="Enlarge slide 63"><img id="preview-63" width="1440" height="810" loading="lazy" alt="Merge sort appears beside O(n log n)." src="/ist/arrays/slides/lesson-10/63.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Find merge sort beside <code>O(n log n)</code>. For large lists that grows more slowly than the quadratic sorts. Does this chart tell us exactly how many seconds a small test will take? No. We’ll need to run some trials for that.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-64">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="64" aria-haspopup="dialog" aria-label="Enlarge slide 64" aria-describedby="preview-64" title="Enlarge slide 64"><img id="preview-64" width="1440" height="810" loading="lazy" alt="Sorting 100 cards takes 2 seconds in order and 6 seconds shuffled. Sorting 200 shuffled cards takes 10 seconds." src="/ist/arrays/slides/lesson-10/64.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here are three trials. A hundred sorted cards took two seconds. A hundred shuffled cards took six. Two hundred shuffled cards took ten. What if I compare two seconds with ten? I changed both size and order. Which change caused the extra time? I can’t tell from those two runs alone.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-65">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="65" aria-haspopup="dialog" aria-label="Enlarge slide 65" aria-describedby="preview-65" title="Enlarge slide 65"><img id="preview-65" width="1440" height="810" loading="lazy" alt="Live model Choose two measurements Circle two times that show the effect of order. Box two that show the effect of doubling size. What time would four times the work predict for 200 shuffled cards?" src="/ist/arrays/slides/lesson-10/65.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Circle the two 100-card trials.</em></p>
+<p>To study order, keep the size fixed. Sorting the shuffled hundred cards took six seconds. Sorting the hundred cards already in order took just two.</p>
+<p><em>Box the two shuffled trials.</em></p>
+<p>To study size, keep the order type fixed. Doubling from a hundred to two hundred took us from six seconds to ten.</p>
+<p>If doubling had made the work exactly four times larger, what would we predict? Four times six, or twenty-four seconds. Ten is well below that. One trial can vary. Let’s see whether the pattern holds up when we look at more measurements.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-66">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="66" aria-haspopup="dialog" aria-label="Enlarge slide 66" aria-describedby="preview-66" title="Enlarge slide 66"><img id="preview-66" width="1440" height="810" loading="lazy" alt="End of Lesson 10 Sort Trace the merges in answers.txt. Match all three sorts using at least two measurements each, explain the patterns and submit." src="/ist/arrays/slides/lesson-10/66.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Open <code>answers.txt</code> in Unit 2 · Lesson 10. Use the row printed there. Show the pairs, halves and final merge, the number of values written at each level and the first comparison of the last merge.</p>
+<p>Then find the Sort table in Problem Set 2. Use each algorithm once. For each match give at least two measurements and explain how the steps of that sort could account for that pattern. Across your answers, compare both order and size. Submit your own reasoning in <code>answers.txt</code>.</p>
+</div>
+</section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
+</body>
+</html>

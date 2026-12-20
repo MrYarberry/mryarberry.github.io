@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Lesson 0 · Follow a pointer · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/memory/lesson-0/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 0 · Follow a pointer · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/memory/lesson-0/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/memory/lesson-0/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/memory/lesson-0/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171a1e">
+<style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.ab8b7ce7.css">
+<script src="/assets/js/runtime~main.455be9d4.js" defer="defer"></script>
+<script src="/assets/js/main.5052a2b0.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","dark"),document.documentElement.setAttribute("data-theme-choice","dark"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="course-menu"><div class="rail-top"><a class="course-logo" aria-label="IST course home" href="/ist/">IST</a><button class="menu-control" type="button" aria-expanded="false" aria-controls="course-links"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg> Menu</button></div><div class="menu-body" id="course-links" data-open="false"><div class="course-name">Introduction to<br>Software Technology</div><a class="teacher-name" href="/">Mr. Yarberry</a><nav aria-label="Course"><ul><li><a href="/ist/">Welcome</a></li><li><a href="/ist/syllabus/">Syllabus</a></li><li><a href="/ist/pacing/">Pacing guide</a></li></ul><ul class="course-tools"><li><a href="https://scratch.mit.edu/">Scratch <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li><li><a href="https://www.csroom.org/classes">CS Room <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li></ul><details class="unit-tree"><summary>Unit 0 · Scratch<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/scratch/notes/">Scratch notes</a></li><li><a href="/ist/scratch/lesson-0/">Lesson 0 · Decode a letter</a></li><li><a href="/ist/scratch/lesson-1/">Lesson 1 · Find the number</a></li><li><a href="/ist/scratch/lesson-2/">Lesson 2 · Test your greeting</a></li><li><a href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a></li><li><a href="/ist/scratch/lesson-4/">Lesson 4 · Catch counter</a></li><li><a href="/ist/scratch/lesson-5/">Lesson 5 · Plan your project</a></li><li><a href="/ist/scratch/lesson-6/">Lesson 6 · Build your project</a></li><li><a href="/ist/scratch/lesson-7/">Lesson 7 · Partner test</a></li><li><a href="/ist/scratch/lesson-8/">Lesson 8 · Revise and submit</a></li><li><a href="/ist/scratch/problem-set-0/">Problem Set 0 · Scratch</a></li></ul></details><details class="unit-tree"><summary>Unit 1 · C Programming<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/c/notes/">C notes</a></li><li><a href="/ist/c/lesson-0/">Lesson 0 · Hello, World</a></li><li><a href="/ist/c/lesson-1/">Lesson 1 · Hello, It’s Me</a></li><li><a href="/ist/c/lesson-2/">Lesson 2 · Decisions</a></li><li><a href="/ist/c/lesson-3/">Lesson 3 · Loops</a></li><li><a href="/ist/c/lesson-4/">Lesson 4 · Rows of hashes</a></li><li><a href="/ist/c/lesson-5/">Lesson 5 · Mario</a></li><li><a href="/ist/c/lesson-6/">Lesson 6 · Cash or Credit</a></li><li><a href="/ist/c/lesson-7/">Lesson 7 · Testing and debugging</a></li><li><a href="/ist/c/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/c/problem-set-1/">Problem Set 1 · Guide</a></li><li><a href="/ist/c/programs/">Program directions</a></li><li><a href="/ist/c/practice/">Practice programs</a></li></ul></details><details class="unit-tree"><summary>Unit 2 · Arrays and Algorithms<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/arrays/notes/">Arrays notes</a></li><li><a href="/ist/arrays/notes/algorithms/">Algorithms notes</a></li><li><a href="/ist/arrays/lesson-0/">Lesson 0 · Find the extra row</a></li><li><a href="/ist/arrays/lesson-1/">Lesson 1 · Scores in an array</a></li><li><a href="/ist/arrays/lesson-2/">Lesson 2 · Letters inside a string</a></li><li><a href="/ist/arrays/lesson-3/">Lesson 3 · Scrabble</a></li><li><a href="/ist/arrays/lesson-4/">Lesson 4 · Readability</a></li><li><a href="/ist/arrays/lesson-5/">Lesson 5 · Check the key</a></li><li><a href="/ist/arrays/lesson-6/">Lesson 6 · Encipher a message</a></li><li><a href="/ist/arrays/lesson-7/">Lesson 7 · Find a number</a></li><li><a href="/ist/arrays/lesson-8/">Lesson 8 · Plurality</a></li><li><a href="/ist/arrays/lesson-9/">Lesson 9 · Selection and bubble sort</a></li><li><a href="/ist/arrays/lesson-10/">Lesson 10 · Sort</a></li><li><a href="/ist/arrays/lesson-11/">Lesson 11 · Rank the candidates</a></li><li><a href="/ist/arrays/lesson-12/">Lesson 12 · Count ranked ballots</a></li><li><a href="/ist/arrays/lesson-13/">Lesson 13 · Finish the election</a></li><li><a href="/ist/arrays/lesson-14/">Lesson 14 · Finish and submit</a></li><li><a href="/ist/arrays/problem-set-2/">Problem Set 2 · Guide</a></li></ul></details><details class="unit-tree" open=""><summary>Unit 3 · Memory and Data Structures<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/memory/notes/">Memory notes</a></li><li><a href="/ist/memory/notes/data/">Data Structures notes</a></li><li><a aria-current="page" href="/ist/memory/lesson-0/">Lesson 0 · Follow a pointer</a></li><li><a href="/ist/memory/lesson-1/">Lesson 1 · Copy a string</a></li><li><a href="/ist/memory/lesson-2/">Lesson 2 · Volume</a></li><li><a href="/ist/memory/lesson-5/">Lesson 5 · Search a linked list</a></li><li><a href="/ist/memory/lesson-7/">Lesson 7 · Build a dictionary</a></li><li><a href="/ist/memory/lesson-8/">Lesson 8 · Problem Set 3</a></li><li><a href="/ist/memory/problem-set-3/">Problem Set 3 · Guide</a></li></ul><span class="lab-title">Additional Practice</span><ul><li><a href="/ist/memory/lesson-3/">Lesson 3 · Filter</a></li><li><a href="/ist/memory/lesson-4/">Lesson 4 · Recover</a></li><li><a href="/ist/memory/lesson-6/">Lesson 6 · Inheritance</a></li></ul></details><details class="unit-tree"><summary>Unit 4 · Python<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/python/notes/">Python notes</a></li><li><a href="/ist/python/lesson-0/">Lesson 0 · Hello in Python</a></li><li><a href="/ist/python/lesson-1/">Lesson 1 · Compare two scores</a></li><li><a href="/ist/python/lesson-2/">Lesson 2 · Mario</a></li><li><a href="/ist/python/lesson-3/">Lesson 3 · Cash or Credit</a></li><li><a href="/ist/python/lesson-4/">Lesson 4 · Count the words</a></li><li><a href="/ist/python/lesson-5/">Lesson 5 · Readability</a></li><li><a href="/ist/python/lesson-6/">Lesson 6 · Read two files</a></li><li><a href="/ist/python/lesson-7/">Lesson 7 · Find the longest run</a></li><li><a href="/ist/python/lesson-8/">Lesson 8 · Match a player</a></li><li><a href="/ist/python/lesson-9/">Lesson 9 · Problem Set 4</a></li><li><a href="/ist/python/problem-set-4/">Problem Set 4 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 5 · Databases and SQL<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/sql/notes/">SQL notes</a></li><li><a href="/ist/sql/notes/ai/">Artificial intelligence</a></li><li><a href="/ist/sql/lesson-0/">Lesson 0 · Counting survey responses</a></li><li><a href="/ist/sql/lesson-1/">Lesson 1 · Asking questions with SQL</a></li><li><a href="/ist/sql/lesson-2/">Lesson 2 · Fixing survey records</a></li><li><a href="/ist/sql/lesson-3/">Lesson 3 · Connecting tables</a></li><li><a href="/ist/sql/lesson-4/">Lesson 4 · SQL in Python</a></li><li><a href="/ist/sql/lesson-5/">Lesson 5 · Songs</a></li><li><a href="/ist/sql/lesson-6/">Lesson 6 · Movies and ratings</a></li><li><a href="/ist/sql/lesson-7/">Lesson 7 · Cast and crew</a></li><li><a href="/ist/sql/lesson-8/">Lesson 8 · Fiftyville</a></li><li><a href="/ist/sql/lesson-9/">Lesson 9 · Problem Set 5</a></li><li><a href="/ist/sql/problem-set-5/">Problem Set 5 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 6 · Web Development<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/web/notes/">HTML, CSS and JavaScript notes</a></li><li><a href="/ist/web/lesson-0/">Lesson 0 · A missing page</a></li><li><a href="/ist/web/lesson-1/">Lesson 1 · An activity guide</a></li><li><a href="/ist/web/lesson-2/">Lesson 2 · A registration form</a></li><li><a href="/ist/web/lesson-3/">Lesson 3 · Styles that work together</a></li><li><a href="/ist/web/lesson-4/">Lesson 4 · A greeting that changes</a></li><li><a href="/ist/web/lesson-5/">Lesson 5 · Trivia · Multiple choice</a></li><li><a href="/ist/web/lesson-6/">Lesson 6 · Trivia · Free response</a></li><li><a href="/ist/web/lesson-7/">Lesson 7 · Homepage · Four connected pages</a></li><li><a href="/ist/web/lesson-8/">Lesson 8 · Homepage · Styles and interaction</a></li><li><a href="/ist/web/lesson-9/">Lesson 9 · Problem Set 6</a></li><li><a href="/ist/web/problem-set-6/">Problem Set 6 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 7 · Web Apps with Flask<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/flask/notes/">Flask notes</a></li><li><a href="/ist/flask/lesson-0/">Lesson 0 · Personal greetings</a></li><li><a href="/ist/flask/lesson-1/">Lesson 1 · Sports registration</a></li><li><a href="/ist/flask/lesson-2/">Lesson 2 · Save the roster</a></li><li><a href="/ist/flask/lesson-3/">Lesson 3 · Stock quotes and the birthday list</a></li><li><a href="/ist/flask/lesson-4/">Lesson 4 · Problem Set 7</a></li><li><a href="/ist/flask/problem-set-7/">Problem Set 7 · Guide</a></li><li><a href="/ist/flask/run/">Run a Flask app</a></li></ul></details><details class="unit-tree"><summary>Unit 8 · Final Project<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/project/notes/">Course reflection</a></li><li><a href="/ist/project/lesson-0/">Lesson 0 · Pick a problem</a></li><li><a href="/ist/project/lesson-1/">Lesson 1 · Plan one complete run</a></li><li><a href="/ist/project/lesson-2/">Lesson 2 · Build the first working version</a></li><li><a href="/ist/project/lesson-3/">Lesson 3 · Handle a tricky case</a></li><li><a href="/ist/project/lesson-4/">Lesson 4 · Connect the second feature</a></li><li><a href="/ist/project/lesson-5/">Lesson 5 · Make the code easier to change</a></li><li><a href="/ist/project/lesson-6/">Lesson 6 · Test a fresh start</a></li><li><a href="/ist/project/lesson-7/">Lesson 7 · Write a demo someone can follow</a></li><li><a href="/ist/project/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/project/final-project/">Final Project · Guide</a></li><li><a href="/ist/project/guide/">Setup and testing guide</a></li></ul></details></nav></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="reader transcript"><nav class="crumbs" aria-label="Breadcrumb"><a href="/ist/">Welcome</a><span aria-hidden="true"> / </span><a href="/ist/#unit-3--memory-and-data-structures">Unit 3 · Memory and Data Structures</a></nav><article class="markdown"><header><h1>Lesson 0 · Follow a pointer · Transcript</h1></header>
+<p><a class="" href="/ist/memory/lesson-0/">← Back to the lesson</a></p>
+<p>Select a slide to enlarge it.</p>
+<section class="lecture-cue" id="slide-1">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Lesson 0 · CODEX Follow a pointer Warm-up Under Unit 3 Warm-ups, write Lesson 0. Copy the question and answer it. Two people have the same locker number written on separate slips. One leaves a book in the locker. What will the other person see when they open it? Study notes Write today’s title and these notes in your CODEX. Hexadecimal uses 16 digits, 0 through F. In C, &amp;n gives the address of n. A pointer stores an address. If p points to an integer, *p lets you read or change that integer." src="/ist/memory/slides/lesson-0/1.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Imagine we’ve each written locker 14 on a slip of paper. I go to the locker, put a book inside and shut the door. Now you open the locker on your slip. What do you see?</p>
+<p>Write your prediction in your CODEX under Unit 3 Warm-ups, Lesson 0. Copy today’s study notes. Keep those two slips in mind. We’ll come back to them when we make a program change a number.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-2">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="The two digits 0 and 1." src="/ist/memory/slides/lesson-0/2.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>How would you label that locker using only these digits? We’ve got a zero and a one, so one bit gives us just two choices. Fourteen would take several places. Could we write it with just one symbol?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-3">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="The ten digits 0 through 9." src="/ist/memory/slides/lesson-0/3.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>In decimal I can get all the way to nine with a single digit. What happens at ten? I run out and start a second place. Suppose we wanted to keep going in the first place. Where could we get a few more symbols?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-4">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="Digits 0 through 9 followed by lowercase a through f." src="/ist/memory/slides/lesson-0/4.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point just past the 9.</em></p>
+<p>There’s a lowercase a. Let’s use it for ten. Then b would have to mean eleven. Keep going. What number would f stand for?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-5">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="Digits 0 through 9 followed by uppercase A through F." src="/ist/memory/slides/lesson-0/5.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The letters work in uppercase too. A is ten, B eleven, C twelve, D thirteen, E fourteen and F fifteen. There’s our locker. We could label it E.</p>
+<p>Count all the choices, including zero. Ten familiar digits plus six letters give us sixteen.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-6">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="hexadecimal" src="/ist/memory/slides/lesson-0/6.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We call this number system hexadecimal, or hex. Why would somebody writing a program want a number system with exactly sixteen choices? Think of four switches. Two choices for each switch give us two times two times two times two. Sixteen. One hex digit can stand for a whole group of four bits.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-7">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="base-16" src="/ist/memory/slides/lesson-0/7.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>You’ll also see base-16. In decimal, ten ones trade for one ten. In hex, how many ones do you have to gather up before you can make the same kind of trade? Sixteen. That changes the labels we put above our digits.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-8">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="8" aria-haspopup="dialog" aria-label="Enlarge slide 8" aria-describedby="preview-8" title="Enlarge slide 8"><img id="preview-8" width="1440" height="810" loading="lazy" alt="Two placeholders under the place values 16 and 1." src="/ist/memory/slides/lesson-0/8.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to 1, then 16.</em></p>
+<p>Each of these two marks stands for a digit we’ll fill in. The right digit counts ones. The left counts groups of sixteen. Let’s count up and see exactly when we need that second place.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-9">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="Place values 16 and 1 sit above 00." src="/ist/memory/slides/lesson-0/9.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Zero groups and zero ones gives us zero.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-10">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="10" aria-haspopup="dialog" aria-label="Enlarge slide 10" aria-describedby="preview-10" title="Enlarge slide 10"><img id="preview-10" width="1440" height="810" loading="lazy" alt="Place values 16 and 1 sit above 09." src="/ist/memory/slides/lesson-0/10.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Zero groups and nine ones. Nothing unfamiliar yet.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-11">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="Place values 16 and 1 sit above 0A." src="/ist/memory/slides/lesson-0/11.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>After nine comes A. That’s ten ones. We’ve reached ten and the left digit is still zero. We can keep going through B, C, D and E.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-12">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="12" aria-haspopup="dialog" aria-label="Enlarge slide 12" aria-describedby="preview-12" title="Enlarge slide 12"><img id="preview-12" width="1440" height="810" loading="lazy" alt="Place values 16 and 1 sit above 0F." src="/ist/memory/slides/lesson-0/12.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>F fills the ones place with fifteen. There’s no larger single digit available.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-13">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="13" aria-haspopup="dialog" aria-label="Enlarge slide 13" aria-describedby="preview-13" title="Enlarge slide 13"><img id="preview-13" width="1440" height="810" loading="lazy" alt="What comes after 0F in base 16?" src="/ist/memory/slides/lesson-0/13.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>What comes after zero-F? Add one more to our fifteen ones. Imagine trading in those sixteen ones as a group. How many groups do we have now? How many ones are left over?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-14">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="14" aria-haspopup="dialog" aria-label="Enlarge slide 14" aria-describedby="preview-14" title="Enlarge slide 14"><img id="preview-14" width="1440" height="810" loading="lazy" alt="Place values 16 and 1 sit above 10." src="/ist/memory/slides/lesson-0/14.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>One group of sixteen and zero left over. That looks exactly like ten. Read it as “hex one-zero.” It’s worth sixteen in decimal because that one sits under the sixteen.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-15">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="15" aria-haspopup="dialog" aria-label="Enlarge slide 15" aria-describedby="preview-15" title="Enlarge slide 15"><img id="preview-15" width="1440" height="810" loading="lazy" alt="Place values 16 and 1 sit above …." src="/ist/memory/slides/lesson-0/15.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Add one and we have hex 11. One sixteen plus one, or seventeen. Keep going to 1F. One sixteen plus fifteen gives us thirty-one. What comes next? Hex 20. That’s two full groups, or thirty-two.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-16">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="16" aria-haspopup="dialog" aria-label="Enlarge slide 16" aria-describedby="preview-16" title="Enlarge slide 16"><img id="preview-16" width="1440" height="810" loading="lazy" alt="Place values 16 and 1 sit above FF." src="/ist/memory/slides/lesson-0/16.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now both places hold F. Is that thirty, since we see fifteen twice? Try that reasoning on decimal 99. We’d get eighteen. We forgot to look at the places.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-17">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="17" aria-haspopup="dialog" aria-label="Enlarge slide 17" aria-describedby="preview-17" title="Enlarge slide 17"><img id="preview-17" width="1440" height="810" loading="lazy" alt="Hexadecimal FF. Add 16 times F and 1 times F." src="/ist/memory/slides/lesson-0/17.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Look beneath FF. The left F counts groups of sixteen and the right F counts ones. Multiply each digit by its place value before adding the results.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-18">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="18" aria-haspopup="dialog" aria-label="Enlarge slide 18" aria-describedby="preview-18" title="Enlarge slide 18"><img id="preview-18" width="1440" height="810" loading="lazy" alt="Replace both Fs with 15. Add 16 times 15 and 1 times 15." src="/ist/memory/slides/lesson-0/18.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the first 15, then the second.</em></p>
+<p>The digits have the same value, fifteen. Only one of them gets multiplied by sixteen. Which one? The one on the left.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-19">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="19" aria-haspopup="dialog" aria-label="Enlarge slide 19" aria-describedby="preview-19" title="Enlarge slide 19"><img id="preview-19" width="1440" height="810" loading="lazy" alt="FF gives 240 plus 15." src="/ist/memory/slides/lesson-0/19.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Two hundred forty from the left and fifteen from the right. Add those pieces.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-20">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="20" aria-haspopup="dialog" aria-label="Enlarge slide 20" aria-describedby="preview-20" title="Enlarge slide 20"><img id="preview-20" width="1440" height="810" loading="lazy" alt="FF equals 255 in decimal." src="/ist/memory/slides/lesson-0/20.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>That makes 255. Does that number look familiar? It’s the largest value we used for a single color channel. A byte has eight bits. Split those into two groups of four and we can write the entire byte with two hex digits, from 00 to FF.</p>
+<p>Now let’s give each byte a place to live.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-21">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="21" aria-haspopup="dialog" aria-label="Enlarge slide 21" aria-describedby="preview-21" title="Enlarge slide 21"><img id="preview-21" width="1440" height="810" loading="lazy" alt="An empty memory grid with eight cells in each row." src="/ist/memory/slides/lesson-0/21.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace neighboring cells in the grid.</em></p>
+<p>Imagine each square as one byte of memory. How could we tell somebody which square to look in?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-22">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="22" aria-haspopup="dialog" aria-label="Enlarge slide 22" aria-describedby="preview-22" title="Enlarge slide 22"><img id="preview-22" width="1440" height="810" loading="lazy" alt="Cells in the first two rows are labeled 0 through 15." src="/ist/memory/slides/lesson-0/22.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>These numbers give each byte a different address. Read across the first row from zero to seven. The next byte is at the left of the second row, at address eight. Where is address fifteen?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-23">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="23" aria-haspopup="dialog" aria-label="Enlarge slide 23" aria-describedby="preview-23" title="Enlarge slide 23"><img id="preview-23" width="1440" height="810" loading="lazy" alt="The first two rows use hexadecimal labels 0 through F." src="/ist/memory/slides/lesson-0/23.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Keep your finger on the last square of the second row. The byte is in the same place, but its address is now written in hexadecimal. Which symbol replaced the decimal label fifteen?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-24">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="The next two rows continue with hexadecimal 10 through 1F." src="/ist/memory/slides/lesson-0/24.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Fifteen is F.</p>
+<p><em>Move one square forward to the start of the next row.</em></p>
+<p>There’s hex 10, our sixteen. One more step gets us to hex 11. What would stop somebody reading that label from thinking it meant eleven in decimal?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-25">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="Each address now starts with 0x, from 0x0 to 0x1F." src="/ist/memory/slides/lesson-0/25.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>See the zero and the x? That prefix tells a C reader the number is hexadecimal. Now we can tell <code>0x10</code> from <code>10</code>. The first is sixteen, the second is ten. The prefix changes how we read the address. It doesn’t move any bytes.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-26">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="int n = 50;" src="/ist/memory/slides/lesson-0/26.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s a line we’ve used before. <code>int n = 50;</code> asks C to store the integer fifty. Where did it put it?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-27">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="27" aria-haspopup="dialog" aria-label="Enlarge slide 27" aria-describedby="preview-27" title="Enlarge slide 27"><img id="preview-27" width="1440" height="810" loading="lazy" alt="An empty memory grid with eight cells in each row." src="/ist/memory/slides/lesson-0/27.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to one square in the memory grid.</em></p>
+<p>So far we’ve given each byte an address. On the computer we’re using, an integer takes four bytes. Let’s set aside four neighboring squares.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-28">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="28" aria-haspopup="dialog" aria-label="Enlarge slide 28" aria-describedby="preview-28" title="Enlarge slide 28"><img id="preview-28" width="1440" height="810" loading="lazy" alt="The integer n occupies four adjacent cells and holds 50." src="/ist/memory/slides/lesson-0/28.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>There’s our fifty, drawn once across all four squares. Its name in the code is <code>n</code>. If I wanted to tell you where to find the whole integer, which of those four addresses could I give you?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-29">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="29" aria-haspopup="dialog" aria-label="Enlarge slide 29" aria-describedby="preview-29" title="Enlarge slide 29"><img id="preview-29" width="1440" height="810" loading="lazy" alt="The integer 50 is labeled with its starting address 0x123." src="/ist/memory/slides/lesson-0/29.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We use the address of the first byte. Let’s pretend it’s <code>0x123</code>. That’s a location. The value stored starting there is still fifty. Your running program will supply its own address. How can we ask for it without guessing?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-30">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="30" aria-haspopup="dialog" aria-label="Enlarge slide 30" aria-describedby="preview-30" title="Enlarge slide 30"><img id="preview-30" width="1440" height="810" loading="lazy" alt="An ampersand and an asterisk." src="/ist/memory/slides/lesson-0/30.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to <code>&amp;</code>.</em></p>
+<p>The ampersand asks for an address. I’d write <code>&amp;n</code> and say “the address of n.”</p>
+<p><em>Point to <code>*</code>.</em></p>
+<p>The star can take us the other way. Give me an address and I can go there to read what’s stored. How do we keep the address handy?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-31">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="31" aria-haspopup="dialog" aria-label="Enlarge slide 31" aria-describedby="preview-31" title="Enlarge slide 31"><img id="preview-31" width="1440" height="810" loading="lazy" alt="pointers" src="/ist/memory/slides/lesson-0/31.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>That’s what pointers are for. A pointer can hold an address. Think back to the locker. The number on the slip tells you where to go. When you get there, you can take out the book or put something else inside. Did either action change the number on the slip?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-32">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="32" aria-haspopup="dialog" aria-label="Enlarge slide 32" aria-describedby="preview-32" title="Enlarge slide 32"><img id="preview-32" width="1440" height="810" loading="lazy" alt="int n = 50; int *p = &amp;n;" src="/ist/memory/slides/lesson-0/32.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The first line gives us our integer, fifty. Read the second line from the equals sign to the right. <code>&amp;n</code> asks where that fifty lives. The part on the left gives us a place to keep the answer, a pointer named <code>p</code>.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-33">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="33" aria-haspopup="dialog" aria-label="Enlarge slide 33" aria-describedby="preview-33" title="Enlarge slide 33"><img id="preview-33" width="1440" height="810" loading="lazy" alt="Below int n = 50, the declaration int *p = &amp;n; is highlighted." src="/ist/memory/slides/lesson-0/33.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The star does two jobs. Here, in <code>int *p</code>, it declares a pointer to an integer. Later, in an expression like <code>*p</code>, it means follow the pointer and use the integer you reach. We call that second action dereferencing. Let’s see the difference.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-34">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="34" aria-haspopup="dialog" aria-label="Enlarge slide 34" aria-describedby="preview-34" title="Enlarge slide 34"><img id="preview-34" width="1440" height="810" loading="lazy" alt="The integer n occupies four adjacent cells and holds 50." src="/ist/memory/slides/lesson-0/34.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to 50.</em></p>
+<p>What name gets me this number directly? <code>n</code>. If I put an ampersand in front of that name, would I still get fifty?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-35">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="35" aria-haspopup="dialog" aria-label="Enlarge slide 35" aria-describedby="preview-35" title="Enlarge slide 35"><img id="preview-35" width="1440" height="810" loading="lazy" alt="The integer 50 is labeled with its starting address 0x123." src="/ist/memory/slides/lesson-0/35.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>No. <code>&amp;n</code> gives me <code>0x123</code> in this drawing. Keep your finger on that little address. We’re about to copy it.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-36">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="36" aria-haspopup="dialog" aria-label="Enlarge slide 36" aria-describedby="preview-36" title="Enlarge slide 36"><img id="preview-36" width="1440" height="810" loading="lazy" alt="The larger block p holds 0x123, the address of the 50 below it." src="/ist/memory/slides/lesson-0/36.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Look at the new box across the top. That’s <code>p</code>. What went into it, fifty or <code>0x123</code>? We copied the address. There’s still only one fifty.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-37">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="37" aria-haspopup="dialog" aria-label="Enlarge slide 37" aria-describedby="preview-37" title="Enlarge slide 37"><img id="preview-37" width="1440" height="810" loading="lazy" alt="Only p and the integer at 0x123 remain in the diagram." src="/ist/memory/slides/lesson-0/37.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the number in <code>p</code>, then to the matching label under 50.</em></p>
+<p>Starting with just the address in the top box, we can find the box below. Could I draw that trip without making you read those numbers every time?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-38">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="38" aria-haspopup="dialog" aria-label="Enlarge slide 38" aria-describedby="preview-38" title="Enlarge slide 38"><img id="preview-38" width="1440" height="810" loading="lazy" alt="An arrow from p replaces the address and points to 50 at 0x123." src="/ist/memory/slides/lesson-0/38.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>There’s the arrow. Follow it from <code>p</code> down to fifty. That trip is what I mean when I say <code>*p</code>. What would happen if I printed <code>p</code> by itself and then printed <code>*p</code>?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-39">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="39" aria-haspopup="dialog" aria-label="Enlarge slide 39" aria-describedby="preview-39" title="Enlarge slide 39"><img id="preview-39" width="1440" height="810" loading="lazy" alt="Show an address and a value printf(&quot;%p\n&quot;, (void *) p); printf(&quot;%i\n&quot;, *p); %p displays an address %i displays an integer" src="/ist/memory/slides/lesson-0/39.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace the first call.</em></p>
+<p>With <code>%p</code> we print an address. The cast <code>(void *)</code> puts the pointer in the form this format expects. In our drawing we’d see <code>0x123</code>.</p>
+<p><em>Trace the second call.</em></p>
+<p>With <code>%i</code> we print an integer. The star follows the address first, so we see <code>50</code>. What else can I do once I’ve found that integer? Can I change it?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-40">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="40" aria-haspopup="dialog" aria-label="Enlarge slide 40" aria-describedby="preview-40" title="Enlarge slide 40"><img id="preview-40" width="1440" height="810" loading="lazy" alt="Follow the arrow int tickets = 8; int *p = &amp;tickets; *p += 4;" src="/ist/memory/slides/lesson-0/40.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>I have eight tickets. This time my pointer gets the address of <code>tickets</code>.</p>
+<p><em>Draw the two boxes and an arrow.</em></p>
+<p>Read <code>*p += 4</code> in order. Follow the arrow. Read the eight. Add four. Put the result back where you found the eight.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-41">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="41" aria-haspopup="dialog" aria-label="Enlarge slide 41" aria-describedby="preview-41" title="Enlarge slide 41"><img id="preview-41" width="1440" height="810" loading="lazy" alt="Which part changes when we add 4, the address in p or the number in tickets?" src="/ist/memory/slides/lesson-0/41.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Make a prediction. If I read the slip again, do I have to cross out the address and write twelve?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-42">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="42" aria-haspopup="dialog" aria-label="Enlarge slide 42" aria-describedby="preview-42" title="Enlarge slide 42"><img id="preview-42" width="1440" height="810" loading="lazy" alt="The pointer p holds 0x80 both times. The integer tickets there changes from 8 to 12. &amp;p is the address of p itself. &amp;tickets is the address stored in p. *p gives the value there." src="/ist/memory/slides/lesson-0/42.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace the before and after rows.</em></p>
+<p>The slip still says <code>0x80</code>. It’s the number in the tickets box that changed from eight to twelve. Just like putting that book in the locker, we changed what somebody else will find when they go there.</p>
+<p>The slip itself takes up space too. <code>&amp;p</code> asks where I keep the slip. <code>p</code> tells me where it sends me. <code>*p</code> tells me what’s waiting there. Let’s check those ideas in a real run.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-43">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="43" aria-haspopup="dialog" aria-label="Enlarge slide 43" aria-describedby="preview-43" title="Enlarge slide 43"><img id="preview-43" width="1440" height="810" loading="lazy" alt="Build and run in CS Room ls cc -std=c11 -Wall -Wextra trace.c -o trace ./trace" src="/ist/memory/slides/lesson-0/43.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Open Unit 3 · Lesson 0 in CS Room.</p>
+<p><em>Run <code>ls</code> in the terminal and find <code>trace.c</code>. Save the file. Run <code>cc -std=c11 -Wall -Wextra trace.c -o trace</code> and then <code>./trace</code>.</em></p>
+<p>Your addresses will probably look different from mine. Keep the output from this one run together. Find what <code>p</code> holds. Which address on the first line matches it? Look at <code>int *p = &amp;n;</code> to check why it matches the address of <code>n</code>.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-44">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="44" aria-haspopup="dialog" aria-label="Enlarge slide 44" aria-describedby="preview-44" title="Enlarge slide 44"><img id="preview-44" width="1440" height="810" loading="lazy" alt="Live model Draw a run of trace.c Build trace.c and run ./trace. Draw a box for each integer and label it with the printed address. Point from p to its target. Trace only the first write, then predict the next one." src="/ist/memory/slides/lesson-0/44.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Draw boxes for <code>n</code> and <code>m</code>. Label each with its address from this run. Draw the arrow from <code>p</code>.</em></p>
+<p>We started with fifty and twelve. Follow the arrow for <code>*p += 2</code>. The line labeled First shows fifty-two and twelve.</p>
+<p><em>Cover the Second line.</em></p>
+<p>Next we subtract three through that pointer. Has anyone changed the arrow yet?</p>
+<p><em>Uncover the output.</em></p>
+<p>I see forty-nine and twelve. It went back to the fifty-two. What did we expect it to visit instead?</p>
+<p>Open the source again. It still says fifty. We changed the running program’s memory. If I run it again, I start with fifty again.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-45">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="45" aria-haspopup="dialog" aria-label="Enlarge slide 45" aria-describedby="preview-45" title="Enlarge slide 45"><img id="preview-45" width="1440" height="810" loading="lazy" alt="End of Lesson 0 Follow a pointer Fix the second write in trace.c and explain both writes. Retest with new numbers, restore the originals and submit trace.c." src="/ist/memory/slides/lesson-0/45.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Your turn. Make the second write reach the other integer. Use the two arrows you’d draw, one before each write, to explain your choice in a comment. Try two different starting numbers. Restore the originals, save, rebuild and check your last run before you submit <code>trace.c</code> in CS Room.</p>
+</div>
+</section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
+</body>
+</html>

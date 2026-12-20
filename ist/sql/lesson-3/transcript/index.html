@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Lesson 3 · Connecting tables · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/sql/lesson-3/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 3 · Connecting tables · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/sql/lesson-3/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/sql/lesson-3/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/sql/lesson-3/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171a1e">
+<style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.ab8b7ce7.css">
+<script src="/assets/js/runtime~main.455be9d4.js" defer="defer"></script>
+<script src="/assets/js/main.5052a2b0.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","dark"),document.documentElement.setAttribute("data-theme-choice","dark"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="course-menu"><div class="rail-top"><a class="course-logo" aria-label="IST course home" href="/ist/">IST</a><button class="menu-control" type="button" aria-expanded="false" aria-controls="course-links"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg> Menu</button></div><div class="menu-body" id="course-links" data-open="false"><div class="course-name">Introduction to<br>Software Technology</div><a class="teacher-name" href="/">Mr. Yarberry</a><nav aria-label="Course"><ul><li><a href="/ist/">Welcome</a></li><li><a href="/ist/syllabus/">Syllabus</a></li><li><a href="/ist/pacing/">Pacing guide</a></li></ul><ul class="course-tools"><li><a href="https://scratch.mit.edu/">Scratch <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li><li><a href="https://www.csroom.org/classes">CS Room <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li></ul><details class="unit-tree"><summary>Unit 0 · Scratch<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/scratch/notes/">Scratch notes</a></li><li><a href="/ist/scratch/lesson-0/">Lesson 0 · Decode a letter</a></li><li><a href="/ist/scratch/lesson-1/">Lesson 1 · Find the number</a></li><li><a href="/ist/scratch/lesson-2/">Lesson 2 · Test your greeting</a></li><li><a href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a></li><li><a href="/ist/scratch/lesson-4/">Lesson 4 · Catch counter</a></li><li><a href="/ist/scratch/lesson-5/">Lesson 5 · Plan your project</a></li><li><a href="/ist/scratch/lesson-6/">Lesson 6 · Build your project</a></li><li><a href="/ist/scratch/lesson-7/">Lesson 7 · Partner test</a></li><li><a href="/ist/scratch/lesson-8/">Lesson 8 · Revise and submit</a></li><li><a href="/ist/scratch/problem-set-0/">Problem Set 0 · Scratch</a></li></ul></details><details class="unit-tree"><summary>Unit 1 · C Programming<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/c/notes/">C notes</a></li><li><a href="/ist/c/lesson-0/">Lesson 0 · Hello, World</a></li><li><a href="/ist/c/lesson-1/">Lesson 1 · Hello, It’s Me</a></li><li><a href="/ist/c/lesson-2/">Lesson 2 · Decisions</a></li><li><a href="/ist/c/lesson-3/">Lesson 3 · Loops</a></li><li><a href="/ist/c/lesson-4/">Lesson 4 · Rows of hashes</a></li><li><a href="/ist/c/lesson-5/">Lesson 5 · Mario</a></li><li><a href="/ist/c/lesson-6/">Lesson 6 · Cash or Credit</a></li><li><a href="/ist/c/lesson-7/">Lesson 7 · Testing and debugging</a></li><li><a href="/ist/c/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/c/problem-set-1/">Problem Set 1 · Guide</a></li><li><a href="/ist/c/programs/">Program directions</a></li><li><a href="/ist/c/practice/">Practice programs</a></li></ul></details><details class="unit-tree"><summary>Unit 2 · Arrays and Algorithms<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/arrays/notes/">Arrays notes</a></li><li><a href="/ist/arrays/notes/algorithms/">Algorithms notes</a></li><li><a href="/ist/arrays/lesson-0/">Lesson 0 · Find the extra row</a></li><li><a href="/ist/arrays/lesson-1/">Lesson 1 · Scores in an array</a></li><li><a href="/ist/arrays/lesson-2/">Lesson 2 · Letters inside a string</a></li><li><a href="/ist/arrays/lesson-3/">Lesson 3 · Scrabble</a></li><li><a href="/ist/arrays/lesson-4/">Lesson 4 · Readability</a></li><li><a href="/ist/arrays/lesson-5/">Lesson 5 · Check the key</a></li><li><a href="/ist/arrays/lesson-6/">Lesson 6 · Encipher a message</a></li><li><a href="/ist/arrays/lesson-7/">Lesson 7 · Find a number</a></li><li><a href="/ist/arrays/lesson-8/">Lesson 8 · Plurality</a></li><li><a href="/ist/arrays/lesson-9/">Lesson 9 · Selection and bubble sort</a></li><li><a href="/ist/arrays/lesson-10/">Lesson 10 · Sort</a></li><li><a href="/ist/arrays/lesson-11/">Lesson 11 · Rank the candidates</a></li><li><a href="/ist/arrays/lesson-12/">Lesson 12 · Count ranked ballots</a></li><li><a href="/ist/arrays/lesson-13/">Lesson 13 · Finish the election</a></li><li><a href="/ist/arrays/lesson-14/">Lesson 14 · Finish and submit</a></li><li><a href="/ist/arrays/problem-set-2/">Problem Set 2 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 3 · Memory and Data Structures<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/memory/notes/">Memory notes</a></li><li><a href="/ist/memory/notes/data/">Data Structures notes</a></li><li><a href="/ist/memory/lesson-0/">Lesson 0 · Follow a pointer</a></li><li><a href="/ist/memory/lesson-1/">Lesson 1 · Copy a string</a></li><li><a href="/ist/memory/lesson-2/">Lesson 2 · Volume</a></li><li><a href="/ist/memory/lesson-5/">Lesson 5 · Search a linked list</a></li><li><a href="/ist/memory/lesson-7/">Lesson 7 · Build a dictionary</a></li><li><a href="/ist/memory/lesson-8/">Lesson 8 · Problem Set 3</a></li><li><a href="/ist/memory/problem-set-3/">Problem Set 3 · Guide</a></li></ul><span class="lab-title">Additional Practice</span><ul><li><a href="/ist/memory/lesson-3/">Lesson 3 · Filter</a></li><li><a href="/ist/memory/lesson-4/">Lesson 4 · Recover</a></li><li><a href="/ist/memory/lesson-6/">Lesson 6 · Inheritance</a></li></ul></details><details class="unit-tree"><summary>Unit 4 · Python<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/python/notes/">Python notes</a></li><li><a href="/ist/python/lesson-0/">Lesson 0 · Hello in Python</a></li><li><a href="/ist/python/lesson-1/">Lesson 1 · Compare two scores</a></li><li><a href="/ist/python/lesson-2/">Lesson 2 · Mario</a></li><li><a href="/ist/python/lesson-3/">Lesson 3 · Cash or Credit</a></li><li><a href="/ist/python/lesson-4/">Lesson 4 · Count the words</a></li><li><a href="/ist/python/lesson-5/">Lesson 5 · Readability</a></li><li><a href="/ist/python/lesson-6/">Lesson 6 · Read two files</a></li><li><a href="/ist/python/lesson-7/">Lesson 7 · Find the longest run</a></li><li><a href="/ist/python/lesson-8/">Lesson 8 · Match a player</a></li><li><a href="/ist/python/lesson-9/">Lesson 9 · Problem Set 4</a></li><li><a href="/ist/python/problem-set-4/">Problem Set 4 · Guide</a></li></ul></details><details class="unit-tree" open=""><summary>Unit 5 · Databases and SQL<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/sql/notes/">SQL notes</a></li><li><a href="/ist/sql/notes/ai/">Artificial intelligence</a></li><li><a href="/ist/sql/lesson-0/">Lesson 0 · Counting survey responses</a></li><li><a href="/ist/sql/lesson-1/">Lesson 1 · Asking questions with SQL</a></li><li><a href="/ist/sql/lesson-2/">Lesson 2 · Fixing survey records</a></li><li><a aria-current="page" href="/ist/sql/lesson-3/">Lesson 3 · Connecting tables</a></li><li><a href="/ist/sql/lesson-4/">Lesson 4 · SQL in Python</a></li><li><a href="/ist/sql/lesson-5/">Lesson 5 · Songs</a></li><li><a href="/ist/sql/lesson-6/">Lesson 6 · Movies and ratings</a></li><li><a href="/ist/sql/lesson-7/">Lesson 7 · Cast and crew</a></li><li><a href="/ist/sql/lesson-8/">Lesson 8 · Fiftyville</a></li><li><a href="/ist/sql/lesson-9/">Lesson 9 · Problem Set 5</a></li><li><a href="/ist/sql/problem-set-5/">Problem Set 5 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 6 · Web Development<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/web/notes/">HTML, CSS and JavaScript notes</a></li><li><a href="/ist/web/lesson-0/">Lesson 0 · A missing page</a></li><li><a href="/ist/web/lesson-1/">Lesson 1 · An activity guide</a></li><li><a href="/ist/web/lesson-2/">Lesson 2 · A registration form</a></li><li><a href="/ist/web/lesson-3/">Lesson 3 · Styles that work together</a></li><li><a href="/ist/web/lesson-4/">Lesson 4 · A greeting that changes</a></li><li><a href="/ist/web/lesson-5/">Lesson 5 · Trivia · Multiple choice</a></li><li><a href="/ist/web/lesson-6/">Lesson 6 · Trivia · Free response</a></li><li><a href="/ist/web/lesson-7/">Lesson 7 · Homepage · Four connected pages</a></li><li><a href="/ist/web/lesson-8/">Lesson 8 · Homepage · Styles and interaction</a></li><li><a href="/ist/web/lesson-9/">Lesson 9 · Problem Set 6</a></li><li><a href="/ist/web/problem-set-6/">Problem Set 6 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 7 · Web Apps with Flask<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/flask/notes/">Flask notes</a></li><li><a href="/ist/flask/lesson-0/">Lesson 0 · Personal greetings</a></li><li><a href="/ist/flask/lesson-1/">Lesson 1 · Sports registration</a></li><li><a href="/ist/flask/lesson-2/">Lesson 2 · Save the roster</a></li><li><a href="/ist/flask/lesson-3/">Lesson 3 · Stock quotes and the birthday list</a></li><li><a href="/ist/flask/lesson-4/">Lesson 4 · Problem Set 7</a></li><li><a href="/ist/flask/problem-set-7/">Problem Set 7 · Guide</a></li><li><a href="/ist/flask/run/">Run a Flask app</a></li></ul></details><details class="unit-tree"><summary>Unit 8 · Final Project<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/project/notes/">Course reflection</a></li><li><a href="/ist/project/lesson-0/">Lesson 0 · Pick a problem</a></li><li><a href="/ist/project/lesson-1/">Lesson 1 · Plan one complete run</a></li><li><a href="/ist/project/lesson-2/">Lesson 2 · Build the first working version</a></li><li><a href="/ist/project/lesson-3/">Lesson 3 · Handle a tricky case</a></li><li><a href="/ist/project/lesson-4/">Lesson 4 · Connect the second feature</a></li><li><a href="/ist/project/lesson-5/">Lesson 5 · Make the code easier to change</a></li><li><a href="/ist/project/lesson-6/">Lesson 6 · Test a fresh start</a></li><li><a href="/ist/project/lesson-7/">Lesson 7 · Write a demo someone can follow</a></li><li><a href="/ist/project/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/project/final-project/">Final Project · Guide</a></li><li><a href="/ist/project/guide/">Setup and testing guide</a></li></ul></details></nav></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="reader transcript"><nav class="crumbs" aria-label="Breadcrumb"><a href="/ist/">Welcome</a><span aria-hidden="true"> / </span><a href="/ist/#unit-5--databases-and-sql">Unit 5 · Databases and SQL</a></nav><article class="markdown"><header><h1>Lesson 3 · Connecting tables · Transcript</h1></header>
+<p><a class="" href="/ist/sql/lesson-3/">← Back to the lesson</a></p>
+<p>Select a slide to enlarge it.</p>
+<section class="lecture-cue" id="slide-1">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Lesson 3 · CODEX Connecting tables Warm-up Under Unit 5 Warm-ups, write Lesson 3. Copy the question and answer it. Two TV shows have the same title. How could a database tell which one earned a rating? Study notes Write today’s lesson title and copy these notes in your CODEX. A primary key identifies one record. A foreign key points to a related record. JOIN combines matching rows. An index helps a database find rows." src="/ist/sql/slides/lesson-3/1.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Open your CODEX to Lesson 3. Two shows called The Office arrive in a catalog. A rating arrives too. What information would let you file it under the right show? Copy the notes and keep that question in mind while we follow the lines in a database diagram.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-2">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="Database diagram. The shows table connects to genres and ratings. The stars and writers tables connect people to shows using person_id and show_id." src="/ist/sql/slides/lesson-3/2.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Each box on this map is a table.</p>
+<p><em>Start in the middle at <code>shows</code>.</em></p>
+<p>One path goes to the show’s ratings, another to its genres, and another leads to the people who acted in it. Let’s hide everything except the part we need to answer your warm-up.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-3">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="The shows table has columns id, title, year and episodes." src="/ist/sql/slides/lesson-3/3.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Read the labels in this one box. We have an ID, title, year and number of episodes. If two shows have the same title, the year might help. What if they started the same year too? The catalog still gives each one a different ID.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-4">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="A link joins shows.id to ratings.show_id. The ratings table also holds rating and votes." src="/ist/sql/slides/lesson-3/4.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now there are two boxes. Follow the line from <code>id</code> in <code>shows</code> to <code>show_id</code> in <code>ratings</code>. The second table has a summary rating and a vote count. How many summary rows would you expect to find for one rated show?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-5">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="one-to-one" src="/ist/sql/slides/lesson-3/5.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>One. That’s a one-to-one relationship here. A thousand votes can contribute to a single summary. A show that hasn’t been rated yet might have no summary at all.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-6">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="PRIMARY KEY FOREIGN KEY" src="/ist/sql/slides/lesson-3/6.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>In <code>shows</code>, we use <code>id</code> as the primary key. It picks out one row in that table. In <code>ratings</code>, <code>show_id</code> is a foreign key. It points back to a show. We’ve given those columns different names. The values are what need to match.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-7">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="JOIN" src="/ist/sql/slides/lesson-3/7.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Let’s ask for The Office and its rating in a single row. The title and the rating live in different tables. A <code>JOIN</code> lets us pair their rows. What rule would tell the database when it’s found a pair?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-8">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="8" aria-haspopup="dialog" aria-label="Enlarge slide 8" aria-describedby="preview-8" title="Enlarge slide 8"><img id="preview-8" width="1440" height="810" loading="lazy" alt="The Office has id 386676. A separate ratings row has show_id 386676. Its rating is shown as an ellipsis." src="/ist/sql/slides/lesson-3/8.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>On the left I see The Office with an ID. On the right I see a show ID and a spot for the rating. The dots just stand in for the rating. Look for a number that appears on both sides.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-9">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="Which values tell us these two rows belong together?" src="/ist/sql/slides/lesson-3/9.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Does the word Office appear anywhere on the right? No. We’ll compare the ID on the show’s row with the show ID on the rating’s row.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-10">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="10" aria-haspopup="dialog" aria-label="Enlarge slide 10" aria-describedby="preview-10" title="Enlarge slide 10"><img id="preview-10" width="1440" height="810" loading="lazy" alt="The Office is on the left, with id beside the matching show_id on the right." src="/ist/sql/slides/lesson-3/10.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We’ve switched the order of the two columns on the left. The ID and the show ID are now side by side. Would switching columns change which show earned the rating?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-11">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="Both occurrences of 386676 are highlighted." src="/ist/sql/slides/lesson-3/11.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>No. Both highlighted values are 386676. We have a match.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-12">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="12" aria-haspopup="dialog" aria-label="Enlarge slide 12" aria-describedby="preview-12" title="Enlarge slide 12"><img id="preview-12" width="1440" height="810" loading="lazy" alt="The two rows move together so the matching IDs touch." src="/ist/sql/slides/lesson-3/12.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The gap between the two tables is gone. Follow this one row from the title on the left all the way to the rating on the right. Do we need to show that long number twice?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-13">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="13" aria-haspopup="dialog" aria-label="Enlarge slide 13" aria-describedby="preview-13" title="Enlarge slide 13"><img id="preview-13" width="1440" height="810" loading="lazy" alt="One row shows The Office, its id 386676 and a rating placeholder." src="/ist/sql/slides/lesson-3/13.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We can show it once, like this. I like to keep one copy visible while I check my work, especially when two shows have the same title.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-14">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="14" aria-haspopup="dialog" aria-label="Enlarge slide 14" aria-describedby="preview-14" title="Enlarge slide 14"><img id="preview-14" width="1440" height="810" loading="lazy" alt="The ID column disappears, leaving The Office and its rating." src="/ist/sql/slides/lesson-3/14.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now we can show just the title and rating. The ID still did its job in the query even though we left it off the final display.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-15">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="15" aria-haspopup="dialog" aria-label="Enlarge slide 15" aria-describedby="preview-15" title="Enlarge slide 15"><img id="preview-15" width="1440" height="810" loading="lazy" alt="The shows table connects to genres. Each genre row contains a show_id and genre." src="/ist/sql/slides/lesson-3/15.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now follow <code>shows.id</code> to <code>genres.show_id</code>. See that fork next to the genres table? A single show might be both a comedy and an adventure. Each of those labels gets its own row.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-16">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="16" aria-haspopup="dialog" aria-label="Enlarge slide 16" aria-describedby="preview-16" title="Enlarge slide 16"><img id="preview-16" width="1440" height="810" loading="lazy" alt="one-to-many" src="/ist/sql/slides/lesson-3/16.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>One show can have many genres. We call this one-to-many. If I find three rows that match, should I stop at the first one? Let’s look at what we’d lose.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-17">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="17" aria-haspopup="dialog" aria-label="Enlarge slide 17" aria-describedby="preview-17" title="Enlarge slide 17"><img id="preview-17" width="1440" height="810" loading="lazy" alt="Catweazle has ID 63881. Three rows share this show_id, one each for Adventure, Comedy and Family." src="/ist/sql/slides/lesson-3/17.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>On the left, Catweazle has ID 63881. On the right, Adventure, Comedy and Family all carry 63881. If we kept only the first match, the result would tell us nothing about Comedy or Family.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-18">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="18" aria-haspopup="dialog" aria-label="Enlarge slide 18" aria-describedby="preview-18" title="Enlarge slide 18"><img id="preview-18" width="1440" height="810" loading="lazy" alt="What happens to the title when three genres share its ID?" src="/ist/sql/slides/lesson-3/18.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>To keep all three labels, we’ll need three pairs. What can fill in the title on the second and third rows? There’s only one show in the left table.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-19">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="19" aria-haspopup="dialog" aria-label="Enlarge slide 19" aria-describedby="preview-19" title="Enlarge slide 19"><img id="preview-19" width="1440" height="810" loading="lazy" alt="Catweazle appears once at left. Its ID aligns with the show_id column on the right." src="/ist/sql/slides/lesson-3/19.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the ID for Catweazle.</em></p>
+<p>We’ll use this one row again whenever we find a match. Let’s check the numbers.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-20">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="20" aria-haspopup="dialog" aria-label="Enlarge slide 20" aria-describedby="preview-20" title="Enlarge slide 20"><img id="preview-20" width="1440" height="810" loading="lazy" alt="ID 63881 is highlighted in both tables. Three genre rows share that ID." src="/ist/sql/slides/lesson-3/20.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>There’s one highlighted ID on the left. On the right I can trace 63881 down all three rows. Same show each time.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-21">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="21" aria-haspopup="dialog" aria-label="Enlarge slide 21" aria-describedby="preview-21" title="Enlarge slide 21"><img id="preview-21" width="1440" height="810" loading="lazy" alt="The title and ID slide next to the three genre rows." src="/ist/sql/slides/lesson-3/21.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace the three matching rows.</em></p>
+<p>Catweazle pairs with Adventure, Catweazle pairs with Comedy, and Catweazle pairs with Family. Let’s bring the tables together.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-22">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="22" aria-haspopup="dialog" aria-label="Enlarge slide 22" aria-describedby="preview-22" title="Enlarge slide 22"><img id="preview-22" width="1440" height="810" loading="lazy" alt="The title and ID repeat alongside Adventure, Comedy and Family." src="/ist/sql/slides/lesson-3/22.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The title appears three times in the result. We haven’t inserted any extra shows. The result describes three relationships.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-23">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="23" aria-haspopup="dialog" aria-label="Enlarge slide 23" aria-describedby="preview-23" title="Enlarge slide 23"><img id="preview-23" width="1440" height="810" loading="lazy" alt="The joined rows show title, one ID and genre. Catweazle appears three times with the same ID." src="/ist/sql/slides/lesson-3/23.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We’re down to one ID column in the result. Trace it down. All three rows refer to 63881. Do we still need that column if a viewer just wants a list of genres for Catweazle?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-24">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="Only title and genre remain. Catweazle appears beside Adventure, Comedy and Family." src="/ist/sql/slides/lesson-3/24.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here we see the title and each of its genres. If I selected only distinct titles, I’d get Catweazle once. Now I couldn’t tell you a single genre. Let the question decide what a row of your result should mean.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-25">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="People and shows connect through the stars table, which stores show_id and person_id." src="/ist/sql/slides/lesson-3/25.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s a different shape. We have <code>people</code> and <code>shows</code> with a table called <code>stars</code> connecting them. One row in <code>stars</code> holds two numbers, a show ID and a person ID. Read that pair as “this person appeared in this show.”</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-26">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="many-to-many" src="/ist/sql/slides/lesson-3/26.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Suppose one actor stars in three shows. That actor’s ID can occur on three rows in <code>stars</code>. Could another person act in the first show too? Yes. We’d use the same show ID with a different person ID. That’s many-to-many.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-27">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="27" aria-haspopup="dialog" aria-label="Enlarge slide 27" aria-describedby="preview-27" title="Enlarge slide 27"><img id="preview-27" width="1440" height="810" loading="lazy" alt="Database diagram. The shows table connects to genres and ratings. The stars and writers tables connect people to shows using person_id and show_id." src="/ist/sql/slides/lesson-3/27.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Return to the full map. Put a finger on a show, go through <code>stars</code>, then reach <code>people</code>. A writer’s credit would take a different path through <code>writers</code>. Our smaller practice catalog has the cast tables. Let’s start there with something we know how to check, a title and rating.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-28">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="28" aria-haspopup="dialog" aria-label="Enlarge slide 28" aria-describedby="preview-28" title="Enlarge slide 28"><img id="preview-28" width="1440" height="810" loading="lazy" alt="Connect a show to its rating SELECT shows.title, shows.year, ratings.rating FROM shows JOIN ratings ON shows.id = ratings.show_id WHERE shows.title = &#x27;The Office&#x27;;" src="/ist/sql/slides/lesson-3/28.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Read the query from <code>FROM shows</code>. We take one show, look in <code>ratings</code> and use <code>ON shows.id = ratings.show_id</code> to decide which rows go together. Then <code>WHERE</code> asks for a particular title.</p>
+<p><em>Point to the first line.</em></p>
+<p>What will we see for each pair? A title, a year and a rating. I asked for The Office. How many rows should I expect?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-29">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="29" aria-haspopup="dialog" aria-label="Enlarge slide 29" aria-describedby="preview-29" title="Enlarge slide 29"><img id="preview-29" width="1440" height="810" loading="lazy" alt="Live model Find the two shows Run the query in try.sql against shows. Add shows.id to the result. Point to the IDs for the two years and trace one through the stars table." src="/ist/sql/slides/lesson-3/29.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>In Unit 5 Lesson 3, run <code>python3 run.py shows schema</code>. Copy the query from the lesson into a new <code>try.sql</code>, save and run <code>python3 run.py shows try.sql</code>.</em></p>
+<p>I see The Office twice, once for 2001 and once for 2005.</p>
+<p><em>Add <code>shows.id,</code> immediately after <code>SELECT</code>. Save and run again.</em></p>
+<p>The ID for the 2001 show is 103 here. The slide earlier used a different catalog. Use the IDs from the database you’re searching.</p>
+<p><em>Try <code>SELECT * FROM stars WHERE show_id = 103;</code> in the practice file.</em></p>
+<p>There’s show 103 paired with person 4. Where can we find the name? In <code>people</code>, on the row whose ID is 4. A title by itself wouldn’t have told us which cast to look up.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-30">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="30" aria-haspopup="dialog" aria-label="Enlarge slide 30" aria-describedby="preview-30" title="Enlarge slide 30"><img id="preview-30" width="1440" height="810" loading="lazy" alt="indexes" src="/ist/sql/slides/lesson-3/30.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>How would you find a particular title in a long, unsorted catalog? You might have to look at every row. Think of an index in a book. You look up a word and it points you to the pages you need. We can build an index on titles too.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-31">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="31" aria-haspopup="dialog" aria-label="Enlarge slide 31" aria-describedby="preview-31" title="Enlarge slide 31"><img id="preview-31" width="1440" height="810" loading="lazy" alt="CREATE INDEX name ON table (column, ...);" src="/ist/sql/slides/lesson-3/31.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to <code>CREATE INDEX</code>.</em></p>
+<p>First a name for the index, then <code>ON</code> and the table name, then the column in parentheses. We’ll call ours <code>by_title</code>. Does that change which shows we find, or just how SQLite finds them? Let’s ask SQLite to show us its plan.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-32">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="32" aria-haspopup="dialog" aria-label="Enlarge slide 32" aria-describedby="preview-32" title="Enlarge slide 32"><img id="preview-32" width="1440" height="810" loading="lazy" alt="Live model Read a query plan Run EXPLAIN QUERY PLAN on a search by title in shows. Add an index on title and repeat. Find the index name. What must SQLite also update when a new title arrives?" src="/ist/sql/slides/lesson-3/32.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Replace the contents of <code>try.sql</code> with <code>EXPLAIN QUERY PLAN SELECT id FROM shows WHERE title = &#x27;The Office&#x27;;</code>. Add <code>CREATE INDEX by_title ON shows(title);</code> and repeat the plan statement below it. Save and run the file.</em></p>
+<p>The first plan says <code>SCAN shows</code>. SQLite plans to look through the table. The second says <code>SEARCH</code> and names <code>by_title</code>. There’s our new route to the same matches.</p>
+<p>What happens when a new show arrives? SQLite has to put the title in the index too. We’ve traded some storage and extra work on changes for a way to look up a title without scanning every row.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-33">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="33" aria-haspopup="dialog" aria-label="Enlarge slide 33" aria-describedby="preview-33" title="Enlarge slide 33"><img id="preview-33" width="1440" height="810" loading="lazy" alt="End of Lesson 3 Connecting tables Submit shows.sql with both searches, the plans before and after indexing, and your comment about the change and its cost." src="/ist/sql/slides/lesson-3/33.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Sketch the matching columns before you write each search in <code>shows.sql</code>. For the index comparison, keep both plan statements with the index statement between them. Explain the change and one cost in a SQL comment. Save, run <code>python3 run.py shows shows.sql</code> and submit that file.</p>
+</div>
+</section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
+</body>
+</html>

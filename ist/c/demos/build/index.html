@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/ist.svg?v=3">
+<title>IST · Save, build and run</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:#101112;color:#faf9f6;font:1.1rem/1.4 Arial,sans-serif;display:grid;place-items:center}
+main{width:min(91vw,960px);padding:3vh 0}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{color:#bdc1c5}
+h1{font-size:clamp(1.75rem,4.4vw,3.3rem);letter-spacing:-.03em;line-height:1.12;margin:2.4vh 0}
+figure{max-width:min(100%,114vh);margin:2vh auto}
+svg{display:block;width:100%;height:auto}
+h2{font-size:clamp(1.22rem,2.5vw,1.75rem);margin:0;color:#ffcf62}
+p{font-size:clamp(1.12rem,2.1vw,1.48rem);max-width:72ch;min-height:2.9em;margin:.25em 0 0}
+nav{border-top:1px solid #626569;padding-top:2vh;margin-top:2.5vh}
+button,select{font:inherit;color:inherit;background:#101112;border:1px solid #9da2aa;cursor:pointer;padding:9px 18px;min-height:44px}
+#next{color:#101112;background:#faf9f6}#restart{margin-right:auto;border-color:transparent;padding-left:0;text-decoration:underline;text-underline-offset:4px}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #ffcf62;outline-offset:3px}
+button:enabled:hover{border-color:#ffcf62;color:#ffcf62}
+#next:enabled:hover{color:#101112;background:#ffcf62}
+@media(max-width:560px){header{font-size:1rem}select{order:3;width:100%}nav{gap:6px}button{padding:7px 12px}p{min-height:4.3em}}
+@media(prefers-reduced-motion:no-preference){.change{animation:mark .38s ease-out}@keyframes mark{from{opacity:.35}to{opacity:1}}}
+</style>
+<main>
+<a style="color:#ffc20e" href="/ist/c/lesson-0/">← Back to Lesson 0</a>
+<header><span id="unit"></span><span id="step"></span></header>
+<h1></h1>
+<div id="reader" aria-live="polite" aria-atomic="true">
+<figure></figure>
+<h2></h2>
+<p></p>
+</div>
+<nav aria-label="Steps">
+<button id="restart">Restart</button>
+<button id="back">Back</button>
+<button id="next">Next</button>
+</nav>
+<noscript>See the picture and explanation on the lesson page.</noscript>
+</main>
+<script>
+const lessons=[
+  {
+    "unit": 1,
+    "day": 0,
+    "name": "Save, build and run",
+    "title": "Which greeting will run?",
+    "frames": [
+      [
+        "Build and run",
+        "The program prints hello. Now change the greeting to hi.",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"218\" viewBox=\"0 0 600 218\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">The greeting program</title><desc id=\"desc\">The saved code prints hello. The last build prints hello. The screen shows hello.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"218\" fill=\"#101112\"/><text x=\"20\" y=\"35\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved in hello.c</text><text x=\"20\" y=\"80\" fill=\"#8fd9ee\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"30\" font-weight=\"500\">printf(&quot;hello\\n&quot;);</text><path d=\"M20 104L580 104\" stroke=\"#66686c\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"20\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Last build</text><text x=\"20\" y=\"192\" fill=\"#faf9f6\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">hello</text><path d=\"M227 180L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 172L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 188L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"285\" y=\"158\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" font-size=\"23\" font-weight=\"500\">run</text><text x=\"384\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Output</text><text x=\"384\" y=\"192\" fill=\"#faf9f6\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">hello</text>\n</svg>"
+      ],
+      [
+        "Save the change",
+        "You saved the source. What will you see if you run the program right now?",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"218\" viewBox=\"0 0 600 218\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">The greeting program</title><desc id=\"desc\">The saved code prints hi. The last build prints hello. Predict the output.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"218\" fill=\"#101112\"/><text x=\"20\" y=\"35\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved in hello.c</text><text x=\"20\" y=\"80\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"30\" font-weight=\"500\">printf(&quot;hi\\n&quot;);</text><path d=\"M20 104L580 104\" stroke=\"#66686c\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"20\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Last build</text><text x=\"20\" y=\"192\" fill=\"#faf9f6\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">hello</text><path d=\"M227 180L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 172L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 188L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"285\" y=\"158\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" font-size=\"23\" font-weight=\"500\">run</text><text x=\"384\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Output</text><text x=\"384\" y=\"192\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">?</text>\n</svg>"
+      ],
+      [
+        "Run without rebuilding",
+        "You still see hello. The last build hasn’t changed.",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"218\" viewBox=\"0 0 600 218\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">The greeting program</title><desc id=\"desc\">The saved code prints hi. The last build prints hello. The screen shows hello.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"218\" fill=\"#101112\"/><text x=\"20\" y=\"35\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved in hello.c</text><text x=\"20\" y=\"80\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"30\" font-weight=\"500\">printf(&quot;hi\\n&quot;);</text><path d=\"M20 104L580 104\" stroke=\"#66686c\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"20\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Last build</text><text x=\"20\" y=\"192\" fill=\"#faf9f6\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">hello</text><path d=\"M227 180L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 172L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 188L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"285\" y=\"158\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" font-size=\"23\" font-weight=\"500\">run</text><text x=\"384\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Output</text><text x=\"384\" y=\"192\" fill=\"#faf9f6\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">hello</text>\n</svg>"
+      ],
+      [
+        "Build again",
+        "The compiler made a new executable. What will it print?",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"218\" viewBox=\"0 0 600 218\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">The greeting program</title><desc id=\"desc\">The saved code prints hi. The last build prints hi. Predict the output.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"218\" fill=\"#101112\"/><text x=\"20\" y=\"35\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved in hello.c</text><text x=\"20\" y=\"80\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"30\" font-weight=\"500\">printf(&quot;hi\\n&quot;);</text><path d=\"M20 104L580 104\" stroke=\"#66686c\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"20\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Last build</text><text x=\"20\" y=\"192\" fill=\"#faf9f6\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">hi</text><path d=\"M227 180L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 172L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 188L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"285\" y=\"158\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" font-size=\"23\" font-weight=\"500\">run</text><text x=\"384\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Output</text><text x=\"384\" y=\"192\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">?</text>\n</svg>"
+      ],
+      [
+        "Run the new program",
+        "Now you see hi. Which step changed what the program printed?",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"218\" viewBox=\"0 0 600 218\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">The greeting program</title><desc id=\"desc\">The saved code prints hi. The last build prints hi. The screen shows hi.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"218\" fill=\"#101112\"/><text x=\"20\" y=\"35\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved in hello.c</text><text x=\"20\" y=\"80\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"30\" font-weight=\"500\">printf(&quot;hi\\n&quot;);</text><path d=\"M20 104L580 104\" stroke=\"#66686c\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"20\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Last build</text><text x=\"20\" y=\"192\" fill=\"#faf9f6\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">hi</text><path d=\"M227 180L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 172L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><path d=\"M337 188L346 180\" stroke=\"#bdc1c5\" stroke-width=\"3\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"285\" y=\"158\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" font-size=\"23\" font-weight=\"500\">run</text><text x=\"384\" y=\"144\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Output</text><text x=\"384\" y=\"192\" fill=\"#faf9f6\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"35\" font-weight=\"500\">hi</text>\n</svg>"
+      ]
+    ]
+  }
+]
+const find=selector=>document.querySelector(selector)
+let current=lessons[0],index=0
+function show(n){
+  index=Math.max(0,Math.min(n,current.frames.length-1))
+  const [heading,note,diagram]=current.frames[index]
+  find('#unit').textContent='Unit '+current.unit+' · Lesson '+current.day
+  find('#step').textContent=(index+1)+' of '+current.frames.length
+  find('h1').textContent=current.title
+  const figure=find('figure')
+  const previous=new Set(Array.from(figure.querySelectorAll('text,path'),node=>node.outerHTML.replace(' class="change"','')))
+  figure.innerHTML=diagram
+  for(const node of figure.querySelectorAll('text,path')){
+    if(previous.size && !previous.has(node.outerHTML))node.classList.add('change')
+  }
+  find('h2').textContent=heading
+  find('p').textContent=note
+  find('#back').disabled=index===0
+  find('#next').disabled=index===current.frames.length-1
+}
+find('#back').onclick=()=>show(index-1)
+find('#next').onclick=()=>show(index+1)
+find('#restart').onclick=()=>show(0)
+if(find('select'))find('select').onchange=e=>{current=lessons[e.target.selectedIndex];show(0)}
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return
+  if(['ArrowLeft','ArrowRight','Home'].includes(e.key)){
+    e.preventDefault()
+    show(e.key==='Home'?0:index+(e.key==='ArrowLeft'?-1:1))
+  }
+})
+show(0)
+</script>
+</html>

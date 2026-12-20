@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/ist.svg?v=3">
+<title>IST · Submit and reload</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:#101112;color:#faf9f6;font:1.1rem/1.4 Arial,sans-serif;display:grid;place-items:center}
+main{width:min(91vw,960px);padding:3vh 0}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{color:#bdc1c5}
+h1{font-size:clamp(1.75rem,4.4vw,3.3rem);letter-spacing:-.03em;line-height:1.12;margin:2.4vh 0}
+figure{max-width:min(100%,114vh);margin:2vh auto}
+svg{display:block;width:100%;height:auto}
+h2{font-size:clamp(1.22rem,2.5vw,1.75rem);margin:0;color:#ffcf62}
+p{font-size:clamp(1.12rem,2.1vw,1.48rem);max-width:72ch;min-height:2.9em;margin:.25em 0 0}
+nav{border-top:1px solid #626569;padding-top:2vh;margin-top:2.5vh}
+button,select{font:inherit;color:inherit;background:#101112;border:1px solid #9da2aa;cursor:pointer;padding:9px 18px;min-height:44px}
+#next{color:#101112;background:#faf9f6}#restart{margin-right:auto;border-color:transparent;padding-left:0;text-decoration:underline;text-underline-offset:4px}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #ffcf62;outline-offset:3px}
+button:enabled:hover{border-color:#ffcf62;color:#ffcf62}
+#next:enabled:hover{color:#101112;background:#ffcf62}
+@media(max-width:560px){header{font-size:1rem}select{order:3;width:100%}nav{gap:6px}button{padding:7px 12px}p{min-height:4.3em}}
+@media(prefers-reduced-motion:no-preference){.change{animation:mark .38s ease-out}@keyframes mark{from{opacity:.35}to{opacity:1}}}
+</style>
+<main>
+<a style="color:#ffc20e" href="/ist/flask/lesson-2/">← Back to Lesson 2</a>
+<header><span id="unit"></span><span id="step"></span></header>
+<h1></h1>
+<div id="reader" aria-live="polite" aria-atomic="true">
+<figure></figure>
+<h2></h2>
+<p></p>
+</div>
+<nav aria-label="Steps">
+<button id="restart">Restart</button>
+<button id="back">Back</button>
+<button id="next">Next</button>
+</nav>
+<noscript>See the picture and explanation on the lesson page.</noscript>
+</main>
+<script>
+const lessons=[
+  {
+    "unit": 7,
+    "day": 2,
+    "name": "Submit and reload",
+    "title": "Does reload add another row?",
+    "frames": [
+      [
+        "Choose two sports",
+        "Sky picks Basketball and Soccer. How many rows should the working app save?",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"214\" viewBox=\"0 0 600 214\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Saved registrations</title><desc id=\"desc\">Before submission. No rows saved.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"214\" fill=\"#101112\"/><text x=\"26\" y=\"38\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"25\" font-weight=\"600\">Before submission</text><text x=\"26\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved name</text><text x=\"294\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Sport</text><path d=\"M26 105L574 105\" stroke=\"#939698\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"26\" y=\"158\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"26\" font-weight=\"500\">No registrations yet</text>\n</svg>"
+      ],
+      [
+        "Submit the form",
+        "The browser sends a POST request. The app saves one row per sport.",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"214\" viewBox=\"0 0 600 214\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Saved registrations</title><desc id=\"desc\">POST /register. Two saved rows. Sky, Basketball. Sky, Soccer.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"214\" fill=\"#101112\"/><text x=\"26\" y=\"38\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"25\" font-weight=\"600\">POST /register</text><text x=\"26\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved name</text><text x=\"294\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Sport</text><path d=\"M26 105L574 105\" stroke=\"#939698\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"26\" y=\"144\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Sky</text><text x=\"294\" y=\"144\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Basketball</text><text x=\"26\" y=\"191\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Sky</text><text x=\"294\" y=\"191\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Soccer</text><path d=\"M26 158L574 158\" stroke=\"#626569\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/>\n</svg>"
+      ],
+      [
+        "Follow the redirect",
+        "Flask sends the browser to the roster. Watch the two saved rows.",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"214\" viewBox=\"0 0 600 214\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Saved registrations</title><desc id=\"desc\">Redirect to /registrants. Two saved rows. Sky, Basketball. Sky, Soccer.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"214\" fill=\"#101112\"/><text x=\"26\" y=\"38\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"25\" font-weight=\"600\">Redirect to /registrants</text><text x=\"26\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved name</text><text x=\"294\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Sport</text><path d=\"M26 105L574 105\" stroke=\"#939698\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"26\" y=\"144\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Sky</text><text x=\"294\" y=\"144\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Basketball</text><text x=\"26\" y=\"191\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Sky</text><text x=\"294\" y=\"191\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Soccer</text><path d=\"M26 158L574 158\" stroke=\"#626569\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/>\n</svg>"
+      ],
+      [
+        "Read the roster",
+        "The browser sends a GET request. What will happen if you refresh?",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"214\" viewBox=\"0 0 600 214\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Saved registrations</title><desc id=\"desc\">GET /registrants. Two saved rows. Sky, Basketball. Sky, Soccer.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"214\" fill=\"#101112\"/><text x=\"26\" y=\"38\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"25\" font-weight=\"600\">GET /registrants</text><text x=\"26\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved name</text><text x=\"294\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Sport</text><path d=\"M26 105L574 105\" stroke=\"#939698\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"26\" y=\"144\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Sky</text><text x=\"294\" y=\"144\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Basketball</text><text x=\"26\" y=\"191\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Sky</text><text x=\"294\" y=\"191\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Soccer</text><path d=\"M26 158L574 158\" stroke=\"#626569\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/>\n</svg>"
+      ],
+      [
+        "Reload the roster",
+        "The browser repeats the GET request. It reads the same two rows.",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"214\" viewBox=\"0 0 600 214\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Saved registrations</title><desc id=\"desc\">GET /registrants. Two saved rows. Sky, Basketball. Sky, Soccer.</desc>\n<rect x=\"0\" y=\"0\" width=\"600\" height=\"214\" fill=\"#101112\"/><text x=\"26\" y=\"38\" fill=\"#ffcf62\" font-family=\"DejaVu Sans Mono,monospace\" text-anchor=\"start\" font-size=\"25\" font-weight=\"600\">GET /registrants</text><text x=\"26\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Saved name</text><text x=\"294\" y=\"91\" fill=\"#bdc1c5\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"24\" font-weight=\"500\">Sport</text><path d=\"M26 105L574 105\" stroke=\"#939698\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/><text x=\"26\" y=\"144\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Sky</text><text x=\"294\" y=\"144\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Basketball</text><text x=\"26\" y=\"191\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Sky</text><text x=\"294\" y=\"191\" fill=\"#faf9f6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" font-size=\"28\" font-weight=\"500\">Soccer</text><path d=\"M26 158L574 158\" stroke=\"#626569\" stroke-width=\"1\" stroke-dasharray=\"none\" fill=\"none\"/>\n</svg>"
+      ]
+    ]
+  }
+]
+const find=selector=>document.querySelector(selector)
+let current=lessons[0],index=0
+function show(n){
+  index=Math.max(0,Math.min(n,current.frames.length-1))
+  const [heading,note,diagram]=current.frames[index]
+  find('#unit').textContent='Unit '+current.unit+' · Lesson '+current.day
+  find('#step').textContent=(index+1)+' of '+current.frames.length
+  find('h1').textContent=current.title
+  const figure=find('figure')
+  const previous=new Set(Array.from(figure.querySelectorAll('text,path'),node=>node.outerHTML.replace(' class="change"','')))
+  figure.innerHTML=diagram
+  for(const node of figure.querySelectorAll('text,path')){
+    if(previous.size && !previous.has(node.outerHTML))node.classList.add('change')
+  }
+  find('h2').textContent=heading
+  find('p').textContent=note
+  find('#back').disabled=index===0
+  find('#next').disabled=index===current.frames.length-1
+}
+find('#back').onclick=()=>show(index-1)
+find('#next').onclick=()=>show(index+1)
+find('#restart').onclick=()=>show(0)
+if(find('select'))find('select').onchange=e=>{current=lessons[e.target.selectedIndex];show(0)}
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return
+  if(['ArrowLeft','ArrowRight','Home'].includes(e.key)){
+    e.preventDefault()
+    show(e.key==='Home'?0:index+(e.key==='ArrowLeft'?-1:1))
+  }
+})
+show(0)
+</script>
+</html>

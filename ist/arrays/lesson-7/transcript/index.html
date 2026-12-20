@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Lesson 7 · Find a number · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/arrays/lesson-7/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 7 · Find a number · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/arrays/lesson-7/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/arrays/lesson-7/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/arrays/lesson-7/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171a1e">
+<style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.ab8b7ce7.css">
+<script src="/assets/js/runtime~main.455be9d4.js" defer="defer"></script>
+<script src="/assets/js/main.5052a2b0.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","dark"),document.documentElement.setAttribute("data-theme-choice","dark"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="course-menu"><div class="rail-top"><a class="course-logo" aria-label="IST course home" href="/ist/">IST</a><button class="menu-control" type="button" aria-expanded="false" aria-controls="course-links"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg> Menu</button></div><div class="menu-body" id="course-links" data-open="false"><div class="course-name">Introduction to<br>Software Technology</div><a class="teacher-name" href="/">Mr. Yarberry</a><nav aria-label="Course"><ul><li><a href="/ist/">Welcome</a></li><li><a href="/ist/syllabus/">Syllabus</a></li><li><a href="/ist/pacing/">Pacing guide</a></li></ul><ul class="course-tools"><li><a href="https://scratch.mit.edu/">Scratch <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li><li><a href="https://www.csroom.org/classes">CS Room <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li></ul><details class="unit-tree"><summary>Unit 0 · Scratch<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/scratch/notes/">Scratch notes</a></li><li><a href="/ist/scratch/lesson-0/">Lesson 0 · Decode a letter</a></li><li><a href="/ist/scratch/lesson-1/">Lesson 1 · Find the number</a></li><li><a href="/ist/scratch/lesson-2/">Lesson 2 · Test your greeting</a></li><li><a href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a></li><li><a href="/ist/scratch/lesson-4/">Lesson 4 · Catch counter</a></li><li><a href="/ist/scratch/lesson-5/">Lesson 5 · Plan your project</a></li><li><a href="/ist/scratch/lesson-6/">Lesson 6 · Build your project</a></li><li><a href="/ist/scratch/lesson-7/">Lesson 7 · Partner test</a></li><li><a href="/ist/scratch/lesson-8/">Lesson 8 · Revise and submit</a></li><li><a href="/ist/scratch/problem-set-0/">Problem Set 0 · Scratch</a></li></ul></details><details class="unit-tree"><summary>Unit 1 · C Programming<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/c/notes/">C notes</a></li><li><a href="/ist/c/lesson-0/">Lesson 0 · Hello, World</a></li><li><a href="/ist/c/lesson-1/">Lesson 1 · Hello, It’s Me</a></li><li><a href="/ist/c/lesson-2/">Lesson 2 · Decisions</a></li><li><a href="/ist/c/lesson-3/">Lesson 3 · Loops</a></li><li><a href="/ist/c/lesson-4/">Lesson 4 · Rows of hashes</a></li><li><a href="/ist/c/lesson-5/">Lesson 5 · Mario</a></li><li><a href="/ist/c/lesson-6/">Lesson 6 · Cash or Credit</a></li><li><a href="/ist/c/lesson-7/">Lesson 7 · Testing and debugging</a></li><li><a href="/ist/c/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/c/problem-set-1/">Problem Set 1 · Guide</a></li><li><a href="/ist/c/programs/">Program directions</a></li><li><a href="/ist/c/practice/">Practice programs</a></li></ul></details><details class="unit-tree" open=""><summary>Unit 2 · Arrays and Algorithms<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/arrays/notes/">Arrays notes</a></li><li><a href="/ist/arrays/notes/algorithms/">Algorithms notes</a></li><li><a href="/ist/arrays/lesson-0/">Lesson 0 · Find the extra row</a></li><li><a href="/ist/arrays/lesson-1/">Lesson 1 · Scores in an array</a></li><li><a href="/ist/arrays/lesson-2/">Lesson 2 · Letters inside a string</a></li><li><a href="/ist/arrays/lesson-3/">Lesson 3 · Scrabble</a></li><li><a href="/ist/arrays/lesson-4/">Lesson 4 · Readability</a></li><li><a href="/ist/arrays/lesson-5/">Lesson 5 · Check the key</a></li><li><a href="/ist/arrays/lesson-6/">Lesson 6 · Encipher a message</a></li><li><a aria-current="page" href="/ist/arrays/lesson-7/">Lesson 7 · Find a number</a></li><li><a href="/ist/arrays/lesson-8/">Lesson 8 · Plurality</a></li><li><a href="/ist/arrays/lesson-9/">Lesson 9 · Selection and bubble sort</a></li><li><a href="/ist/arrays/lesson-10/">Lesson 10 · Sort</a></li><li><a href="/ist/arrays/lesson-11/">Lesson 11 · Rank the candidates</a></li><li><a href="/ist/arrays/lesson-12/">Lesson 12 · Count ranked ballots</a></li><li><a href="/ist/arrays/lesson-13/">Lesson 13 · Finish the election</a></li><li><a href="/ist/arrays/lesson-14/">Lesson 14 · Finish and submit</a></li><li><a href="/ist/arrays/problem-set-2/">Problem Set 2 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 3 · Memory and Data Structures<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/memory/notes/">Memory notes</a></li><li><a href="/ist/memory/notes/data/">Data Structures notes</a></li><li><a href="/ist/memory/lesson-0/">Lesson 0 · Follow a pointer</a></li><li><a href="/ist/memory/lesson-1/">Lesson 1 · Copy a string</a></li><li><a href="/ist/memory/lesson-2/">Lesson 2 · Volume</a></li><li><a href="/ist/memory/lesson-5/">Lesson 5 · Search a linked list</a></li><li><a href="/ist/memory/lesson-7/">Lesson 7 · Build a dictionary</a></li><li><a href="/ist/memory/lesson-8/">Lesson 8 · Problem Set 3</a></li><li><a href="/ist/memory/problem-set-3/">Problem Set 3 · Guide</a></li></ul><span class="lab-title">Additional Practice</span><ul><li><a href="/ist/memory/lesson-3/">Lesson 3 · Filter</a></li><li><a href="/ist/memory/lesson-4/">Lesson 4 · Recover</a></li><li><a href="/ist/memory/lesson-6/">Lesson 6 · Inheritance</a></li></ul></details><details class="unit-tree"><summary>Unit 4 · Python<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/python/notes/">Python notes</a></li><li><a href="/ist/python/lesson-0/">Lesson 0 · Hello in Python</a></li><li><a href="/ist/python/lesson-1/">Lesson 1 · Compare two scores</a></li><li><a href="/ist/python/lesson-2/">Lesson 2 · Mario</a></li><li><a href="/ist/python/lesson-3/">Lesson 3 · Cash or Credit</a></li><li><a href="/ist/python/lesson-4/">Lesson 4 · Count the words</a></li><li><a href="/ist/python/lesson-5/">Lesson 5 · Readability</a></li><li><a href="/ist/python/lesson-6/">Lesson 6 · Read two files</a></li><li><a href="/ist/python/lesson-7/">Lesson 7 · Find the longest run</a></li><li><a href="/ist/python/lesson-8/">Lesson 8 · Match a player</a></li><li><a href="/ist/python/lesson-9/">Lesson 9 · Problem Set 4</a></li><li><a href="/ist/python/problem-set-4/">Problem Set 4 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 5 · Databases and SQL<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/sql/notes/">SQL notes</a></li><li><a href="/ist/sql/notes/ai/">Artificial intelligence</a></li><li><a href="/ist/sql/lesson-0/">Lesson 0 · Counting survey responses</a></li><li><a href="/ist/sql/lesson-1/">Lesson 1 · Asking questions with SQL</a></li><li><a href="/ist/sql/lesson-2/">Lesson 2 · Fixing survey records</a></li><li><a href="/ist/sql/lesson-3/">Lesson 3 · Connecting tables</a></li><li><a href="/ist/sql/lesson-4/">Lesson 4 · SQL in Python</a></li><li><a href="/ist/sql/lesson-5/">Lesson 5 · Songs</a></li><li><a href="/ist/sql/lesson-6/">Lesson 6 · Movies and ratings</a></li><li><a href="/ist/sql/lesson-7/">Lesson 7 · Cast and crew</a></li><li><a href="/ist/sql/lesson-8/">Lesson 8 · Fiftyville</a></li><li><a href="/ist/sql/lesson-9/">Lesson 9 · Problem Set 5</a></li><li><a href="/ist/sql/problem-set-5/">Problem Set 5 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 6 · Web Development<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/web/notes/">HTML, CSS and JavaScript notes</a></li><li><a href="/ist/web/lesson-0/">Lesson 0 · A missing page</a></li><li><a href="/ist/web/lesson-1/">Lesson 1 · An activity guide</a></li><li><a href="/ist/web/lesson-2/">Lesson 2 · A registration form</a></li><li><a href="/ist/web/lesson-3/">Lesson 3 · Styles that work together</a></li><li><a href="/ist/web/lesson-4/">Lesson 4 · A greeting that changes</a></li><li><a href="/ist/web/lesson-5/">Lesson 5 · Trivia · Multiple choice</a></li><li><a href="/ist/web/lesson-6/">Lesson 6 · Trivia · Free response</a></li><li><a href="/ist/web/lesson-7/">Lesson 7 · Homepage · Four connected pages</a></li><li><a href="/ist/web/lesson-8/">Lesson 8 · Homepage · Styles and interaction</a></li><li><a href="/ist/web/lesson-9/">Lesson 9 · Problem Set 6</a></li><li><a href="/ist/web/problem-set-6/">Problem Set 6 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 7 · Web Apps with Flask<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/flask/notes/">Flask notes</a></li><li><a href="/ist/flask/lesson-0/">Lesson 0 · Personal greetings</a></li><li><a href="/ist/flask/lesson-1/">Lesson 1 · Sports registration</a></li><li><a href="/ist/flask/lesson-2/">Lesson 2 · Save the roster</a></li><li><a href="/ist/flask/lesson-3/">Lesson 3 · Stock quotes and the birthday list</a></li><li><a href="/ist/flask/lesson-4/">Lesson 4 · Problem Set 7</a></li><li><a href="/ist/flask/problem-set-7/">Problem Set 7 · Guide</a></li><li><a href="/ist/flask/run/">Run a Flask app</a></li></ul></details><details class="unit-tree"><summary>Unit 8 · Final Project<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/project/notes/">Course reflection</a></li><li><a href="/ist/project/lesson-0/">Lesson 0 · Pick a problem</a></li><li><a href="/ist/project/lesson-1/">Lesson 1 · Plan one complete run</a></li><li><a href="/ist/project/lesson-2/">Lesson 2 · Build the first working version</a></li><li><a href="/ist/project/lesson-3/">Lesson 3 · Handle a tricky case</a></li><li><a href="/ist/project/lesson-4/">Lesson 4 · Connect the second feature</a></li><li><a href="/ist/project/lesson-5/">Lesson 5 · Make the code easier to change</a></li><li><a href="/ist/project/lesson-6/">Lesson 6 · Test a fresh start</a></li><li><a href="/ist/project/lesson-7/">Lesson 7 · Write a demo someone can follow</a></li><li><a href="/ist/project/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/project/final-project/">Final Project · Guide</a></li><li><a href="/ist/project/guide/">Setup and testing guide</a></li></ul></details></nav></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="reader transcript"><nav class="crumbs" aria-label="Breadcrumb"><a href="/ist/">Welcome</a><span aria-hidden="true"> / </span><a href="/ist/#unit-2--arrays-and-algorithms">Unit 2 · Arrays and Algorithms</a></nav><article class="markdown"><header><h1>Lesson 7 · Find a number · Transcript</h1></header>
+<p><a class="" href="/ist/arrays/lesson-7/">← Back to the lesson</a></p>
+<p>Select a slide to enlarge it.</p>
+<section class="lecture-cue" id="slide-1">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Lesson 7 · CODEX Find a number Warm-up Under Unit 2 Warm-ups, write Lesson 7. Copy the question and answer it. Would you look for a title the same way on an alphabetized shelf and in a pile of returns? Why? Study notes Copy today’s title and these notes into your CODEX. Linear search checks one element at a time. Binary search uses the order of a sorted array to rule out half the remaining positions. Big O describes how the work grows as input grows." src="/ist/arrays/slides/lesson-7/1.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>In your CODEX, compare looking for a title on an alphabetized shelf with looking for it in a pile of returns. What do you know about the books to the left of the one you’re holding? Could you be that sure about the next book in the pile?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-2">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="Seven empty positions in a row." src="/ist/arrays/slides/lesson-7/2.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s a row of seven empty places. I can keep one item in each. We’ll measure our work by how many places we examine.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-3">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="The seven positions contain 1, 5, 10, 20, 50, 100 and 500." src="/ist/arrays/slides/lesson-7/3.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>One, five, ten, twenty, fifty, one hundred, five hundred. We can see them all right now. What promise about the order might be useful if we had to find fifty without seeing every number? They’re arranged from smallest to largest.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-4">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="Seven closed yellow doors cover the numbers." src="/ist/arrays/slides/lesson-7/4.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Let’s put doors in front of them. Imagine you have to pay a dollar each time you open one. Which door would you pay to open first? Keep your choice in mind.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-5">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="The yellow doors are labeled 0 through 6 from left to right." src="/ist/arrays/slides/lesson-7/5.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The labels along the bottom are indices. Read them from zero to six. If I ask you to open door zero, am I promising you’ll find the number zero? No. I’m telling you where to look.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-6">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="The seven indexed doors are red." src="/ist/arrays/slides/lesson-7/6.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the last red door.</em></p>
+<p>There’s index six. That’s the seventh door. I can change the colors or even rearrange the numbers behind the doors. I still know the index. I’ll have to open the door to learn its value.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-7">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="searching" src="/ist/arrays/slides/lesson-7/7.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>That’s our setup for searching. I’ll ask one small question first. Is fifty behind any of these doors? What kind of answer am I asking for?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-8">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="8" aria-haspopup="dialog" aria-label="Enlarge slide 8" aria-describedby="preview-8" title="Enlarge slide 8"><img id="preview-8" width="1440" height="810" loading="lazy" alt="A row of seven red doors enters a box. The result is a bool." src="/ist/arrays/slides/lesson-7/8.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Yes or no. In C we can use a Boolean, a <code>bool</code>, to report true or false. Later today we’ll also want to know which position we found and how many checks it took.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-9">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="linear search" src="/ist/arrays/slides/lesson-7/9.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Let’s start on the left and open one door at a time. That’s linear search. Would it still work if I’d shuffled the numbers? Yes. Eventually I’ll reach every door if I have to.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-10">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="10" aria-haspopup="dialog" aria-label="Enlarge slide 10" aria-describedby="preview-10" title="Enlarge slide 10"><img id="preview-10" width="1440" height="810" loading="lazy" alt="Check each door from left to right. Return true if you find 50. Return false after the loop." src="/ist/arrays/slides/lesson-7/10.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Read this like a set of directions. For each door, check whether fifty is behind it. If so, return true. We’re done. But suppose I’ve opened every door without finding fifty. Where’s the instruction that tells me what to do then? We’re missing a line.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-11">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="Red pseudocode. For each door, return true if it hides 50. The else returns false inside the loop." src="/ist/arrays/slides/lesson-7/11.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>I’ve added an <code>else</code>. It looks reasonable. Let’s try to break it. Suppose the first door holds one. Is that fifty? No.</p>
+<p><em>Trace the indented branch.</em></p>
+<p>The very next thing we do is return false.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-12">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="12" aria-haspopup="dialog" aria-label="Enlarge slide 12" aria-describedby="preview-12" title="Enlarge slide 12"><img id="preview-12" width="1440" height="810" loading="lazy" alt="If the first door hides a different number, which line would end the search too soon?" src="/ist/arrays/slides/lesson-7/12.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Would we even get to door number two? No. That <code>return false</code> ends the search. All we learned is that fifty wasn’t behind the first door. That leaves six doors we haven’t checked. Where should we move that line?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-13">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="13" aria-haspopup="dialog" aria-label="Enlarge slide 13" aria-describedby="preview-13" title="Enlarge slide 13"><img id="preview-13" width="1440" height="810" loading="lazy" alt="Check each door from left to right. Return true if you find 50. Return false after the loop." src="/ist/arrays/slides/lesson-7/13.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Follow the indentation.</em></p>
+<p>The failure line is now all the way back at the left. We can reach it only after we’ve checked every door and had no match. A single match can finish a search. A single miss usually can’t.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-14">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="14" aria-haspopup="dialog" aria-label="Enlarge slide 14" aria-describedby="preview-14" title="Enlarge slide 14"><img id="preview-14" width="1440" height="810" loading="lazy" alt="For i from 0 to n-1 If 50 is behind doors[i] Return true Return false" src="/ist/arrays/slides/lesson-7/14.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now <code>i</code> picks the door. Start at zero. With seven doors, <code>n</code> is seven. The last index is <code>n - 1</code>, or six. That first index of zero still counts as a whole check. Is there any way we could use fewer checks?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-15">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="15" aria-haspopup="dialog" aria-label="Enlarge slide 15" aria-describedby="preview-15" title="Enlarge slide 15"><img id="preview-15" width="1440" height="810" loading="lazy" alt="binary search" src="/ist/arrays/slides/lesson-7/15.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s where our promise about the order matters. If the numbers go from smallest to largest, I can learn something about a whole group of doors just by opening the middle one. That’s the idea behind binary search.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-16">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="16" aria-haspopup="dialog" aria-label="Enlarge slide 16" aria-describedby="preview-16" title="Enlarge slide 16"><img id="preview-16" width="1440" height="810" loading="lazy" alt="If 50 is behind middle door Return true Else if 50 &lt; middle door Search left half Else if 50 &gt; middle door Search right half" src="/ist/arrays/slides/lesson-7/16.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Start in the middle. If it’s fifty, we’re done. If the middle value is smaller than fifty, the doors to the left can’t help. Everything there is at most as big as the number we just saw. Keep the right half. If the middle value is too big, keep the left half instead.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-17">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="17" aria-haspopup="dialog" aria-label="Enlarge slide 17" aria-describedby="preview-17" title="Enlarge slide 17"><img id="preview-17" width="1440" height="810" loading="lazy" alt="The first condition, “If no doors left”, has a blank body. The remaining lines test the middle door for 50 and choose a half." src="/ist/arrays/slides/lesson-7/17.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Suppose fifty isn’t in the row. I can keep cutting the group down until it’s empty. Where’s the middle of an empty row? We need to handle that case before asking for the middle door.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-18">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="18" aria-haspopup="dialog" aria-label="Enlarge slide 18" aria-describedby="preview-18" title="Enlarge slide 18"><img id="preview-18" width="1440" height="810" loading="lazy" alt="If no doors left Return false If 50 is behind middle door Return true Else if 50 &lt; middle door Search left half Else if 50 &gt; middle door Search right half" src="/ist/arrays/slides/lesson-7/18.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the new first two lines.</em></p>
+<p>If there are no doors left, return false. That gives us an answer even when the number we wanted was never there.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-19">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="19" aria-haspopup="dialog" aria-label="Enlarge slide 19" aria-describedby="preview-19" title="Enlarge slide 19"><img id="preview-19" width="1440" height="810" loading="lazy" alt="If no doors left Return false If 50 is behind doors[middle] Return true Else if 50 &lt; doors[middle] Search doors[0] through doors[middle - 1] Else if 50 &gt; doors[middle] Search doors[middle + 1] through doors[n - 1]" src="/ist/arrays/slides/lesson-7/19.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Notice the minus one and the plus one beside <code>middle</code>. We leave the door we just checked out of the next group. Imagine we have only one door left and it’s wrong. If we keep including it, we’ll check the same wrong door forever.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-20">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="20" aria-haspopup="dialog" aria-label="Enlarge slide 20" aria-describedby="preview-20" title="Enlarge slide 20"><img id="preview-20" width="1440" height="810" loading="lazy" alt="Live model Find 8 two ways Write 2, 4, 6, 8, 10, 12, 14. Trace a linear search and a binary search for 8. Count checks separately from indices. Try 11 next." src="/ist/arrays/slides/lesson-7/20.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Write 2, 4, 6, 8, 10, 12, 14 and label the positions zero through six.</em></p>
+<p>Let’s use a fresh row so we can check our count. Cover the values. I’ll spend a dollar each time I look.</p>
+<p>From the left I see two, four, six, eight. I paid four dollars to find eight at index three.</p>
+<p><em>Cover the values again.</em></p>
+<p>With binary search I start right in the middle, at index three. Eight. One dollar.</p>
+<p>Will binary search always cost less? Look for two. A linear search gets it on the first try. Starting in the middle I’d check eight, then four, then two. Three checks. What if I ask for eleven?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-21">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="21" aria-haspopup="dialog" aria-label="Enlarge slide 21" aria-describedby="preview-21" title="Enlarge slide 21"><img id="preview-21" width="1440" height="810" loading="lazy" alt="Where could 11 be? index 0 1 2 3 4 5 6 element 2 4 6 8 10 12 14 index 3 8 is too small index 5 12 is too large index 4 10 is too small No positions remain." src="/ist/arrays/slides/lesson-7/21.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to index three.</em></p>
+<p>Eight is too small. Keep 10, 12 and 14. Twelve is too large. Only ten remains. Ten is too small. Where would we look now? There’s no card left between ten and twelve.</p>
+<p>That’s a miss after three checks. If I’d gone left to right checking every card for a match, I’d have paid for all seven.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-22">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="22" aria-haspopup="dialog" aria-label="Enlarge slide 22" aria-describedby="preview-22" title="Enlarge slide 22"><img id="preview-22" width="1440" height="810" loading="lazy" alt="running time" src="/ist/arrays/slides/lesson-7/22.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Let’s talk about running time. How does the number of checks grow as I add more doors? Counting checks lets us compare the two plans even if your computer runs faster than mine.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-23">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="23" aria-haspopup="dialog" aria-label="Enlarge slide 23" aria-describedby="preview-23" title="Enlarge slide 23"><img id="preview-23" width="1440" height="810" loading="lazy" alt="Time to solve rises with problem size. Two straight lines climb faster than a green curve that flattens out." src="/ist/arrays/slides/lesson-7/23.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Move right as the collection grows. Move up as the work grows. What would a flat line mean? The amount of work stays the same. Reading just the first element of a nonempty array would do that. Now look at those two steep lines.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-24">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="Straight lines are labeled n and n/2. The flatter curve is labeled log base 2 of n." src="/ist/arrays/slides/lesson-7/24.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Call the number of items <code>n</code>. The red line represents checking all <code>n</code> items. The yellow one represents checking half that many. On the green curve, we keep cutting the remaining group in half. How many times could we halve eight before we got down to one? Four, two, one. Three cuts.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-25">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="The three labels now read O(n), O(n/2) and O(log base 2 of n)." src="/ist/arrays/slides/lesson-7/25.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The capital O is read “big O.” We use it to describe a bound on how fast the work grows. Take our two straight lines. Go from a hundred items to two hundred. Checking every item goes from a hundred checks to two hundred. Checking half goes from fifty to a hundred. What happened both times?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-26">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="Both straight lines now read O(n). The curve reads O(log base 2 of n)." src="/ist/arrays/slides/lesson-7/26.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We doubled the work. One approach still takes fewer checks, but both grow in proportion to <code>n</code>. We label both lines <code>O(n)</code>, read “big O of n.”</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-27">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="27" aria-haspopup="dialog" aria-label="Enlarge slide 27" aria-describedby="preview-27" title="Enlarge slide 27"><img id="preview-27" width="1440" height="810" loading="lazy" alt="Both straight lines read O(n). The curve now reads O(log n)." src="/ist/arrays/slides/lesson-7/27.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now take eight items and double that to sixteen. How many extra cuts do I need to get down to one? Just one. The first cut takes me right back to eight. That’s logarithmic growth. We write <code>O(log n)</code>.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-28">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="28" aria-haspopup="dialog" aria-label="Enlarge slide 28" aria-describedby="preview-28" title="Enlarge slide 28"><img id="preview-28" width="1440" height="810" loading="lazy" alt="On a larger scale, both lines rise sharply while the logarithmic curve grows slowly." src="/ist/arrays/slides/lesson-7/28.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Look at how far apart the lines are getting. If a million records are already in order, which search takes advantage of that work? Binary search. After just one check, I can set aside about half a million records.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-29">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="29" aria-haspopup="dialog" aria-label="Enlarge slide 29" aria-describedby="preview-29" title="Enlarge slide 29"><img id="preview-29" width="1440" height="810" loading="lazy" alt="The running-time list places linear search beside O(n)." src="/ist/arrays/slides/lesson-7/29.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Find linear search next to <code>O(n)</code>. Think about the worst case. The target could be last or missing entirely. We might have to check the whole collection.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-30">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="30" aria-haspopup="dialog" aria-label="Enlarge slide 30" aria-describedby="preview-30" title="Enlarge slide 30"><img id="preview-30" width="1440" height="810" loading="lazy" alt="Linear search is marked O(n) and binary search O(log n)." src="/ist/arrays/slides/lesson-7/30.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Binary search on sorted data goes beside <code>O(log n)</code>. Can either search still get lucky on its very first check? Sure. We saw that with two at the left edge and eight in the middle. The chart tells us how the work can grow, even when we don’t get lucky.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-31">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="31" aria-haspopup="dialog" aria-label="Enlarge slide 31" aria-describedby="preview-31" title="Enlarge slide 31"><img id="preview-31" width="1440" height="810" loading="lazy" alt="If we shuffle the numbers, which step in the binary search loses its guarantee?" src="/ist/arrays/slides/lesson-7/31.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Write 12, 4, 6, 8, 10, 2, 14.</em></p>
+<p>Let’s look for two in a shuffled row. The middle is eight. If I treat the row as sorted, I keep the left side. But follow your finger to the two. I just threw away the side that had my answer.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-32">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="32" aria-haspopup="dialog" aria-label="Enlarge slide 32" aria-describedby="preview-32" title="Enlarge slide 32"><img id="preview-32" width="1440" height="810" loading="lazy" alt="End of Lesson 7 Find a number Report the first match or miss and the check count in search.c. Add both traces for 50 in a comment, test and submit." src="/ist/arrays/slides/lesson-7/32.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Open <code>search.c</code> in Unit 2 · Lesson 7.</p>
+<p><em>Run <code>sh build.sh search.c</code>, then <code>./search</code>. Enter <code>10</code>.</em></p>
+<p>It prints <code>Found</code>. Follow the original array. We saw 20, 500, then 10. That’s index two after three checks.</p>
+<p>Keep the unsorted array in the program. Report the first match or a miss and count the checks. In your comment, trace fifty twice. Use the original row for linear search and the sorted row in the lesson for binary search. Check the first position, the last one and a missing value before you submit.</p>
+</div>
+</section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
+</body>
+</html>

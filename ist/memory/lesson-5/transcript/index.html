@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="plugin-pages plugin-id-default" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Lesson 5 · Search a linked list · Transcript | Mr. Yarberry</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mryarberry.github.io/ist/memory/lesson-5/transcript/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:title" content="Lesson 5 · Search a linked list · Transcript | Mr. Yarberry"><meta data-rh="true" name="description" content="← Back to the lesson"><meta data-rh="true" property="og:description" content="← Back to the lesson"><link data-rh="true" rel="icon" type="image/svg+xml" sizes="any" href="/ist.svg?v=3"><link data-rh="true" rel="canonical" href="https://mryarberry.github.io/ist/memory/lesson-5/transcript/"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/memory/lesson-5/transcript/" hreflang="en"><link data-rh="true" rel="alternate" href="https://mryarberry.github.io/ist/memory/lesson-5/transcript/" hreflang="x-default"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171a1e">
+<style>html,body{background:#171a1e;color:#e7e9ed;color-scheme:dark}</style><link rel="stylesheet" href="/assets/css/styles.ab8b7ce7.css">
+<script src="/assets/js/runtime~main.455be9d4.js" defer="defer"></script>
+<script src="/assets/js/main.5052a2b0.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>document.documentElement.setAttribute("data-theme","dark"),document.documentElement.setAttribute("data-theme-choice","dark"),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><header class="course-menu"><div class="rail-top"><a class="course-logo" aria-label="IST course home" href="/ist/">IST</a><button class="menu-control" type="button" aria-expanded="false" aria-controls="course-links"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg> Menu</button></div><div class="menu-body" id="course-links" data-open="false"><div class="course-name">Introduction to<br>Software Technology</div><a class="teacher-name" href="/">Mr. Yarberry</a><nav aria-label="Course"><ul><li><a href="/ist/">Welcome</a></li><li><a href="/ist/syllabus/">Syllabus</a></li><li><a href="/ist/pacing/">Pacing guide</a></li></ul><ul class="course-tools"><li><a href="https://scratch.mit.edu/">Scratch <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li><li><a href="https://www.csroom.org/classes">CS Room <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li></ul><details class="unit-tree"><summary>Unit 0 · Scratch<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/scratch/notes/">Scratch notes</a></li><li><a href="/ist/scratch/lesson-0/">Lesson 0 · Decode a letter</a></li><li><a href="/ist/scratch/lesson-1/">Lesson 1 · Find the number</a></li><li><a href="/ist/scratch/lesson-2/">Lesson 2 · Test your greeting</a></li><li><a href="/ist/scratch/lesson-3/">Lesson 3 · Loops and custom blocks</a></li><li><a href="/ist/scratch/lesson-4/">Lesson 4 · Catch counter</a></li><li><a href="/ist/scratch/lesson-5/">Lesson 5 · Plan your project</a></li><li><a href="/ist/scratch/lesson-6/">Lesson 6 · Build your project</a></li><li><a href="/ist/scratch/lesson-7/">Lesson 7 · Partner test</a></li><li><a href="/ist/scratch/lesson-8/">Lesson 8 · Revise and submit</a></li><li><a href="/ist/scratch/problem-set-0/">Problem Set 0 · Scratch</a></li></ul></details><details class="unit-tree"><summary>Unit 1 · C Programming<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/c/notes/">C notes</a></li><li><a href="/ist/c/lesson-0/">Lesson 0 · Hello, World</a></li><li><a href="/ist/c/lesson-1/">Lesson 1 · Hello, It’s Me</a></li><li><a href="/ist/c/lesson-2/">Lesson 2 · Decisions</a></li><li><a href="/ist/c/lesson-3/">Lesson 3 · Loops</a></li><li><a href="/ist/c/lesson-4/">Lesson 4 · Rows of hashes</a></li><li><a href="/ist/c/lesson-5/">Lesson 5 · Mario</a></li><li><a href="/ist/c/lesson-6/">Lesson 6 · Cash or Credit</a></li><li><a href="/ist/c/lesson-7/">Lesson 7 · Testing and debugging</a></li><li><a href="/ist/c/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/c/problem-set-1/">Problem Set 1 · Guide</a></li><li><a href="/ist/c/programs/">Program directions</a></li><li><a href="/ist/c/practice/">Practice programs</a></li></ul></details><details class="unit-tree"><summary>Unit 2 · Arrays and Algorithms<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/arrays/notes/">Arrays notes</a></li><li><a href="/ist/arrays/notes/algorithms/">Algorithms notes</a></li><li><a href="/ist/arrays/lesson-0/">Lesson 0 · Find the extra row</a></li><li><a href="/ist/arrays/lesson-1/">Lesson 1 · Scores in an array</a></li><li><a href="/ist/arrays/lesson-2/">Lesson 2 · Letters inside a string</a></li><li><a href="/ist/arrays/lesson-3/">Lesson 3 · Scrabble</a></li><li><a href="/ist/arrays/lesson-4/">Lesson 4 · Readability</a></li><li><a href="/ist/arrays/lesson-5/">Lesson 5 · Check the key</a></li><li><a href="/ist/arrays/lesson-6/">Lesson 6 · Encipher a message</a></li><li><a href="/ist/arrays/lesson-7/">Lesson 7 · Find a number</a></li><li><a href="/ist/arrays/lesson-8/">Lesson 8 · Plurality</a></li><li><a href="/ist/arrays/lesson-9/">Lesson 9 · Selection and bubble sort</a></li><li><a href="/ist/arrays/lesson-10/">Lesson 10 · Sort</a></li><li><a href="/ist/arrays/lesson-11/">Lesson 11 · Rank the candidates</a></li><li><a href="/ist/arrays/lesson-12/">Lesson 12 · Count ranked ballots</a></li><li><a href="/ist/arrays/lesson-13/">Lesson 13 · Finish the election</a></li><li><a href="/ist/arrays/lesson-14/">Lesson 14 · Finish and submit</a></li><li><a href="/ist/arrays/problem-set-2/">Problem Set 2 · Guide</a></li></ul></details><details class="unit-tree" open=""><summary>Unit 3 · Memory and Data Structures<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/memory/notes/">Memory notes</a></li><li><a href="/ist/memory/notes/data/">Data Structures notes</a></li><li><a href="/ist/memory/lesson-0/">Lesson 0 · Follow a pointer</a></li><li><a href="/ist/memory/lesson-1/">Lesson 1 · Copy a string</a></li><li><a href="/ist/memory/lesson-2/">Lesson 2 · Volume</a></li><li><a aria-current="page" href="/ist/memory/lesson-5/">Lesson 5 · Search a linked list</a></li><li><a href="/ist/memory/lesson-7/">Lesson 7 · Build a dictionary</a></li><li><a href="/ist/memory/lesson-8/">Lesson 8 · Problem Set 3</a></li><li><a href="/ist/memory/problem-set-3/">Problem Set 3 · Guide</a></li></ul><span class="lab-title">Additional Practice</span><ul><li><a href="/ist/memory/lesson-3/">Lesson 3 · Filter</a></li><li><a href="/ist/memory/lesson-4/">Lesson 4 · Recover</a></li><li><a href="/ist/memory/lesson-6/">Lesson 6 · Inheritance</a></li></ul></details><details class="unit-tree"><summary>Unit 4 · Python<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/python/notes/">Python notes</a></li><li><a href="/ist/python/lesson-0/">Lesson 0 · Hello in Python</a></li><li><a href="/ist/python/lesson-1/">Lesson 1 · Compare two scores</a></li><li><a href="/ist/python/lesson-2/">Lesson 2 · Mario</a></li><li><a href="/ist/python/lesson-3/">Lesson 3 · Cash or Credit</a></li><li><a href="/ist/python/lesson-4/">Lesson 4 · Count the words</a></li><li><a href="/ist/python/lesson-5/">Lesson 5 · Readability</a></li><li><a href="/ist/python/lesson-6/">Lesson 6 · Read two files</a></li><li><a href="/ist/python/lesson-7/">Lesson 7 · Find the longest run</a></li><li><a href="/ist/python/lesson-8/">Lesson 8 · Match a player</a></li><li><a href="/ist/python/lesson-9/">Lesson 9 · Problem Set 4</a></li><li><a href="/ist/python/problem-set-4/">Problem Set 4 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 5 · Databases and SQL<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/sql/notes/">SQL notes</a></li><li><a href="/ist/sql/notes/ai/">Artificial intelligence</a></li><li><a href="/ist/sql/lesson-0/">Lesson 0 · Counting survey responses</a></li><li><a href="/ist/sql/lesson-1/">Lesson 1 · Asking questions with SQL</a></li><li><a href="/ist/sql/lesson-2/">Lesson 2 · Fixing survey records</a></li><li><a href="/ist/sql/lesson-3/">Lesson 3 · Connecting tables</a></li><li><a href="/ist/sql/lesson-4/">Lesson 4 · SQL in Python</a></li><li><a href="/ist/sql/lesson-5/">Lesson 5 · Songs</a></li><li><a href="/ist/sql/lesson-6/">Lesson 6 · Movies and ratings</a></li><li><a href="/ist/sql/lesson-7/">Lesson 7 · Cast and crew</a></li><li><a href="/ist/sql/lesson-8/">Lesson 8 · Fiftyville</a></li><li><a href="/ist/sql/lesson-9/">Lesson 9 · Problem Set 5</a></li><li><a href="/ist/sql/problem-set-5/">Problem Set 5 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 6 · Web Development<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/web/notes/">HTML, CSS and JavaScript notes</a></li><li><a href="/ist/web/lesson-0/">Lesson 0 · A missing page</a></li><li><a href="/ist/web/lesson-1/">Lesson 1 · An activity guide</a></li><li><a href="/ist/web/lesson-2/">Lesson 2 · A registration form</a></li><li><a href="/ist/web/lesson-3/">Lesson 3 · Styles that work together</a></li><li><a href="/ist/web/lesson-4/">Lesson 4 · A greeting that changes</a></li><li><a href="/ist/web/lesson-5/">Lesson 5 · Trivia · Multiple choice</a></li><li><a href="/ist/web/lesson-6/">Lesson 6 · Trivia · Free response</a></li><li><a href="/ist/web/lesson-7/">Lesson 7 · Homepage · Four connected pages</a></li><li><a href="/ist/web/lesson-8/">Lesson 8 · Homepage · Styles and interaction</a></li><li><a href="/ist/web/lesson-9/">Lesson 9 · Problem Set 6</a></li><li><a href="/ist/web/problem-set-6/">Problem Set 6 · Guide</a></li></ul></details><details class="unit-tree"><summary>Unit 7 · Web Apps with Flask<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/flask/notes/">Flask notes</a></li><li><a href="/ist/flask/lesson-0/">Lesson 0 · Personal greetings</a></li><li><a href="/ist/flask/lesson-1/">Lesson 1 · Sports registration</a></li><li><a href="/ist/flask/lesson-2/">Lesson 2 · Save the roster</a></li><li><a href="/ist/flask/lesson-3/">Lesson 3 · Stock quotes and the birthday list</a></li><li><a href="/ist/flask/lesson-4/">Lesson 4 · Problem Set 7</a></li><li><a href="/ist/flask/problem-set-7/">Problem Set 7 · Guide</a></li><li><a href="/ist/flask/run/">Run a Flask app</a></li></ul></details><details class="unit-tree"><summary>Unit 8 · Final Project<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></summary><ul><li><a href="/ist/project/notes/">Course reflection</a></li><li><a href="/ist/project/lesson-0/">Lesson 0 · Pick a problem</a></li><li><a href="/ist/project/lesson-1/">Lesson 1 · Plan one complete run</a></li><li><a href="/ist/project/lesson-2/">Lesson 2 · Build the first working version</a></li><li><a href="/ist/project/lesson-3/">Lesson 3 · Handle a tricky case</a></li><li><a href="/ist/project/lesson-4/">Lesson 4 · Connect the second feature</a></li><li><a href="/ist/project/lesson-5/">Lesson 5 · Make the code easier to change</a></li><li><a href="/ist/project/lesson-6/">Lesson 6 · Test a fresh start</a></li><li><a href="/ist/project/lesson-7/">Lesson 7 · Write a demo someone can follow</a></li><li><a href="/ist/project/lesson-8/">Lesson 8 · Finish and submit</a></li><li><a href="/ist/project/final-project/">Final Project · Guide</a></li><li><a href="/ist/project/guide/">Setup and testing guide</a></li></ul></details></nav></div></header><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><main class="reader transcript"><nav class="crumbs" aria-label="Breadcrumb"><a href="/ist/">Welcome</a><span aria-hidden="true"> / </span><a href="/ist/#unit-3--memory-and-data-structures">Unit 3 · Memory and Data Structures</a></nav><article class="markdown"><header><h1>Lesson 5 · Search a linked list · Transcript</h1></header>
+<p><a class="" href="/ist/memory/lesson-5/">← Back to the lesson</a></p>
+<p>Select a slide to enlarge it.</p>
+<section class="lecture-cue" id="slide-1">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="1" aria-haspopup="dialog" aria-label="Enlarge slide 1" aria-describedby="preview-1" title="Enlarge slide 1"><img id="preview-1" width="1440" height="810" loading="lazy" alt="Lesson 5 · CODEX Search a linked list Warm-up Under Unit 3 Warm-ups, write Lesson 5. Copy the question and answer it. Tickets 4, 7 and 9 arrive in that order. Which ticket would you serve first in a line? Which would be on top of a pile? Study notes Write today’s title and these notes in your CODEX. A queue serves the oldest item first. A stack removes the newest item first. An array holds neighboring elements. A linked list uses a pointer in each node to find the next node." src="/ist/memory/slides/lesson-5/1.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>In CODEX, consider tickets four, seven and nine arriving in that order. Put their numbers in a line, then imagine stacking them. Which number would you take first in each case? Today we’ll follow the rule of a structure to find an item safely.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-2">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="2" aria-haspopup="dialog" aria-label="Enlarge slide 2" aria-describedby="preview-2" title="Enlarge slide 2"><img id="preview-2" width="1440" height="810" loading="lazy" alt="queues" src="/ist/memory/slides/lesson-5/2.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Queues work like a line at the cafeteria.</p>
+<p><em>Point to two spots on the desk.</em></p>
+<p>If I’m already waiting here, where does the next person join? Behind me. The person at the front gets served first.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-3">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="3" aria-haspopup="dialog" aria-label="Enlarge slide 3" aria-describedby="preview-3" title="Enlarge slide 3"><img id="preview-3" width="1440" height="810" loading="lazy" alt="FIFO" src="/ist/memory/slides/lesson-5/3.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>FIFO stands for first in, first out. Our tickets arrived in order, four, seven, nine. Who’s been waiting longest? Four, so that one goes first.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-4">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="4" aria-haspopup="dialog" aria-label="Enlarge slide 4" aria-describedby="preview-4" title="Enlarge slide 4"><img id="preview-4" width="1440" height="810" loading="lazy" alt="enqueue dequeue" src="/ist/memory/slides/lesson-5/4.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Adding at the back is enqueue. Taking from the front is dequeue.</p>
+<p><em>Add a ticket marked 11 at the back.</em></p>
+<p>Seven was next. Does eleven get to jump ahead of it? No. Now let’s change just the rule about where to take an item out.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-5">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="5" aria-haspopup="dialog" aria-label="Enlarge slide 5" aria-describedby="preview-5" title="Enlarge slide 5"><img id="preview-5" width="1440" height="810" loading="lazy" alt="stacks" src="/ist/memory/slides/lesson-5/5.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Stacks work like a pile of plates. I add a plate at the top. Where do I reach when I want one? Right back to the top. Let’s stack our original tickets.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-6">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="6" aria-haspopup="dialog" aria-label="Enlarge slide 6" aria-describedby="preview-6" title="Enlarge slide 6"><img id="preview-6" width="1440" height="810" loading="lazy" alt="LIFO" src="/ist/memory/slides/lesson-5/6.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Four goes down first. Put seven on it, then nine on top. Which one can we reach? Nine. LIFO means last in, first out.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-7">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="7" aria-haspopup="dialog" aria-label="Enlarge slide 7" aria-describedby="preview-7" title="Enlarge slide 7"><img id="preview-7" width="1440" height="810" loading="lazy" alt="push pop" src="/ist/memory/slides/lesson-5/7.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We push onto the top and pop from the top. Pop nine. What’s on top now? Seven. Push nine back on and we’re right where we started.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-8">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="8" aria-haspopup="dialog" aria-label="Enlarge slide 8" aria-describedby="preview-8" title="Enlarge slide 8"><img id="preview-8" width="1440" height="810" loading="lazy" alt="Which item comes out first? Add A, then B, then C Queue A leaves first oldest Stack C leaves first newest" src="/ist/memory/slides/lesson-5/8.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Lay out A, B and C in a line, then stack them with A on the bottom.</em></p>
+<p>Same arrivals. In the queue we’d take A first, the oldest. In the stack we’d take C, the newest. Does that tell us anything about where the computer actually stores the values?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-9">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="9" aria-haspopup="dialog" aria-label="Enlarge slide 9" aria-describedby="preview-9" title="Enlarge slide 9"><img id="preview-9" width="1440" height="810" loading="lazy" alt="arrays" src="/ist/memory/slides/lesson-5/9.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Those are rules for adding and taking things out. Arrays describe a layout in memory. Their elements sit next to each other. What happens if we need one more slot?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-10">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="10" aria-haspopup="dialog" aria-label="Enlarge slide 10" aria-describedby="preview-10" title="Enlarge slide 10"><img id="preview-10" width="1440" height="810" loading="lazy" alt="Three empty cells in a row." src="/ist/memory/slides/lesson-5/10.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point out a run of neighboring squares.</em></p>
+<p>Imagine we reserve just three integer slots right here.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-11">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="11" aria-haspopup="dialog" aria-label="Enlarge slide 11" aria-describedby="preview-11" title="Enlarge slide 11"><img id="preview-11" width="1440" height="810" loading="lazy" alt="Three adjacent cells hold 1, 2 and 3." src="/ist/memory/slides/lesson-5/11.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Fill them with one, two and three. How many slots have I actually asked for?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-12">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="12" aria-haspopup="dialog" aria-label="Enlarge slide 12" aria-describedby="preview-12" title="Enlarge slide 12"><img id="preview-12" width="1440" height="810" loading="lazy" alt="An empty fourth cell appears next to 3." src="/ist/memory/slides/lesson-5/12.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>I’d like to add four. Trace where a fourth element would have to go for the numbers to stay neighbors.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-13">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="13" aria-haspopup="dialog" aria-label="Enlarge slide 13" aria-describedby="preview-13" title="Enlarge slide 13"><img id="preview-13" width="1440" height="810" loading="lazy" alt="The array 1, 2, 3 sits inside a larger memory grid." src="/ist/memory/slides/lesson-5/13.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We asked for three slots. Does the next square in memory automatically belong to us? It looks empty in this picture. Would that make it safe to write there?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-14">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="14" aria-haspopup="dialog" aria-label="Enlarge slide 14" aria-describedby="preview-14" title="Enlarge slide 14"><img id="preview-14" width="1440" height="810" loading="lazy" alt="The cell immediately after 3 already holds the h of “hello, world”." src="/ist/memory/slides/lesson-5/14.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point just past the 3.</em></p>
+<p>There’s the h in <code>hello, world</code>. If I write a four there, I could damage that text. And even if I didn’t see an h, I’d still only have permission to use the three slots I requested.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-15">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="15" aria-haspopup="dialog" aria-label="Enlarge slide 15" aria-describedby="preview-15" title="Enlarge slide 15"><img id="preview-15" width="1440" height="810" loading="lazy" alt="The next space already holds part of a word. How could we make room for a fourth number?" src="/ist/memory/slides/lesson-5/15.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Where else might four neighboring slots fit? What will we have to do with the three numbers we already have?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-16">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="16" aria-haspopup="dialog" aria-label="Enlarge slide 16" aria-describedby="preview-16" title="Enlarge slide 16"><img id="preview-16" width="1440" height="810" loading="lazy" alt="Four new cells containing garbage values sit below the array 1, 2, 3." src="/ist/memory/slides/lesson-5/16.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>There’s a new stretch of four slots below the three. The little garbage cans stand for unknown contents. We haven’t put usable values there yet. Keep the old array for now. Where will the first value come from?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-17">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="17" aria-haspopup="dialog" aria-label="Enlarge slide 17" aria-describedby="preview-17" title="Enlarge slide 17"><img id="preview-17" width="1440" height="810" loading="lazy" alt="The first new cell receives 1." src="/ist/memory/slides/lesson-5/17.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Copy the first integer into the new run. How many old elements remain to copy?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-18">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="18" aria-haspopup="dialog" aria-label="Enlarge slide 18" aria-describedby="preview-18" title="Enlarge slide 18"><img id="preview-18" width="1440" height="810" loading="lazy" alt="The new array now holds 1 and 2." src="/ist/memory/slides/lesson-5/18.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Copy the second. Look at the two areas. Both can exist during this move.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-19">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="19" aria-haspopup="dialog" aria-label="Enlarge slide 19" aria-describedby="preview-19" title="Enlarge slide 19"><img id="preview-19" width="1440" height="810" loading="lazy" alt="The new array holds 1, 2 and 3. One cell still has a garbage value." src="/ist/memory/slides/lesson-5/19.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Copy the third. Have we put our new number in yet?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-20">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="20" aria-haspopup="dialog" aria-label="Enlarge slide 20" aria-describedby="preview-20" title="Enlarge slide 20"><img id="preview-20" width="1440" height="810" loading="lazy" alt="The new array holds 1, 2, 3, 4. The old three cells remain above it." src="/ist/memory/slides/lesson-5/20.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now put four at the end. How many values did I want to add? One. How many existing values did I have to copy to make room? Three. Imagine doing that for a million values.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-21">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="21" aria-haspopup="dialog" aria-label="Enlarge slide 21" aria-describedby="preview-21" title="Enlarge slide 21"><img id="preview-21" width="1440" height="810" loading="lazy" alt="Only the new four-cell array remains." src="/ist/memory/slides/lesson-5/21.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Once we have the new array and its address, we can release the old allocation. The h is safe and our numbers are together. But what if I had room for one more number somewhere else? Could I use it without copying everything?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-22">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="22" aria-haspopup="dialog" aria-label="Enlarge slide 22" aria-describedby="preview-22" title="Enlarge slide 22"><img id="preview-22" width="1440" height="810" loading="lazy" alt="linked lists" src="/ist/memory/slides/lesson-5/22.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>That’s where linked lists come in. We’ll store each number in a little package called a node. We’ll give it one extra job. It has to tell us where the next node lives.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-23">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="23" aria-haspopup="dialog" aria-label="Enlarge slide 23" aria-describedby="preview-23" title="Enlarge slide 23"><img id="preview-23" width="1440" height="810" loading="lazy" alt="The value 1 is at address 0x123." src="/ist/memory/slides/lesson-5/23.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Here’s a one at our made-up address <code>0x123</code>. Don’t confuse the two numbers. One is what we’re keeping. <code>0x123</code> is where to find it.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-24">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="24" aria-haspopup="dialog" aria-label="Enlarge slide 24" aria-describedby="preview-24" title="Enlarge slide 24"><img id="preview-24" width="1440" height="810" loading="lazy" alt="The value 2 appears at a separate address, 0x456." src="/ist/memory/slides/lesson-5/24.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Two landed at <code>0x456</code>, well away from one. If all I tell you is where to find one, can you work out where two landed by adding one? We could step that way in an array. These locations came from separate requests.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-25">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="25" aria-haspopup="dialog" aria-label="Enlarge slide 25" aria-describedby="preview-25" title="Enlarge slide 25"><img id="preview-25" width="1440" height="810" loading="lazy" alt="The value 3 appears at 0x789. The values are apart in memory." src="/ist/memory/slides/lesson-5/25.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now we have a three at <code>0x789</code>. We can see all three because we’re looking at the whole picture. Imagine you could see just the one. What would you need written alongside it to find the two?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-26">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="26" aria-haspopup="dialog" aria-label="Enlarge slide 26" aria-describedby="preview-26" title="Enlarge slide 26"><img id="preview-26" width="1440" height="810" loading="lazy" alt="Each of the three values has an empty link below it." src="/ist/memory/slides/lesson-5/26.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point to the spare field in each node.</em></p>
+<p>We’ll use that field as a link. Start at the node containing one.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-27">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="27" aria-haspopup="dialog" aria-label="Enlarge slide 27" aria-describedby="preview-27" title="Enlarge slide 27"><img id="preview-27" width="1440" height="810" loading="lazy" alt="The link below 1 holds 0x456, the address of 2." src="/ist/memory/slides/lesson-5/27.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Copy <code>0x456</code> into the first node’s link.</p>
+<p><em>Match that address to the label on the next box.</em></p>
+<p>We land at the two. Which address goes under the two to help us find the three?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-28">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="28" aria-haspopup="dialog" aria-label="Enlarge slide 28" aria-describedby="preview-28" title="Enlarge slide 28"><img id="preview-28" width="1440" height="810" loading="lazy" alt="The link below 2 holds 0x789, the address of 3." src="/ist/memory/slides/lesson-5/28.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><code>0x789</code>. Follow that link and we reach the three. The last box has an empty space. How can it say that we’re done?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-29">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="29" aria-haspopup="dialog" aria-label="Enlarge slide 29" aria-describedby="preview-29" title="Enlarge slide 29"><img id="preview-29" width="1440" height="810" loading="lazy" alt="The last link holds 0x0." src="/ist/memory/slides/lesson-5/29.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>The last link reads <code>0x0</code>. This drawing uses zero for the special pointer value that says there’s no next node.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-30">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="30" aria-haspopup="dialog" aria-label="Enlarge slide 30" aria-describedby="preview-30" title="Enlarge slide 30"><img id="preview-30" width="1440" height="810" loading="lazy" alt="The last link is labeled NULL." src="/ist/memory/slides/lesson-5/30.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We’ll write <code>NULL</code> for that end marker. If you reach it, there’s no node there to read.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-31">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="31" aria-haspopup="dialog" aria-label="Enlarge slide 31" aria-describedby="preview-31" title="Enlarge slide 31"><img id="preview-31" width="1440" height="810" loading="lazy" alt="A separate starting pointer holds 0x123, the address of the first node." src="/ist/memory/slides/lesson-5/31.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Now imagine you’ve closed your eyes and I’ve told you every node has directions to the next one. What piece of information would you ask me for first? Where to begin. The separate box on the left holds <code>0x123</code>. That starting pointer is the head.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-32">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="32" aria-haspopup="dialog" aria-label="Enlarge slide 32" aria-describedby="preview-32" title="Enlarge slide 32"><img id="preview-32" width="1440" height="810" loading="lazy" alt="Arrows lead from the starting pointer to 1, then 2, then 3. The last link has no arrow." src="/ist/memory/slides/lesson-5/32.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Follow the arrows.</em></p>
+<p>Head takes us to one, its link takes us to two, and the next link takes us to three. No arrow leaves three. We can now find all three values by knowing just the starting address. How do we put a number and an arrow together in C?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-33">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="33" aria-haspopup="dialog" aria-label="Enlarge slide 33" aria-describedby="preview-33" title="Enlarge slide 33"><img id="preview-33" width="1440" height="810" loading="lazy" alt="typedef struct node { int number; struct node *next; } node;" src="/ist/memory/slides/lesson-5/33.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Trace the two fields.</em></p>
+<p>This <code>struct</code> groups an integer called <code>number</code> with a pointer called <code>next</code>. What if we tried to keep a whole second node inside this one? That second node would need room for another node, and so on. The star lets us keep just the address. It takes a fixed amount of space.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-34">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="34" aria-haspopup="dialog" aria-label="Enlarge slide 34" aria-describedby="preview-34" title="Enlarge slide 34"><img id="preview-34" width="1440" height="810" loading="lazy" alt="Read a node through a pointer head → [ 12 ] → [ 6 ] → NULL head-&gt;number 12 head-&gt;next address of the 6 node head-&gt;next-&gt;number 6" src="/ist/memory/slides/lesson-5/34.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Point from <code>head</code> to 12.</em></p>
+<p>New list, same rule. Read <code>head-&gt;number</code> as “go to the node at head and read its number.” That gives us twelve. Read <code>head-&gt;next</code> to get an address. Follow that address and ask for <code>number</code> again. We get six. What’s after six? <code>NULL</code>, so there’s no third number.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-35">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="35" aria-haspopup="dialog" aria-label="Enlarge slide 35" aria-describedby="preview-35" title="Enlarge slide 35"><img id="preview-35" width="1440" height="810" loading="lazy" alt="These two expressions agree (*head).number 12 head-&gt;number 12 A local pointer can move from node to node while head stays put." src="/ist/memory/slides/lesson-5/35.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Both expressions give twelve. <code>(*head).number</code> says to follow the pointer first and then select the field. <code>head-&gt;number</code> says the same thing more briefly. How do we visit the second node without losing our way back to the first?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-36">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="36" aria-haspopup="dialog" aria-label="Enlarge slide 36" aria-describedby="preview-36" title="Enlarge slide 36"><img id="preview-36" width="1440" height="810" loading="lazy" alt="The list pointer leads to 3, then 2, then 1." src="/ist/memory/slides/lesson-5/36.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Follow the arrow out of <code>list</code>.</em></p>
+<p>Here the starting pointer is called <code>list</code>. Follow it to three. The other boxes sit in odd places on purpose. Would you know which one to read next just by looking at the bottom row?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-37">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="37" aria-haspopup="dialog" aria-label="Enlarge slide 37" aria-describedby="preview-37" title="Enlarge slide 37"><img id="preview-37" width="1440" height="810" loading="lazy" alt="Both list and ptr point to 3." src="/ist/memory/slides/lesson-5/37.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We’ll start a second pointer called <code>ptr</code> at the very same node. Point one finger at the three for <code>list</code> and one at the three for <code>ptr</code>. How many nodes did we copy? None. Just an address.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-38">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="38" aria-haspopup="dialog" aria-label="Enlarge slide 38" aria-describedby="preview-38" title="Enlarge slide 38"><img id="preview-38" width="1440" height="810" loading="lazy" alt="If ptr follows a link, which node will list still point to?" src="/ist/memory/slides/lesson-5/38.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Keep your <code>list</code> finger still. Where will it point if only <code>ptr</code> moves?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-39">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="39" aria-haspopup="dialog" aria-label="Enlarge slide 39" aria-describedby="preview-39" title="Enlarge slide 39"><img id="preview-39" width="1440" height="810" loading="lazy" alt="The list pointer stays at 3 while ptr moves to 2." src="/ist/memory/slides/lesson-5/39.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Move the <code>ptr</code> finger along the link from three to two.</em></p>
+<p>My <code>list</code> finger is still at three. I could send another person to the beginning right now. What would I read if I asked for <code>ptr-&gt;number</code>?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-40">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="40" aria-haspopup="dialog" aria-label="Enlarge slide 40" aria-describedby="preview-40" title="Enlarge slide 40"><img id="preview-40" width="1440" height="810" loading="lazy" alt="The list pointer stays at 3 while ptr moves to 1." src="/ist/memory/slides/lesson-5/40.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>It was two.</p>
+<p><em>Follow the link to one.</em></p>
+<p>Now it’s one. The starting pointer is still at three. There’s a number here, but there’s no next node. What will the walking pointer hold if we advance one more time?</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-41">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="41" aria-haspopup="dialog" aria-label="Enlarge slide 41" aria-describedby="preview-41" title="Enlarge slide 41"><img id="preview-41" width="1440" height="810" loading="lazy" alt="The ptr box has no outgoing arrow. The list pointer still points to 3." src="/ist/memory/slides/lesson-5/41.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We’ve followed the last link. Once <code>ptr</code> is null, trying to read <code>ptr-&gt;number</code> would mean trying to read a nonexistent node.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-42">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="42" aria-haspopup="dialog" aria-label="Enlarge slide 42" aria-describedby="preview-42" title="Enlarge slide 42"><img id="preview-42" width="1440" height="810" loading="lazy" alt="Only the original linked list remains, in order 3, 2, 1." src="/ist/memory/slides/lesson-5/42.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>We can put the walking pointer away. Trace the original chain. Three, two, one. Did moving our pointer change any of the links? No. Let’s try using that walk to search.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-43">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="43" aria-haspopup="dialog" aria-label="Enlarge slide 43" aria-describedby="preview-43" title="Enlarge slide 43"><img id="preview-43" width="1440" height="810" loading="lazy" alt="Live model Search with two markers Put a paper clip on the head and a coin on the current node. Search for 6, then 5. Move only the coin. Remove the cards for cleanup, saving the next address before each removal." src="/ist/memory/slides/lesson-5/43.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p><em>Lay out cards 12, 6 and 9 in that order. Mark 12 with a clip and a coin.</em></p>
+<p>The clip marks the head. The coin tells us where to look now. Find six. Twelve misses. Move just the coin. Six matches. We can stop.</p>
+<p><em>Put the coin back at twelve.</em></p>
+<p>This time find five. Twelve, six, nine. No match. Only when the last link takes us to <code>NULL</code> can we say it’s missing. An empty list starts us there.</p>
+<p>How would I clean up?</p>
+<p><em>Point to the second card before removing the first.</em></p>
+<p>If I throw away twelve before I save the address it holds, I lose the directions to six. Look for that ordering in <code>release</code>.</p>
+</div>
+</section>
+<section class="lecture-cue" id="slide-44">
+<h2 class="cue-heading"><button type="button" class="slide-thumb" data-slide="44" aria-haspopup="dialog" aria-label="Enlarge slide 44" aria-describedby="preview-44" title="Enlarge slide 44"><img id="preview-44" width="1440" height="810" loading="lazy" alt="End of Lesson 5 Search a linked list Fix contains in list.c and explain when the search stops. Test the head, middle, tail, a miss and an empty list before submitting." src="/ist/memory/slides/lesson-5/44.webp" decoding="async"></button></h2>
+<div class="cue-text">
+<p>Open Unit 3 · Lesson 5.</p>
+<p><em>Build with <code>cc -std=c11 -Wall -Wextra list.c -o list</code> and run <code>./list 4 4 7 9</code>.</em></p>
+<p>The first four is our target. The next three numbers go into the list, each at the front. Read what prints. Nine, seven, four. Then it says missing. We can see the four. Why can’t <code>contains</code> find it?</p>
+<p>Fix the search in <code>list.c</code> and explain your stopping rule in a comment. Try the head, middle and tail, then a missing number and an empty list. Check that the list survives your search. Submit the tested file in CS Room.</p>
+</div>
+</section></article><dialog class="slide-viewer" aria-labelledby="slide-title"></dialog><footer class="page-end"><a href="#__docusaurus">Back to top ↑</a><a href="/ist/scratch/credits/">Sources and license</a></footer></main></div></div>
+</body>
+</html>
